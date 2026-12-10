@@ -1,0 +1,9 @@
+{
+  "name": "Shyamal Master Control OS",
+  "short_name": "MasterOS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "description": "24/7 Safe Mobile Control Center for Sharanya Education Hub, QuizAdda WB, Sahaj Ganit & SarkariAlert (Zero Developer Options / Zero APK Risk)."
+}
