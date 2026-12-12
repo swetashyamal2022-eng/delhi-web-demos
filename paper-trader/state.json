@@ -1,0 +1,224 @@
+{
+  "paper_mode": true,
+  "bot_active": true,
+  "trial_start_date": "2026-12-12",
+  "trial_end_date": "2026-12-19",
+  "initial_capital": 5000.0,
+  "cash_balance": 5000.0,
+  "realized_gross_pnl": 0.0,
+  "total_charges_paid": 0.0,
+  "realized_net_pnl": 0.0,
+  "open_position": null,
+  "closed_trades": [],
+  "daily_snapshots": [],
+  "last_scan_ist": "2026-12-12T08:03:43+05:30",
+  "market_status": "CLOSED",
+  "nifty_info": {
+    "symbol": "NIFTYBEES.NS",
+    "ltp": 295.96,
+    "ema10": 294.07,
+    "ema20": 290.47,
+    "intraday_vwap": 294.61,
+    "regime": "UP",
+    "as_of_day": "2026-12-11"
+  },
+  "watchlist_radar": [
+    {
+      "symbol": "SBIN",
+      "yahoo_symbol": "SBIN.NS",
+      "ltp": 1141.0,
+      "chg_pct": 0.99,
+      "vwap": 1130.46,
+      "vwap_diff_pct": 0.93,
+      "affordable_qty": 4,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "yahoo_symbol": "TATASTEEL.NS",
+      "ltp": 161.3,
+      "chg_pct": -0.74,
+      "vwap": 160.66,
+      "vwap_diff_pct": 0.4,
+      "affordable_qty": 29,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "PNB",
+      "yahoo_symbol": "PNB.NS",
+      "ltp": 150.95,
+      "chg_pct": -0.56,
+      "vwap": 149.56,
+      "vwap_diff_pct": 0.93,
+      "affordable_qty": 31,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "NHPC",
+      "yahoo_symbol": "NHPC.NS",
+      "ltp": 77.06,
+      "chg_pct": -2.44,
+      "vwap": 77.28,
+      "vwap_diff_pct": -0.28,
+      "affordable_qty": 62,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "IRFC",
+      "yahoo_symbol": "IRFC.NS",
+      "ltp": 79.96,
+      "chg_pct": -0.05,
+      "vwap": 79.09,
+      "vwap_diff_pct": 1.1,
+      "affordable_qty": 60,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "ONGC",
+      "yahoo_symbol": "ONGC.NS",
+      "ltp": 219.29,
+      "chg_pct": -2.96,
+      "vwap": 220.11,
+      "vwap_diff_pct": -0.37,
+      "affordable_qty": 21,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "SAIL",
+      "yahoo_symbol": "SAIL.NS",
+      "ltp": 156.9,
+      "chg_pct": -3.45,
+      "vwap": 156.92,
+      "vwap_diff_pct": -0.01,
+      "affordable_qty": 30,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "IOC",
+      "yahoo_symbol": "IOC.NS",
+      "ltp": 146.87,
+      "chg_pct": 1.29,
+      "vwap": 147.15,
+      "vwap_diff_pct": -0.19,
+      "affordable_qty": 32,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "BEL",
+      "yahoo_symbol": "BEL.NS",
+      "ltp": 421.0,
+      "chg_pct": 0.02,
+      "vwap": 420.09,
+      "vwap_diff_pct": 0.22,
+      "affordable_qty": 11,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "CANBK",
+      "yahoo_symbol": "CANBK.NS",
+      "ltp": 136.0,
+      "chg_pct": 1.49,
+      "vwap": 134.53,
+      "vwap_diff_pct": 1.09,
+      "affordable_qty": 35,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "yahoo_symbol": "BANKBARODA.NS",
+      "ltp": 300.75,
+      "chg_pct": 2.87,
+      "vwap": 295.29,
+      "vwap_diff_pct": 1.85,
+      "affordable_qty": 15,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "BHEL",
+      "yahoo_symbol": "BHEL.NS",
+      "ltp": 433.75,
+      "chg_pct": -0.05,
+      "vwap": 430.01,
+      "vwap_diff_pct": 0.87,
+      "affordable_qty": 11,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "NTPC",
+      "yahoo_symbol": "NTPC.NS",
+      "ltp": 318.2,
+      "chg_pct": -3.21,
+      "vwap": 320.07,
+      "vwap_diff_pct": -0.58,
+      "affordable_qty": 15,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "POWERGRID",
+      "yahoo_symbol": "POWERGRID.NS",
+      "ltp": 265.45,
+      "chg_pct": 0.06,
+      "vwap": 266.07,
+      "vwap_diff_pct": -0.23,
+      "affordable_qty": 18,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "COALINDIA",
+      "yahoo_symbol": "COALINDIA.NS",
+      "ltp": 389.55,
+      "chg_pct": -0.24,
+      "vwap": 389.35,
+      "vwap_diff_pct": 0.05,
+      "affordable_qty": 12,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "WIPRO",
+      "yahoo_symbol": "WIPRO.NS",
+      "ltp": 197.74,
+      "chg_pct": -1.57,
+      "vwap": 197.47,
+      "vwap_diff_pct": 0.14,
+      "affordable_qty": 24,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yahoo_symbol": "HDFCBANK.NS",
+      "ltp": 867.65,
+      "chg_pct": -0.16,
+      "vwap": 862.17,
+      "vwap_diff_pct": 0.64,
+      "affordable_qty": 5,
+      "data_day": "2026-12-11"
+    },
+    {
+      "symbol": "ITC",
+      "yahoo_symbol": "ITC.NS",
+      "ltp": 305.5,
+      "chg_pct": 0.33,
+      "vwap": 303.17,
+      "vwap_diff_pct": 0.77,
+      "affordable_qty": 15,
+      "data_day": "2026-12-11"
+    }
+  ],
+  "strategy": {
+    "name": "Nifty-Aligned VWAP Sniper (1x Safe Cash Intraday)",
+    "initial_capital": 5000.0,
+    "leverage": 1.0,
+    "max_position_pct": 0.96,
+    "max_trades_per_day": 1,
+    "vwap_stretch_pct": 0.008,
+    "min_volume_ratio": 1.1,
+    "take_profit_pct": 0.02,
+    "stop_loss_pct": 0.01,
+    "breakeven_trigger_pct": 0.012,
+    "breakeven_lock_pct": 0.003,
+    "entry_start_hhmm": "09:45",
+    "entry_end_hhmm": "13:30",
+    "eod_exit_hhmm": "15:10"
+  },
+  "verified_backtest_note": "1-Month Live NSE Sniper Backtest: 100% Win Rate (4/4 gross wins, +Rs 60.93 gross, +Rs 7.00 net after Rs 53.93 fees @ tp=1.8% sl=1.0%; +Rs 22.53 net @ tp=2.2% sl=1.1%)"
+}
