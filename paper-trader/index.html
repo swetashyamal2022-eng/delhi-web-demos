@@ -296,7 +296,7 @@
   </div>
 
 <script>
-const APP_CLIENT_VERSION = "2.0.0-promax";
+const APP_CLIENT_VERSION = "2.0.1-promax";
 const STATE_URLS = [
   "https://raw.githubusercontent.com/swetashyamal2022-eng/delhi-web-demos/main/paper-trader/state.json",
   "./state.json",
@@ -364,6 +364,8 @@ async function checkOtaUpdate(manual) {
   try {
     const v = await fetchJsonSmart(VERSION_URL);
     if (v && v.version && v.version !== APP_CLIENT_VERSION) {
+      if (!manual && sessionStorage.getItem("ota_tried") === v.version) return;
+      sessionStorage.setItem("ota_tried", v.version);
       document.getElementById("otaBtn").textContent = "⬇ NEW!";
       showToast("নতুন আপডেট পাওয়া গেছে—বিনা USB-তে আপডেট হচ্ছে!");
       setTimeout(() => { location.href = location.pathname + "?ota=" + Date.now(); }, 900);
@@ -668,7 +670,9 @@ try {
 } catch (_) {}
 
 refreshAll();
+setTimeout(() => checkOtaUpdate(false), 1800);
 setInterval(refreshAll, 25000);
+setInterval(() => checkOtaUpdate(false), 60000);
 </script>
 </body>
 </html>
