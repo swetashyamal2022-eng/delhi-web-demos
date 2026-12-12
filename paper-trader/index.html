@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<meta name="theme-color" content="#0b1120" />
+<title>Sharanya NSE PaperTrader (₹5,000 Safe Demo)</title>
+<style>
+  :root {
+    --bg: #070d1a;
+    --card: #111b2e;
+    --border: rgba(148,163,184,0.18);
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --green: #10b981;
+    --red: #ef4444;
+    --amber: #f59e0b;
+    --blue: #38bdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Noto Sans Bengali', sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 14px 14px 72px; line-height: 1.45; }
+  .header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .brand h1 { font-size: 18px; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 8px; }
+  .pill-safe { background: rgba(16,185,129,0.16); color: #34d399; border: 1px solid rgba(52,211,153,0.45); font-size: 11px; padding: 3px 8px; border-radius: 999px; font-weight: 700; display: inline-block; margin-top: 3px; }
+  .btn-row { display: flex; gap: 8px; }
+  button { background: #1e293b; color: #f8fafc; border: 1px solid var(--border); padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  button.primary { background: linear-gradient(135deg,#0284c7,#2563eb); border-color: #38bdf8; }
+  button:active { transform: scale(0.97); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+  .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
+  .val { font-size: 21px; font-weight: 800; margin-top: 4px; }
+  .sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .pos { color: var(--green); }
+  .neg { color: var(--red); }
+  .amb { color: var(--amber); }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; display: inline-block; }
+  .b-open { background: rgba(16,185,129,0.2); color: #34d399; }
+  .b-closed { background: rgba(148,163,184,0.2); color: #cbd5e1; }
+  .b-up { background: rgba(16,185,129,0.2); color: #34d399; }
+  .b-dn { background: rgba(239,68,68,0.2); color: #f87171; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 6px; }
+  th, td { text-align: left; padding: 7px 4px; border-bottom: 1px solid rgba(148,163,184,0.12); }
+  th { color: var(--muted); font-size: 11px; font-weight: 600; }
+  .trade-item { border-top: 1px solid rgba(148,163,184,0.12); padding: 9px 0; font-size: 13px; }
+  .trade-item:first-child { border-top: none; }
+  .flex-between { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 5px; background: var(--green); }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <h1>📈 NSE PaperTrader</h1>
+      <span class="pill-safe" id="safeTag">🔒 SAFE DEMO • ZERO REAL MONEY</span>
+    </div>
+    <div class="btn-row">
+      <button onclick="toggleLang()" id="langBtn">EN</button>
+      <button class="primary" onclick="refreshAll()" id="refBtn">↻ Sync</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="flex-between">
+      <div>
+        <div class="label" id="lblMarket">NSE মার্কেট ও ট্রেন্ড</div>
+        <div style="margin-top:4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <span class="badge b-closed" id="mktBadge">Loading...</span>
+          <span class="badge" id="regimeBadge">NIFTY: --</span>
+          <span class="sub" id="trialDays" style="margin:0;"></span>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <div class="label" id="lblNifty">NIFTYBEES</div>
+        <div style="font-weight:800;font-size:16px;" id="niftyLtp">--</div>
+      </div>
+    </div>
+    <div class="sub" id="lastSync" style="margin-top:8px;">Connecting to cloud...</div>
+  </div>
+
+  <div class="grid2">
+    <div class="card" style="margin:0;">
+      <div class="label" id="lblCap">পেপার ক্যাপিটাল</div>
+      <div class="val" id="cashVal">₹5,000.00</div>
+      <div class="sub" id="initCapSub">শুরু: ₹5,000.00</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="label" id="lblNet">নিট লাভ/ক্ষতি (ট্যাক্স বাদে)</div>
+      <div class="val" id="netVal">₹0.00</div>
+      <div class="sub" id="feesSub">চার্জ/STT: ₹0.00</div>
+    </div>
+  </div>
+
+  <div class="card" id="openPosCard">
+    <div class="flex-between">
+      <div class="label" id="lblOpenPos">চলমান পজিশন (LIVE MTM)</div>
+      <span class="badge b-open" id="posModeBadge">1x Cash Intraday</span>
+    </div>
+    <div id="openPosBody" class="sub" style="margin-top:8px;">কোনো ওপেন ট্রেড নেই — পরবর্তী কনফার্মড সিগন্যালের অপেক্ষায়...</div>
+  </div>
+
+  <div class="card">
+    <div class="flex-between">
+      <div class="label" id="lblRules">অটো-ট্রেডিং কৌশল ও সুরক্ষা নিয়ম</div>
+      <span class="badge b-up">Backtested 100% GW</span>
+    </div>
+    <ul id="rulesList" class="sub" style="margin-top:6px;padding-left:16px;"></ul>
+  </div>
+
+  <div class="card">
+    <div class="flex-between">
+      <div class="label" id="lblTrades">১ সপ্তাহের ক্লোজড ট্রেড ইতিহাস</div>
+      <span class="sub" id="winRateTag" style="margin:0;">Win Rate: --</span>
+    </div>
+    <div id="tradesBody" class="sub" style="margin-top:8px;">এখনও কোনো ট্রেড সম্পন্ন হয়নি।</div>
+  </div>
+
+  <div class="card">
+    <div class="flex-between">
+      <div class="label" id="lblRadar">লাইভ NSE ওয়াচলিস্ট (১৮টি শেয়ার)</div>
+      <span class="sub" id="liveTag" style="margin:0;">Cloud + NSE</span>
+    </div>
+    <table>
+      <thead><tr><th>Stock</th><th>LTP (₹)</th><th>VWAP</th><th>Diff%</th><th>Qty</th></tr></thead>
+      <tbody id="radarBody"></tbody>
+    </table>
+  </div>
+
+<script>
+const STATE_URLS = [
+  "https://raw.githubusercontent.com/swetashyamal2022-eng/delhi-web-demos/main/paper-trader/state.json",
+  "./state.json",
+  "../data/paper_state.json"
+];
+let LANG = "bn";
+let LAST_STATE = null;
+
+const TXT = {
+  bn: {
+    safe: "🔒 ১০০% সেফ পেপার ট্রেডিং • আসল টাকা নয়",
+    mkt: "NSE মার্কেট ও ট্রেন্ড",
+    cap: "পেপার ক্যাপিটাল",
+    init: "বাজেট সীমা: ₹5,000.00",
+    net: "নিট লাভ/ক্ষতি (চার্জ বাদে)",
+    open: "চলমান পজিশন (LIVE MTM)",
+    noPos: "এই মুহূর্তে কোনো ওপেন ট্রেড নেই — ০৯:৪৫–১৩:৩০ IST উইন্ডোতে নিরাপদ সিগন্যাল স্ক্যান হচ্ছে।",
+    rules: "অটো-ট্রেডিং কৌশল ও সেফটি রুল",
+    trades: "১ সপ্তাহের পেপার ট্রেড লগ",
+    noTrades: "লাইভ ৭-দিনের ট্রায়াল শুরু হয়েছে — মার্কেট খুললেই কনফার্মড ট্রেড এখানে দেখাবে।",
+    radar: "লাইভ NSE ওয়াচলিস্ট (১৮টি সাশ্রয়ী শেয়ার)",
+    rulesArr: [
+      "বাজেট লক: সর্বোচ্চ ₹৫,০০০ (১x ক্যাশ ইন্ট্রাডে, কোনো ওভারনাইট গ্যাপ বা ₹২৩.৬০ DP ফি নেই)।",
+      "নিয়ম: NIFTYBEES-এর ট্রেন্ড অনুযায়ী ±০.৮% VWAP স্ট্রেচ + ১.১x ভলিউম রিভার্সালে এন্ট্রি।",
+      "রিস্ক গার্ড: প্রতি ট্রেডে সর্বোচ্চ লস ১% (~₹৫০), টার্গেট +২%, ১.২% লাভে ব্রেকইভেন লক ও ৩:১০ PM অটো স্কয়ার-অফ।"
+    ]
+  },
+  en: {
+    safe: "🔒 100% SAFE PAPER DEMO • ZERO REAL MONEY",
+    mkt: "NSE Market & Regime",
+    cap: "Paper Capital",
+    init: "Strict Budget: ₹5,000.00",
+    net: "Net P&L (After Taxes)",
+    open: "Open Position (Live MTM)",
+    noPos: "No open paper trade right now — scanning 09:45–13:30 IST window safely.",
+    rules: "Auto-Strategy & Safety Guards",
+    trades: "7-Day Paper Trade Log",
+    noTrades: "7-day live forward trial initialized — verified NSE entries will log here.",
+    radar: "Live NSE Watchlist (18 Liquid Stocks)",
+    rulesArr: [
+      "Budget Lock: Strict ₹5,000 max (1x Cash Intraday, zero overnight gap or ₹23.60 DP fees).",
+      "Entry Edge: Nifty EMA10/20 regime + ±0.8% VWAP stretch + 1.1x volume reversal confirmation.",
+      "Risk Guard: Max 1% SL (~₹50), +2.0% TP, Breakeven Lock at +1.2%, auto square-off at 15:10 IST."
+    ]
+  }
+};
+
+function toggleLang() {
+  LANG = LANG === "bn" ? "en" : "bn";
+  document.getElementById("langBtn").textContent = LANG === "bn" ? "EN" : "BN";
+  if (LAST_STATE) render(LAST_STATE);
+}
+
+async function fetchJsonSmart(url) {
+  if (window.AndroidNseBridge && typeof window.AndroidNseBridge.fetchJson === "function") {
+    const raw = window.AndroidNseBridge.fetchJson(url);
+    if (raw) return JSON.parse(raw);
+  }
+  const res = await fetch(url + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  return await res.json();
+}
+
+async function loadState() {
+  for (const u of STATE_URLS) {
+    try {
+      const data = await fetchJsonSmart(u);
+      if (data && typeof data.cash_balance === "number") return data;
+    } catch (_) {}
+  }
+  return null;
+}
+
+async function refreshLivePrices(state) {
+  if (!state || !window.AndroidNseBridge || typeof window.AndroidNseBridge.fetchJson !== "function") return state;
+  // Directly update top radar & open position from Yahoo Finance NSE inside Android APK!
+  try {
+    const symbols = [];
+    if (state.open_position) symbols.push(state.open_position.symbol);
+    (state.watchlist_radar || []).slice(0, 6).forEach(r => { if (r.yahoo_symbol && !symbols.includes(r.yahoo_symbol)) symbols.push(r.yahoo_symbol); });
+    for (const sym of symbols) {
+      const raw = window.AndroidNseBridge.fetchJson(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?range=1d&interval=5m`);
+      const parsed = JSON.parse(raw);
+      const ltp = parsed?.chart?.result?.[0]?.meta?.regularMarketPrice;
+      if (ltp) {
+        const row = (state.watchlist_radar || []).find(x => x.yahoo_symbol === sym);
+        if (row) {
+          row.ltp = Number(ltp.toFixed(2));
+          if (row.vwap) row.vwap_diff_pct = Number((((row.ltp - row.vwap) / row.vwap) * 100).toFixed(2));
+        }
+        if (state.open_position && state.open_position.symbol === sym) {
+          state.open_position.last_ltp = Number(ltp.toFixed(2));
+          const q = state.open_position.qty, ent = state.open_position.entry;
+          state.open_position.unrealized_pnl = Number(((state.open_position.side === "LONG" ? (ltp - ent) : (ent - ltp)) * q).toFixed(2));
+        }
+      }
+    }
+    document.getElementById("liveTag").textContent = "⚡ Phone Direct NSE Live";
+  } catch (_) {}
+  return state;
+}
+
+function render(st) {
+  LAST_STATE = st;
+  const t = TXT[LANG];
+  document.getElementById("safeTag").textContent = t.safe;
+  document.getElementById("lblMarket").textContent = t.mkt;
+  document.getElementById("lblCap").textContent = t.cap;
+  document.getElementById("initCapSub").textContent = t.init;
+  document.getElementById("lblNet").textContent = t.net;
+  document.getElementById("lblOpenPos").textContent = t.open;
+  document.getElementById("lblRules").textContent = t.rules;
+  document.getElementById("lblTrades").textContent = t.trades;
+  document.getElementById("lblRadar").textContent = t.radar;
+
+  const isOpen = st.market_status === "OPEN";
+  const mktB = document.getElementById("mktBadge");
+  mktB.textContent = isOpen ? "🟢 NSE OPEN (09:15-15:30)" : "🌙 NSE CLOSED (Waiting Open)";
+  mktB.className = "badge " + (isOpen ? "b-open" : "b-closed");
+
+  const reg = st.nifty_info?.regime || "NEUTRAL";
+  const regB = document.getElementById("regimeBadge");
+  regB.textContent = "NIFTY: " + reg;
+  regB.className = "badge " + (reg === "UP" ? "b-up" : "b-dn");
+  document.getElementById("niftyLtp").textContent = st.nifty_info?.ltp ? `₹${st.nifty_info.ltp}` : "--";
+  document.getElementById("trialDays").textContent = `${st.trial_start_date} → ${st.trial_end_date}`;
+  document.getElementById("lastSync").textContent = `Last Cloud Sync: ${(st.last_scan_ist || "").replace("T", " ").slice(0, 19)} IST`;
+
+  const openUnrl = st.open_position ? Number(st.open_position.unrealized_pnl || 0) : 0;
+  const eq = Number(st.cash_balance || 5000) + openUnrl;
+  document.getElementById("cashVal").textContent = `₹${eq.toFixed(2)}`;
+  const net = Number(st.realized_net_pnl || 0) + openUnrl;
+  const netEl = document.getElementById("netVal");
+  netEl.textContent = `${net >= 0 ? "+" : ""}₹${net.toFixed(2)}`;
+  netEl.className = "val " + (net >= 0 ? "pos" : "neg");
+  document.getElementById("feesSub").textContent = `Gross: ${st.realized_gross_pnl >= 0 ? "+" : ""}₹${Number(st.realized_gross_pnl || 0).toFixed(2)} | Fees: ₹${Number(st.total_charges_paid || 0).toFixed(2)}`;
+
+  const opBody = document.getElementById("openPosBody");
+  if (st.open_position) {
+    const p = st.open_position;
+    opBody.innerHTML = `<div class="flex-between"><strong>${p.symbol} (${p.side} × ${p.qty})</strong><strong class="${p.unrealized_pnl >= 0 ? 'pos' : 'neg'}">${p.unrealized_pnl >= 0 ? '+' : ''}₹${Number(p.unrealized_pnl).toFixed(2)}</strong></div>
+      <div class="sub">Entry: ₹${p.entry} | Live LTP: ₹${p.last_ltp} | SL: ₹${p.sl} | Target: ₹${p.tp}</div>
+      <div class="sub" style="color:#93c5fd;">${p.reason || ""}</div>`;
+  } else {
+    opBody.textContent = t.noPos;
+  }
+
+  document.getElementById("rulesList").innerHTML = t.rulesArr.map(li => `<li style="margin-bottom:4px;">${li}</li>`).join("");
+
+  const closed = st.closed_trades || [];
+  const wins = closed.filter(x => x.net_pnl > 0).length;
+  document.getElementById("winRateTag").textContent = closed.length ? `Wins: ${wins}/${closed.length} (${Math.round((wins/closed.length)*100)}%)` : "Ready (0 trades)";
+  const tb = document.getElementById("tradesBody");
+  if (!closed.length) {
+    tb.textContent = t.noTrades;
+  } else {
+    tb.innerHTML = closed.map(tr => `
+      <div class="trade-item">
+        <div class="flex-between">
+          <strong>#${tr.id} ${tr.symbol} (${tr.side} ×${tr.qty})</strong>
+          <strong class="${tr.net_pnl >= 0 ? 'pos' : 'neg'}">${tr.net_pnl >= 0 ? '+' : ''}₹${tr.net_pnl.toFixed(2)}</strong>
+        </div>
+        <div class="sub">${tr.date} ${tr.entry_time_ist}→${tr.exit_time_ist} | ₹${tr.entry}→₹${tr.exit} (${tr.exit_reason}) | Fees ₹${tr.charges}</div>
+      </div>`).join("");
+  }
+
+  const rad = st.watchlist_radar || [];
+  document.getElementById("radarBody").innerHTML = rad.map(r => {
+    const d = Number(r.vwap_diff_pct || 0);
+    const cls = d <= -0.8 ? "pos" : (d >= 0.8 ? "amb" : "");
+    return `<tr><td><strong>${r.symbol}</strong></td><td>₹${r.ltp ?? "--"}</td><td>₹${r.vwap ?? "--"}</td><td class="${cls}">${d >= 0 ? "+" : ""}${d}%</td><td>${r.affordable_qty ?? 0}</td></tr>`;
+  }).join("");
+}
+
+async function refreshAll() {
+  const btn = document.getElementById("refBtn");
+  btn.textContent = "...";
+  try {
+    let st = await loadState();
+    if (st) {
+      st = await refreshLivePrices(st);
+      render(st);
+    }
+  } finally {
+    btn.textContent = "↻ Sync";
+  }
+}
+
+refreshAll();
+setInterval(refreshAll, 20000);
+</script>
+</body>
+</html>
