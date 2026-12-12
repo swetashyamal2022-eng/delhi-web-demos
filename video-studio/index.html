@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Sharanya Video Studio — Mobile Control & AI Manager</title>
+<style>
+  :root {
+    --bg: #060b18;
+    --panel: rgba(15, 23, 42, 0.92);
+    --card: rgba(20, 30, 56, 0.94);
+    --border: rgba(148, 163, 184, 0.22);
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --emerald: #10b981;
+    --rose: #f43f5e;
+    --violet: #a855f7;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at 15% 10%, #172554 0%, var(--bg) 58%, #020617 100%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans Bengali", "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(6, 11, 24, 0.94); backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .brand h1 { font-size: 16px; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 6px; }
+  .brand p { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .pill-btn {
+    border: 1px solid var(--border); background: rgba(30, 41, 59, 0.9); color: #e2e8f0;
+    border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .pill-btn.primary { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: #60a5fa; color: #fff; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 12px 14px; }
+
+  .lock-banner {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(6, 95, 70, 0.25));
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    border-radius: 16px; padding: 12px 14px; margin-bottom: 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .lock-title { font-size: 13px; font-weight: 800; color: #6ee7b7; }
+  .lock-sub { font-size: 11.5px; color: #cbd5e1; margin-top: 2px; line-height: 1.4; }
+
+  .nav-tabs {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px;
+  }
+  .nav-tab {
+    background: var(--panel); border: 1px solid var(--border); color: var(--muted);
+    padding: 9px 6px; border-radius: 12px; font-size: 12px; font-weight: 700; cursor: pointer; text-align: center;
+  }
+  .nav-tab.active {
+    background: linear-gradient(135deg, #2563eb, #4f46e5); border-color: #818cf8; color: #fff;
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+  }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 14px; margin-bottom: 12px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+  }
+  .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+  .kpi {
+    background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border); border-radius: 12px; padding: 10px;
+  }
+  .kpi-val { font-size: 20px; font-weight: 900; color: var(--gold); }
+  .kpi-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+  .channel-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .ch-pill {
+    padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    border: 1px solid var(--border); background: rgba(15, 23, 42, 0.8); color: #cbd5e1; cursor: pointer;
+  }
+  .ch-pill.active { background: var(--gold); color: #0f172a; border-color: #fde047; }
+
+  .v-card {
+    background: rgba(12, 20, 40, 0.96); border: 1px solid var(--border);
+    border-radius: 16px; padding: 13px; margin-bottom: 12px;
+  }
+  .v-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; text-transform: uppercase;
+  }
+  .b-sh { background: rgba(56, 189, 248, 0.2); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+  .b-sg { background: rgba(168, 85, 247, 0.22); color: #e9d5ff; border: 1px solid rgba(168, 85, 247, 0.45); }
+  .b-fmt { background: rgba(251, 191, 36, 0.16); color: #fde047; border: 1px solid rgba(251, 191, 36, 0.35); }
+  .b-wait { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+  .b-up { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+  .b-del { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
+  .v-title { font-size: 14px; font-weight: 800; line-height: 1.4; color: #fff; margin-bottom: 5px; }
+  .v-meta { font-size: 11.5px; color: var(--muted); margin-bottom: 10px; line-height: 1.45; }
+
+  video.preview-player {
+    width: 100%; max-height: 300px; border-radius: 12px; background: #000;
+    border: 1px solid rgba(148, 163, 184, 0.28); margin-bottom: 10px;
+  }
+  .controls-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px;
+  }
+  select, input[type="datetime-local"], input[type="text"], input[type="password"] {
+    width: 100%; background: #0b1224; color: #f8fafc; border: 1px solid var(--border);
+    border-radius: 10px; padding: 8px 10px; font-size: 12px;
+  }
+  .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .btn {
+    padding: 10px 10px; border-radius: 11px; font-size: 12px; font-weight: 800;
+    border: none; cursor: pointer; display: inline-flex; justify-content: center; align-items: center; gap: 5px;
+    text-decoration: none;
+  }
+  .btn-approve { background: linear-gradient(135deg, #059669, #10b981); color: #fff; }
+  .btn-delete { background: rgba(244, 63, 94, 0.16); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.45); }
+  .btn-dl { background: rgba(56, 189, 248, 0.16); color: #bae6fd; border: 1px solid rgba(56, 189, 248, 0.35); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th, td { padding: 7px 6px; border-bottom: 1px solid rgba(148, 163, 184, 0.15); text-align: left; }
+  th { color: var(--accent); font-weight: 800; }
+
+  .chat-box {
+    height: 330px; overflow-y: auto; background: rgba(6, 11, 24, 0.85);
+    border: 1px solid var(--border); border-radius: 12px; padding: 10px; margin-bottom: 10px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .msg { padding: 9px 11px; border-radius: 12px; font-size: 12.5px; line-height: 1.45; max-width: 90%; }
+  .msg.ai { background: rgba(30, 58, 138, 0.45); border: 1px solid rgba(96, 165, 250, 0.3); align-self: flex-start; }
+  .msg.user { background: rgba(16, 185, 129, 0.25); border: 1px solid rgba(52, 211, 153, 0.35); align-self: flex-end; }
+  .chat-input-row { display: flex; gap: 8px; }
+  .quick-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .q-chip {
+    font-size: 11px; padding: 5px 9px; border-radius: 999px; background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.3); color: #bae6fd; cursor: pointer;
+  }
+  .hidden { display: none !important; }
+  .toast {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    background: #0f172a; border: 1px solid var(--accent); color: #fff;
+    padding: 10px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; z-index: 999;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <h1>🎬 Sharanya Video Studio</h1>
+    <p id="syncStamp">Loading cloud governance state...</p>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <button class="pill-btn" onclick="openSetup()">🔑 Connect</button>
+    <button class="pill-btn primary" onclick="refreshState(true)">↻ Sync</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="lock-banner">
+    <div>
+      <div class="lock-title">🔒 Zero-Auto-Upload Shield Active (অটো-ইউটিউব লকড)</div>
+      <div class="lock-sub" id="lockVerdict">কোনো ভিডিও আপনার অনুমোদন ছাড়া YouTube-এ যাবে না। আগে প্রিভিউ দেখে তারপর Force Upload করুন।</div>
+    </div>
+  </div>
+
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="switchTab('queue', this)">🎥 Approve</button>
+    <button class="nav-tab" onclick="switchTab('daily', this)">📅 Daily</button>
+    <button class="nav-tab" onclick="switchTab('aichat', this)">🤖 AI Chat</button>
+    <button class="nav-tab" onclick="switchTab('drive', this)">📁 Drive/APK</button>
+  </div>
+
+  <!-- TAB 1: APPROVAL QUEUE -->
+  <div id="tab-queue">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-val" id="kAwait">0</div><div class="kpi-lbl">Awaiting Approval</div></div>
+      <div class="kpi"><div class="kpi-val" id="kToday" style="color:#38bdf8;">0</div><div class="kpi-lbl">Generated Today</div></div>
+      <div class="kpi"><div class="kpi-val" id="kUp" style="color:#10b981;">0</div><div class="kpi-lbl">Approved &amp; Live</div></div>
+    </div>
+
+    <div class="channel-pills">
+      <button class="ch-pill active" onclick="filterChannel('all', this)">সব চ্যানেল</button>
+      <button class="ch-pill" onclick="filterChannel('sharanya', this)">Sharanya Education Hub</button>
+      <button class="ch-pill" onclick="filterChannel('sahaj_ganit', this)">সহজ গণিত</button>
+    </div>
+
+    <div id="videoList"></div>
+  </div>
+
+  <!-- TAB 2: DATE-WISE BREAKDOWN & AI MANAGER HEALTH -->
+  <div id="tab-daily" class="hidden">
+    <div class="card">
+      <div style="font-size:14px;font-weight:800;margin-bottom:8px;color:var(--gold);">📅 তারিখ-অনুযায়ী ভিডিও রিপোর্ট (Date-Wise Sources)</div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>তারিখ</th><th>মোট</th><th>SEH Short</th><th>SEH Long</th><th>SG Short</th><th>SG Long</th><th>SG Concept</th><th>সোর্স</th>
+            </tr>
+          </thead>
+          <tbody id="dailyTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-size:14px;font-weight:800;margin-bottom:8px;color:#6ee7b7;">🛡️ বন্ধ করা অটো-আপলোডার তালিকা (Governance Audit)</div>
+      <ul id="auditList" style="padding-left:18px;font-size:12px;line-height:1.7;color:#cbd5e1;"></ul>
+    </div>
+  </div>
+
+  <!-- TAB 3: INTERACTIVE AI VIDEO MANAGER CHAT -->
+  <div id="tab-aichat" class="hidden">
+    <div class="card">
+      <div style="font-size:14px;font-weight:800;margin-bottom:6px;color:var(--accent);">🤖 ২৪/৭ AI ভিডিও ম্যানেজার চ্যাট</div>
+      <p style="font-size:11.5px;color:var(--muted);margin-bottom:10px;">ভিডিও স্ট্যাটাস, কোন সোর্স থেকে কটা তৈরি হয়েছে, বা পরিবর্তন করার নির্দেশ বাংলায়/ইংরেজিতে লিখুন।</p>
+      <div class="quick-chips">
+        <span class="q-chip" onclick="sendQuickChat('আজ কটা ভিডিও তৈরি হয়েছে এবং সব ঠিক চলছে?')">আজ কটা ভিডিও হয়েছে?</span>
+        <span class="q-chip" onclick="sendQuickChat('কোন সোর্স থেকে কোন চ্যানেলে ভিডিও এসেছে?')">কোন সোর্স থেকে এল?</span>
+        <span class="q-chip" onclick="sendQuickChat('কেনো কোনো ভিডিও সরাসরি ইউটিউবে আপলোড হচ্ছে না তো?')">অটো-আপলোড চেক করো</span>
+      </div>
+      <div class="chat-box" id="chatBox"></div>
+      <div class="chat-input-row">
+        <input type="text" id="chatInput" placeholder="AI ম্যানেজারকে প্রশ্ন বা নির্দেশ লিখুন..." onkeydown="if(event.key==='Enter')sendChat()">
+        <button class="btn btn-approve" style="padding:8px 14px;" onclick="sendChat()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 4: GOOGLE DRIVE / SHEET / APK SETUP -->
+  <div id="tab-drive" class="hidden">
+    <div class="card">
+      <div style="font-size:14px;font-weight:800;margin-bottom:6px;color:var(--gold);">📥 ডাইরেক্ট APK ও Google Drive / Sheet কন্ট্রোল</div>
+      <p style="font-size:12px;color:#cbd5e1;line-height:1.55;margin-bottom:10px;">
+        ইউএসবি ছাড়াই এই APK ফাইলটি ডাউনলোড করে ফোনে ইনস্টল করুন অথবা Google Sheet (`📹_Video_Control_Hub`) থেকে সরাসরি শর্টস/লং ভিডিও কন্ট্রোল করুন।
+      </p>
+      <div class="btn-row" style="margin-bottom:10px;">
+        <a class="btn btn-approve" id="apkLinkBtn" href="https://pub-e03f8cfe21954f6c99530e661c7311ce.r2.dev/video-studio/SharanyaVideoStudio.apk" target="_blank">⬇️ Download APK</a>
+        <a class="btn btn-dl" href="https://docs.google.com/spreadsheets/d/1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY/edit" target="_blank">📊 Open Master Sheet</a>
+      </div>
+      <button class="btn btn-dl" style="width:100%;" onclick="syncPersonalDriveViaGas()">📁 Sync 'ইউটিউব ভিডিও অ্যাপ' &amp; MP4s into My Drive</button>
+    </div>
+
+    <div class="card" id="setupBox">
+      <div style="font-size:14px;font-weight:800;margin-bottom:8px;color:var(--accent);">🔑 Cloud Control Keys (শুধুমাত্র আপনার ফোনে সেভ থাকবে)</div>
+      <label style="font-size:11px;color:var(--muted);">Apps Script Web App URL (Optional Direct Drive/Sheet/AI Sync)</label>
+      <input type="text" id="cfgGasUrl" placeholder="https://script.google.com/macros/s/.../exec" style="margin:4px 0 8px;">
+      <label style="font-size:11px;color:var(--muted);">GitHub Owner PAT (1-Tap YouTube Force-Upload Trigger)</label>
+      <input type="password" id="cfgGhPat" placeholder="ghp_..." style="margin:4px 0 8px;">
+      <label style="font-size:11px;color:var(--muted);">Gemini API Key (Direct Live AI Chat on Phone)</label>
+      <input type="password" id="cfgGemKey" placeholder="AIza..." style="margin:4px 0 10px;">
+      <button class="btn btn-approve" style="width:100%;" onclick="saveSetup()">💾 Save Keys Securely on Phone</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script>
+const STATE_URLS = [
+  "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/state.json",
+  "./state.json",
+  "file:///android_asset/state.json"
+];
+const SHEET_URL = "https://docs.google.com/spreadsheets/d/1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY/edit";
+let APP_STATE = { videos: [], daily_summary: [], ai_report: {} };
+let ACTIVE_CHANNEL = "all";
+let CHAT_HISTORY = [];
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.remove("hidden");
+  setTimeout(() => el.classList.add("hidden"), 3200);
+}
+
+function switchTab(id, btn) {
+  ["queue", "daily", "aichat", "drive"].forEach(t => {
+    document.getElementById("tab-" + t).classList.toggle("hidden", t !== id);
+  });
+  document.querySelectorAll(".nav-tab").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+}
+
+function openSetup() {
+  const tabs = document.querySelectorAll(".nav-tab");
+  switchTab("drive", tabs[3]);
+}
+
+function loadCfg() {
+  document.getElementById("cfgGasUrl").value = localStorage.getItem("svs_gas_url") || "";
+  document.getElementById("cfgGhPat").value = localStorage.getItem("svs_gh_pat") || "";
+  document.getElementById("cfgGemKey").value = localStorage.getItem("svs_gem_key") || "";
+}
+
+function saveSetup() {
+  localStorage.setItem("svs_gas_url", document.getElementById("cfgGasUrl").value.trim());
+  localStorage.setItem("svs_gh_pat", document.getElementById("cfgGhPat").value.trim());
+  localStorage.setItem("svs_gem_key", document.getElementById("cfgGemKey").value.trim());
+  showToast("✅ ফোনে সেটিংস সেভ করা হয়েছে!");
+}
+
+async function fetchJsonSafe(url) {
+  try {
+    const r = await fetch(url + (url.startsWith("http") ? "?t=" + Date.now() : ""));
+    if (r.ok) return await r.json();
+  } catch (e) {}
+  if (window.AndroidStudioBridge && url.startsWith("https://")) {
+    try {
+      const txt = window.AndroidStudioBridge.fetchJson(url);
+      if (txt) return JSON.parse(txt);
+    } catch (e) {}
+  }
+  return null;
+}
+
+async function refreshState(toastOnOk) {
+  for (const u of STATE_URLS) {
+    const d = await fetchJsonSafe(u);
+    if (d && Array.isArray(d.videos)) {
+      APP_STATE = d;
+      renderAll();
+      if (toastOnOk) showToast("✅ ক্লাউড ডেটা আপডেট হয়েছে!");
+      return;
+    }
+  }
+}
+
+function filterChannel(ch, btn) {
+  ACTIVE_CHANNEL = ch;
+  document.querySelectorAll(".ch-pill").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  renderVideos();
+}
+
+function getLocalOverrides() {
+  try { return JSON.parse(localStorage.getItem("svs_overrides") || "{}"); } catch { return {}; }
+}
+
+function setLocalOverride(vid, status) {
+  const ov = getLocalOverrides();
+  ov[vid] = status;
+  localStorage.setItem("svs_overrides", JSON.stringify(ov));
+}
+
+function renderAll() {
+  const rep = APP_STATE.ai_report || {};
+  document.getElementById("syncStamp").textContent = "Updated: " + (rep.checked_at_ist || APP_STATE.generated_at_ist || "Ready");
+  if (rep.verdict_bn) document.getElementById("lockVerdict").textContent = rep.verdict_bn;
+  if (APP_STATE.apk_download_url) document.getElementById("apkLinkBtn").href = APP_STATE.apk_download_url;
+
+  const ov = getLocalOverrides();
+  const vids = (APP_STATE.videos || []).map(v => ov[v.id] ? { ...v, status: ov[v.id] } : v).filter(v => v.status !== "DELETED");
+  const awaitCnt = vids.filter(v => v.status !== "UPLOADED").length;
+  const upCnt = vids.filter(v => v.status === "UPLOADED").length;
+  const todayCnt = (rep.today_stats && rep.today_stats.total) || vids.filter(v => v.date_ist === rep.today_ist).length;
+
+  document.getElementById("kAwait").textContent = awaitCnt;
+  document.getElementById("kToday").textContent = todayCnt;
+  document.getElementById("kUp").textContent = upCnt;
+
+  renderVideos();
+  renderDailyTable();
+  renderAudit();
+  if (CHAT_HISTORY.length === 0) {
+    addChatBubble("ai", "নমস্কার শ্যামল! আমি আপনার ২৪/৭ AI ভিডিও ম্যানেজার। " + (rep.verdict_bn || "আজকের ভিডিও স্ট্যাটাস রেডি আছে—প্রিভিউ দেখে Force Upload বা ডিলিট করুন।"));
+  }
+}
+
+function renderVideos() {
+  const container = document.getElementById("videoList");
+  const ov = getLocalOverrides();
+  const vids = (APP_STATE.videos || [])
+    .map(v => ov[v.id] ? { ...v, status: ov[v.id] } : v)
+    .filter(v => v.status !== "DELETED")
+    .filter(v => ACTIVE_CHANNEL === "all" || v.channel === ACTIVE_CHANNEL);
+
+  if (!vids.length) {
+    container.innerHTML = '<div class="card" style="text-align:center;color:var(--muted);">এই ফিল্টারে কোনো ভিডিও নেই।</div>';
+    return;
+  }
+
+  container.innerHTML = vids.map((v, idx) => {
+    const isSg = v.channel === "sahaj_ganit";
+    const chLabel = isSg ? "সহজ গণিত" : "Sharanya Education Hub";
+    const fmtLabel = String(v.video_format || "short").toUpperCase();
+    const st = String(v.status || "AWAITING_APPROVAL").toUpperCase();
+    const stCls = st === "UPLOADED" ? "b-up" : "b-wait";
+    const previewHtml = v.preview_r2_url
+      ? `<video class="preview-player" controls playsinline preload="none" src="${v.preview_r2_url}"></video>`
+      : `<div style="padding:10px;border-radius:10px;background:rgba(15,23,42,0.7);font-size:11.5px;color:#94a3b8;margin-bottom:8px;">📁 Preview file stored cleanly (${v.file_mb || '?'} MB) — R2 preview sync pending.</div>`;
+
+    const actionArea = st === "UPLOADED"
+      ? `<div class="btn-row"><a class="btn btn-approve" href="${v.youtube_url || 'https://youtube.com'}" target="_blank">▶️ Watch on YouTube</a><button class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Hide/Delete</button></div>`
+      : `
+        <div class="controls-row">
+          <select id="priv_${idx}">
+            <option value="unlisted" selected>Unlisted (সেভ)</option>
+            <option value="public">Public (সরাসরি পাবলিক)</option>
+            <option value="private">Private (শুধু নিজের জন্য)</option>
+          </select>
+          <input type="text" id="sched_${idx}" placeholder="Time IST e.g. 16:30 (অথবা খালি)">
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-approve" onclick="forceUpload('${v.id}', ${idx})">✅ Force Upload</button>
+          <button class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Delete</button>
+        </div>
+      `;
+
+    return `
+      <div class="v-card">
+        <div class="v-head">
+          <div class="badges">
+            <span class="badge ${isSg ? 'b-sg' : 'b-sh'}">${chLabel}</span>
+            <span class="badge b-fmt">${fmtLabel}</span>
+            <span class="badge ${stCls}">${st}</span>
+          </div>
+          <span style="font-size:11px;color:#94a3b8;">${v.date_ist || ""}</span>
+        </div>
+        <div class="v-title">${v.title || v.chapter_code}</div>
+        <div class="v-meta">
+          🔎 Source: <b>${v.source_pipeline || "Pipeline"}</b> &bull; Code: <code>${v.chapter_code}</code><br>
+          ⏱️ Duration: ${v.duration_sec ? v.duration_sec + "s" : "N/A"} &bull; Size: ${v.file_mb || "?"} MB
+        </div>
+        ${previewHtml}
+        ${actionArea}
+      </div>
+    `;
+  }).join("");
+}
+
+function renderDailyTable() {
+  const tbody = document.getElementById("dailyTableBody");
+  const rows = APP_STATE.daily_summary || [];
+  tbody.innerHTML = rows.map(r => `
+    <tr>
+      <td><b>${r.date_ist}</b></td>
+      <td>${r.total}</td>
+      <td>${r.sharanya_short}</td>
+      <td>${r.sharanya_long}</td>
+      <td>${r.sahaj_short}</td>
+      <td>${r.sahaj_long}</td>
+      <td>${r.sahaj_concept}</td>
+      <td style="font-size:10.5px;color:#94a3b8;">${(r.sources || []).join(", ")}</td>
+    </tr>
+  `).join("") || '<tr><td colspan="8">কোনো ডেটা পাওয়া যায়নি।</td></tr>';
+}
+
+function renderAudit() {
+  const ul = document.getElementById("auditList");
+  const dis = (APP_STATE.ai_report && APP_STATE.ai_report.disabled_auto_uploaders) || [];
+  ul.innerHTML = dis.map(item => `<li><code>${item}</code> — <b style="color:#6ee7b7;">LOCKED</b></li>`).join("");
+}
+
+async function forceUpload(vid, idx) {
+  const v = (APP_STATE.videos || []).find(x => x.id === vid);
+  if (!v) return;
+  const priv = document.getElementById("priv_" + idx)?.value || "unlisted";
+  const sched = document.getElementById("sched_" + idx)?.value.trim() || "";
+  const ghPat = localStorage.getItem("svs_gh_pat") || "";
+  const gasUrl = localStorage.getItem("svs_gas_url") || "";
+
+  let triggered = false;
+  if (ghPat) {
+    try {
+      const resp = await fetch("https://api.github.com/repos/swetashyamal2022-eng/sharanya-video-studio/actions/workflows/force_publish_video.yml/dispatches", {
+        method: "POST",
+        headers: { "Authorization": "token " + ghPat, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: {
+            video_id: v.id,
+            channel: v.channel,
+            title: v.title || v.chapter_code,
+            r2_url: v.preview_r2_url || "",
+            privacy_status: priv,
+            publish_time_ist: sched,
+            force_upload: true
+          }
+        })
+      });
+      if (resp.status === 204 || resp.ok) {
+        triggered = true;
+        setLocalOverride(vid, "FORCE_APPROVED");
+        renderAll();
+        showToast("🚀 GitHub-এ Force Upload ট্রিগার হয়েছে (" + priv + ")!");
+      }
+    } catch (e) {}
+  }
+
+  if (!triggered && gasUrl) {
+    try {
+      const r = await fetch(gasUrl, {
+        method: "POST",
+        body: JSON.stringify({ action: "force_approve", videoId: vid, privacy: priv, scheduleIst: sched })
+      });
+      if (r.ok) {
+        triggered = true;
+        setLocalOverride(vid, "FORCE_APPROVED");
+        renderAll();
+        showToast("✅ Google Sheet-এ FORCE_APPROVED মার্ক হয়েছে!");
+      }
+    } catch (e) {}
+  }
+
+  if (!triggered) {
+    showToast("🔑 Connect-এ GH PAT / Apps Script দিন অথবা Master Sheet খুলে Status='FORCE_UPLOAD' করুন");
+    if (confirm("ফোন থেকে অটো ট্রিগার করতে GH PAT বা Apps Script URL লাগবে। Master Sheet খুলে সরাসরি FORCE_UPLOAD করতে চান?")) {
+      window.open(SHEET_URL, "_blank");
+    }
+  }
+}
+
+async function deleteVideo(vid) {
+  if (!confirm("সত্যিই এই ভিডিওটি লিস্ট ও ড্রাইভ থেকে ডিলিট করতে চান?")) return;
+  const gasUrl = localStorage.getItem("svs_gas_url") || "";
+  setLocalOverride(vid, "DELETED");
+  renderAll();
+  if (gasUrl) {
+    try {
+      await fetch(gasUrl, { method: "POST", body: JSON.stringify({ action: "delete_video", videoId: vid }) });
+    } catch (e) {}
+  }
+  showToast("🗑️ ভিডিও রিমুভ/ডিলিট মার্ক করা হয়েছে!");
+}
+
+async function syncPersonalDriveViaGas() {
+  const gasUrl = localStorage.getItem("svs_gas_url") || "";
+  if (!gasUrl) {
+    showToast("⚠️ আগে Connect থেকে Apps Script Web App URL সেভ করুন!");
+    return;
+  }
+  showToast("⏳ Google Drive-এ 'ইউটিউব ভিডিও অ্যাপ' ফোল্ডার সিঙ্ক হচ্ছে...");
+  try {
+    const r = await fetch(gasUrl + "?action=sync_drive");
+    const d = await r.json();
+    showToast(d.ok ? "✅ Drive ফোল্ডার ও APK সিঙ্ক সফল!" : "❌ এরর: " + (d.error || "Unknown"));
+  } catch (e) {
+    showToast("❌ নেটওয়ার্ক এরর: " + e.message);
+  }
+}
+
+function addChatBubble(role, text) {
+  CHAT_HISTORY.push({ role, text });
+  const box = document.getElementById("chatBox");
+  const div = document.createElement("div");
+  div.className = "msg " + role;
+  div.textContent = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+
+function buildLocalAiReply(q) {
+  const rep = APP_STATE.ai_report || {};
+  const today = rep.today_stats || {};
+  const vids = APP_STATE.videos || [];
+  const low = q.toLowerCase();
+  if (low.includes("অটো") || low.includes("auto") || low.includes("ইউটিউব") || low.includes("লক")) {
+    return "🔒 সমস্ত পুরোনো ও নতুন অটো-আপলোডার (GitHub auto_shorts, NEW_render_only_v9, offline_batch_worker, wifi_watchdog ও Apps Script auto-publish) বন্ধ করা হয়েছে। আপনার Force Upload অনুমোদন ছাড়া কোনো ভিডিও YouTube-এ যাবে না।";
+  }
+  if (low.includes("সোর্স") || low.includes("source")) {
+    const sources = [...new Set(vids.map(v => v.source_pipeline).filter(Boolean))];
+    return `📡 সক্রিয় সোর্সসমূহ: ${sources.join(", ") || "Sharanya Vault, Sahaj Ganit Bank"}। মোট ${vids.length}টি ভিডিও ট্র্যাকড আছে (SEH Short: ${today.sharanya_short || 0}, SEH Long: ${today.sharanya_long || 0}, SG Short: ${today.sahaj_short || 0}, SG Long: ${today.sahaj_long || 0}, SG Concept: ${today.sahaj_concept || 0})।`;
+  }
+  return `📊 আজ (${rep.today_ist || "Today"}): মোট ${today.total || 0}টি ভিডিও তৈরি হয়েছে, যার মধ্যে ${today.awaiting_approval || 0}টি অ্যাপ্রুভালের অপেক্ষায় এবং ${today.uploaded || 0}টি আপলোড হয়েছে। ${rep.verdict_bn || ""}`;
+}
+
+function sendQuickChat(text) {
+  document.getElementById("chatInput").value = text;
+  sendChat();
+}
+
+async function sendChat() {
+  const inp = document.getElementById("chatInput");
+  const q = inp.value.trim();
+  if (!q) return;
+  inp.value = "";
+  addChatBubble("user", q);
+
+  const gemKey = localStorage.getItem("svs_gem_key") || "";
+  const gasUrl = localStorage.getItem("svs_gas_url") || "";
+  if (gemKey) {
+    try {
+      const ctx = JSON.stringify({ ai_report: APP_STATE.ai_report, daily: (APP_STATE.daily_summary || []).slice(0, 4), count: (APP_STATE.videos || []).length });
+      const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=" + encodeURIComponent(gemKey), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: "তুমি শ্যামলের ২৪/৭ ইউটিউব AI ম্যানেজার। লাইভ ডেটা দেখে সংক্ষিপ্ত ও স্পষ্ট বাংলায় উত্তর দাও।\nLive Data: " + ctx + "\n\nQuestion: " + q }] }]
+        })
+      });
+      const data = await res.json();
+      const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (txt) { addChatBubble("ai", txt); return; }
+    } catch (e) {}
+  }
+  if (gasUrl) {
+    try {
+      const r = await fetch(gasUrl + "?action=chat_ai&prompt=" + encodeURIComponent(q));
+      const d = await r.json();
+      if (d && d.reply) { addChatBubble("ai", d.reply); return; }
+    } catch (e) {}
+  }
+  addChatBubble("ai", buildLocalAiReply(q));
+}
+
+loadCfg();
+refreshState(false);
+</script>
+</body>
+</html>
