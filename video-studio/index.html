@@ -430,7 +430,8 @@
       <input type="password" id="cfgGhPatInput" placeholder="ghp_...">
       <label class="fld-lbl">Gemini API Keys (কমা বা নতুন লাইনে সবগুলো দিন)</label>
       <textarea id="cfgGeminiKeysInput" style="min-height:56px;" placeholder="AIzaSy..."></textarea>
-      <button class="btn btn-approve" style="width:100%;margin-top:6px;" onclick="saveVaultTokens()">🔐 কী যাচাই ও সেভ করুন (PC + Cloud + ডিভাইস)</button>
+      <button class="btn btn-approve" style="width:100%;margin-top:6px;" onclick="saveVaultTokens()">🔐 কী যাচাই ও সেভ করুন (PC + Cloud + Sheet)</button>
+      <button class="btn btn-dl hidden" id="btnCopyMobilePair" style="width:100%;margin-top:6px;" onclick="copyMobilePairingLink()">📱 ফোনের জন্য ১-ক্লিক সেটআপ লিংক কপি করুন (PC Only)</button>
       <div id="vaultSaveResult" class="seo-box hidden" style="margin-top:6px;"></div>
     </div>
 
@@ -617,6 +618,23 @@ async function saveVaultTokens() {
   showToast("✅ এই ডিভাইসের প্রাইভেট স্টোরেজে সেভ হয়েছে!");
 }
 
+async function copyMobilePairingLink() {
+  if (!IS_LOCAL_DESKTOP) return;
+  try {
+    const r = await fetchWithTimeout("/api/mobile_pairing_link", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" }, 10000);
+    const d = await r.json();
+    if (d.ok && d.url) {
+      await navigator.clipboard?.writeText(d.url).catch(() => {});
+      const outEl = document.getElementById("vaultSaveResult");
+      if (outEl) {
+        outEl.classList.remove("hidden");
+        outEl.textContent = "📱 এই প্রাইভেট লিংকটি শুধু নিজের ফোনে পাঠিয়ে ওপেন করুন (GitHub-এ সেভ হয়নি):\n" + d.url;
+      }
+      showToast("✅ ফোনের সেটআপ লিংক কপি হয়েছে!");
+    }
+  } catch (e) { showToast("❌ লিংক তৈরি ব্যর্থ"); }
+}
+
 function updateEnvironmentBadges() {
   const kCount = getGeminiPool().length;
   const badge = document.getElementById("keyHealthBadge");
@@ -625,6 +643,7 @@ function updateEnvironmentBadges() {
     titleEl.textContent = "🖥️ Desktop Studio Mode Connected · প্রাইভেট .env ও Fast Render সচল";
     badge.textContent = "PC 10-Key Engine";
     document.getElementById("aiEngineBadge").textContent = "PC Gemini 3.1/3.5";
+    document.getElementById("btnCopyMobilePair")?.classList.remove("hidden");
   } else if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.isAppNative === "function") {
     titleEl.textContent = "📱 Android APK Mode Connected · প্রাইভেট ডিভাইস ভল্ট ও ক্লাউড রেন্ডার";
     badge.textContent = kCount ? `APK ${kCount}-Key Pool READY` : "APK Cloud Mode (Add Keys in Tools)";
