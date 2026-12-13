@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "updated_at_ist": "2026-12-13 14:35:00 IST",
-  "changelog_bn": "v1.4.2: সক্রিয় AQ/AIza Gemini 3.1/3.5/3.8 পুল, ডাবল-বাইন্ড-মুক্ত Desktop App v1.4.2, এবং ব্যক্তিগত ড্রাইভ APK বিল্ড",
+  "version": "1.4.3",
+  "updated_at_ist": "2026-12-13 15:15:00 IST",
+  "changelog_bn": "v1.4.3: ডাইরেক্ট লোকাল+ক্লাউড YouTube Publish ফিক্স, রিফ্রেশ-ফ্রি Live UI, জিরো রিসেট ও WebView ক্যাশ ফিক্স",
   "apk_url": "https://drive.google.com/file/d/1ByDHdRq2Fg8JhdHqfSM0ftSMDdXL4M5r/view?usp=drivesdk",
   "auto_check_status": "HEALTHY_0_BUGS"
 }
