@@ -158,6 +158,15 @@
   .modal-card { background: #0f172a; border: 1px solid var(--accent); border-radius: 16px; padding: 13px; width: 100%; max-width: 620px; max-height: 88vh; overflow-y: auto; }
   .hidden { display: none !important; }
   .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: #0f172a; border: 1px solid var(--accent); color: #fff; padding: 10px 16px; border-radius: 999px; font-size: 12px; font-weight: 700; z-index: 999; box-shadow: 0 10px 30px rgba(0,0,0,0.65); max-width: 92vw; text-align: center; }
+  .ota-banner { background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(16, 185, 129, 0.2)); border: 1px solid var(--gold); border-radius: 13px; padding: 10px 12px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  @media (max-width: 540px) {
+    .nav-tabs { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .nav-tab { padding: 10px 4px; font-size: 11.5px; }
+    .video-grid { grid-template-columns: 1fr; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .controls-row { grid-template-columns: 1fr; }
+    .btn { padding: 10px 8px; font-size: 11.5px; }
+  }
 </style>
 </head>
 <body>
@@ -182,6 +191,14 @@
       <div class="sub" id="envModeSub">দৈনিক ৬টি ভিডিও (২টি বড় + ৪টি ছোট · Sharanya + সহজ গণিত) সম্পূর্ণ স্বয়ংক্রিয়ভাবে প্রিভিউ কিউ-তে আসে।</div>
     </div>
     <span class="badge b-up" id="keyHealthBadge">AI Checking...</span>
+  </div>
+
+  <div id="autoUpdateBanner" class="ota-banner hidden">
+    <div>
+      <div id="otaBannerTitle" style="font-size:12px;font-weight:800;color:var(--gold);">🚀 নতুন স্টুডিও আপডেট উপলব্ধ</div>
+      <div id="otaBannerSub" style="font-size:11px;color:#e2e8f0;margin-top:2px;"></div>
+    </div>
+    <button class="pill-btn gold" id="btnOtaUpgradeNow" onclick="installAvailableUpdate()">⬇️ এখনই আপডেট নিন</button>
   </div>
 
   <div id="liveTracker" class="live-tracker hidden">
@@ -502,19 +519,28 @@
 <div id="toast" class="toast hidden"></div>
 
 <script>
-const LOCAL_APP_VERSION = "1.4.4";
+const LOCAL_APP_VERSION = "1.4.5";
 const IS_LOCAL_DESKTOP = (location.hostname === "127.0.0.1" || location.hostname === "localhost") && location.protocol.startsWith("http");
+const URL_PARAMS = new URLSearchParams(location.search);
+const NATIVE_APK_VER = Number(
+  (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.getApkVersionCode === "function" ? window.AndroidStudioBridge.getApkVersionCode() : 0)
+  || URL_PARAMS.get("apkver")
+  || URL_PARAMS.get("appver")
+  || 0
+);
 const STATE_URLS = IS_LOCAL_DESKTOP
   ? ["/api/state", "./state.json"]
   : [
+      "https://raw.githubusercontent.com/swetashyamal2022-eng/delhi-web-demos/main/video-studio/state.json",
       "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/state.json",
       "./state.json",
       "file:///android_asset/state.json"
     ];
 const VERSION_URL = IS_LOCAL_DESKTOP
   ? "/version.json"
-  : "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/version.json";
+  : "https://raw.githubusercontent.com/swetashyamal2022-eng/delhi-web-demos/main/video-studio/version.json";
 const INBUILT_GAS_URL = "https://script.google.com/macros/s/AKfycbxYFFIucWY0xA7nRV-85zv76zQwQ-ludnjkmSU6rQ6y241-fFreLyoCi-NuO-WF02yw/exec";
+let PENDING_UPDATE_INFO = null;
 
 // Absorb optional private #setup=base64 fragment for mobile Chrome pairing without hardcoding secrets in public HTML
 (function absorbHashSetup() {
@@ -594,6 +620,65 @@ async function fetchWithTimeout(url, options = {}, ms = 30000) {
   }
 }
 
+async function httpGetTextSafe(url, headers = {}, ms = 12000) {
+  try {
+    const r = await fetchWithTimeout(url, { headers, cache: "no-store" }, ms);
+    if (r.ok) return { ok: true, status: r.status, text: await r.text() };
+    if (r.status) return { ok: false, status: r.status, text: "" };
+  } catch (e) {}
+  try {
+    if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.fetchJsonWithAuth === "function") {
+      const auth = headers.Authorization || headers.authorization || "";
+      const txt = window.AndroidStudioBridge.fetchJsonWithAuth(url, auth);
+      if (txt) return { ok: true, status: 200, text: txt };
+    }
+  } catch (e) {}
+  return { ok: false, status: 0, text: "" };
+}
+
+async function httpPostJsonSafe(url, headers = {}, bodyObj = {}, ms = 45000) {
+  const bodyStr = typeof bodyObj === "string" ? bodyObj : JSON.stringify(bodyObj);
+  const reqHdr = { "Content-Type": "application/json", ...headers };
+  try {
+    const r = await fetchWithTimeout(url, { method: "POST", headers: reqHdr, body: bodyStr }, ms);
+    const txt = await r.text();
+    return { ok: r.ok, status: r.status, text: txt };
+  } catch (e) {}
+  try {
+    if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.postJson === "function") {
+      const raw = window.AndroidStudioBridge.postJson(url, JSON.stringify(reqHdr), bodyStr);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        const st = Number(parsed.status || 0);
+        return { ok: st >= 200 && st < 300, status: st, text: String(parsed.body || "") };
+      }
+    }
+  } catch (e) {}
+  return { ok: false, status: 0, text: "" };
+}
+
+function openExternalSafe(url) {
+  if (!url) return;
+  try {
+    if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.openExternalUrl === "function") {
+      window.AndroidStudioBridge.openExternalUrl(url);
+      return;
+    }
+  } catch (e) {}
+  window.open(url, "_blank");
+}
+
+async function fetchGithubRawNoCache(pathInDemosRepo) {
+  const pat = getGhPat();
+  if (!pat) return null;
+  const apiUrl = `https://api.github.com/repos/swetashyamal2022-eng/delhi-web-demos/contents/${pathInDemosRepo}?ref=main&t=${Date.now()}`;
+  const res = await httpGetTextSafe(apiUrl, { "Authorization": "token " + pat, "Accept": "application/vnd.github.raw+json" }, 10000);
+  if (res.ok && res.text) {
+    try { return JSON.parse(res.text); } catch (e) {}
+  }
+  return null;
+}
+
 async function saveVaultTokens() {
   const pat = (document.getElementById("cfgGhPatInput")?.value || "").trim();
   const keys = (document.getElementById("cfgGeminiKeysInput")?.value || "").trim();
@@ -656,18 +741,66 @@ function updateEnvironmentBadges() {
   }
 }
 
-// === OTA VERSION UPDATE CHECKER (REQUIRED CONTRACT) ===
+// === OTA VERSION UPDATE CHECKER (ZERO-DELAY AUTO-UPDATE) ===
+function installAvailableUpdate() {
+  if (!PENDING_UPDATE_INFO) { checkAppUpdate(true); return; }
+  const v = PENDING_UPDATE_INFO;
+  const remoteVer = String(v.version || "").trim();
+  const remoteApkVer = Number(v.apk_version || 0);
+  if (remoteApkVer && NATIVE_APK_VER && remoteApkVer > NATIVE_APK_VER && v.apk_url && !IS_LOCAL_DESKTOP) {
+    openExternalSafe(v.apk_url);
+    return;
+  }
+  if (!IS_LOCAL_DESKTOP) {
+    const cleanVer = remoteVer.replace(/\./g, "") || Date.now();
+    location.replace(location.pathname + "?apkver=" + (NATIVE_APK_VER || 145) + "&v=" + cleanVer + "&t=" + Date.now());
+  } else {
+    refreshState(true);
+  }
+}
+
 async function checkAppUpdate(userTriggered) {
   try {
-    const r = await fetchWithTimeout(VERSION_URL + "?t=" + Date.now(), {}, 10000);
-    if (!r.ok) { if (userTriggered) showToast("⚠️ ভার্সন চেক করা যায়নি"); return; }
-    const v = await r.json();
+    let v = (!IS_LOCAL_DESKTOP) ? await fetchGithubRawNoCache("video-studio/version.json") : null;
+    if (!v) {
+      const r = await fetchWithTimeout(VERSION_URL + (VERSION_URL.includes("?") ? "&t=" : "?t=") + Date.now(), { cache: "no-store" }, 10000);
+      if (r.ok) v = await r.json();
+    }
+    if (!v) { if (userTriggered) showToast("⚠️ ভার্সন চেক করা যায়নি"); return; }
+    PENDING_UPDATE_INFO = v;
     const remoteVer = String(v.version || "1.0.0").trim();
+    const remoteApkVer = Number(v.apk_version || 0);
+    const stampEl = document.getElementById("verTag");
+    if (stampEl) stampEl.textContent = "v" + LOCAL_APP_VERSION;
+    const needsNativeApk = !IS_LOCAL_DESKTOP && remoteApkVer > 0 && NATIVE_APK_VER > 0 && remoteApkVer > NATIVE_APK_VER;
+    const needsWebReload = !IS_LOCAL_DESKTOP && remoteVer !== LOCAL_APP_VERSION;
+
+    const banner = document.getElementById("autoUpdateBanner");
+    if (banner && (needsNativeApk || needsWebReload)) {
+      banner.classList.remove("hidden");
+      document.getElementById("otaBannerTitle").textContent = needsNativeApk ? `🆕 নতুন APK v${remoteVer} রেডি!` : `🔄 নতুন UI আপডেট v${remoteVer} পাওয়া গেছে`;
+      document.getElementById("otaBannerSub").textContent = v.changelog_bn || "স্বয়ংক্রিয় আপডেট";
+    } else if (banner) {
+      banner.classList.add("hidden");
+    }
+
+    if (needsWebReload && sessionStorage.getItem("svs_reloaded_" + remoteVer) !== "1") {
+      sessionStorage.setItem("svs_reloaded_" + remoteVer, "1");
+      showToast(`🔄 নতুন আপডেট (v${remoteVer}) অটো-লোড হচ্ছে...`);
+      setTimeout(() => {
+        const cleanVer = remoteVer.replace(/\./g, "") || Date.now();
+        location.replace(location.pathname + "?apkver=" + (NATIVE_APK_VER || 145) + "&v=" + cleanVer + "&t=" + Date.now());
+      }, 900);
+      return;
+    }
+
     const msg = `📦 বর্তমান: v${LOCAL_APP_VERSION} · সার্ভার: v${remoteVer}\n✨ ${v.changelog_bn || "Healthy"}`;
     if (userTriggered) {
       showToast(msg);
-      if (remoteVer !== LOCAL_APP_VERSION && v.apk_url && !IS_LOCAL_DESKTOP && confirm(`নতুন আপডেট (v${remoteVer}) এসেছে! ডাউনলোড করতে চান?`)) {
-        window.open(v.apk_url, "_blank");
+      if (needsNativeApk && v.apk_url) {
+        if (confirm(`নতুন পার্সোনাল APK (v${remoteVer}) ড্রাইভে আপলোড হয়েছে! এখনই ডাউনলোড করবেন?`)) {
+          openExternalSafe(v.apk_url);
+        }
       } else {
         await refreshState(true);
       }
@@ -744,32 +877,37 @@ async function openInAppGithubLogs() {
 // === SPEECH DEMO PLAYBACK ===
 function speakText(txt) {
   if (!txt || !txt.trim()) { showToast("⚠️ শোনার মতো কোনো টেক্সট নেই!"); return; }
-  const clean = txt.trim().slice(0, 220);
-  if ("speechSynthesis" in window && !IS_LOCAL_DESKTOP) {
+  const clean = txt.trim().slice(0, 320);
+  if (IS_LOCAL_DESKTOP) {
+    const player = document.getElementById("cloudTtsPlayer");
+    const audioUrl = "/api/tts_preview?text=" + encodeURIComponent(clean) + "&voice=" + encodeURIComponent(document.getElementById("crVoice")?.value || "bn-IN-BashkarNeural");
+    if (player) { player.src = audioUrl; player.classList.remove("hidden"); player.play().catch(() => {}); }
+    showToast("🔊 Studio বাংলা অডিও প্লে হচ্ছে...");
+    return;
+  }
+  try {
+    if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.speakBn === "function") {
+      if (window.AndroidStudioBridge.speakBn(clean)) {
+        showToast("🔊 মোবাইল বাংলা ভয়েস শোনানো হচ্ছে...");
+        return;
+      }
+    }
+  } catch (e) {}
+  if ("speechSynthesis" in window) {
     try {
       window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(clean); u.lang = "bn-IN"; u.rate = 0.98;
+      const u = new SpeechSynthesisUtterance(clean); u.lang = "bn-IN"; u.rate = 0.96;
       window.speechSynthesis.speak(u);
       showToast("🔊 বাংলা ভয়েসওভার শোনানো হচ্ছে...");
       return;
     } catch (e) {}
   }
-  const player = document.getElementById("cloudTtsPlayer");
-  const audioUrl = IS_LOCAL_DESKTOP
-    ? "/api/tts_preview?text=" + encodeURIComponent(clean) + "&voice=" + encodeURIComponent(document.getElementById("crVoice")?.value || "bn-IN-BashkarNeural")
-    : "https://translate.google.com/translate_tts?ie=UTF-8&tl=bn&client=tw-ob&q=" + encodeURIComponent(clean);
-  if (player) {
-    player.src = audioUrl;
-    player.classList.remove("hidden");
-    player.play().catch(() => {});
-  }
-  showToast("🔊 Studio বাংলা অডিও প্লে হচ্ছে...");
+  showToast("⚠️ এই ডিভাইসে বাংলা স্পিচ ইঞ্জিন অনুপলব্ধ—Desktop Studio-তে সম্পূর্ণ অডিও শুনতে পাবেন");
 }
 function playCloudTtsDemo() { speakText(document.getElementById("edVoiceover").value); }
 
-// === FIXED 10-KEY GEMINI 4 / 3.5 AI CALLER (NO AIPLATFORM 403, NO 2.5-FLASH 404, NO 45s POLLINATIONS TRAP) ===
+// === FIXED FAST GEMINI 3.1 / 3.5 AI CALLER (thinkingBudget=0 FOR 2.5s MOBILE SPEED + NATIVE BRIDGE FALLBACK) ===
 async function callWorkingAI(promptText, maxTokens = 8192) {
-  // 1. Desktop Studio uses local Python 10-key engine directly
   if (IS_LOCAL_DESKTOP) {
     try {
       const r = await fetchWithTimeout("/api/ai", {
@@ -779,12 +917,11 @@ async function callWorkingAI(promptText, maxTokens = 8192) {
       }, 45000);
       if (r.ok) {
         const d = await r.json();
-        if (d.ok && d.text) return { ok: true, text: d.text, source: d.source || "PC 10-Key AI" };
+        if (d.ok && d.text) return { ok: true, text: d.text, source: d.source || "PC AI" };
       }
     } catch (e) {}
   }
 
-  // 2. Client-side Key Round-Robin across device vault keys using fast live Gemini models
   const pool = getGeminiPool();
   const models = ["gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"];
   if (pool.length) {
@@ -793,53 +930,44 @@ async function callWorkingAI(promptText, maxTokens = 8192) {
     for (let kOff = 0; kOff < pool.length; kOff++) {
       const keyIdx = (start + kOff) % pool.length;
       const apiKey = pool[keyIdx];
+      let authFailed = false;
       for (const m of models) {
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`;
-        try {
-          const res = await fetchWithTimeout(url, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: promptText }] }],
-              generationConfig: { temperature: 0.35, maxOutputTokens: Math.max(8192, maxTokens) }
-            })
-          }, 28000);
-          if (res.ok) {
-            const d = await res.json();
+        const genCfg = { temperature: 0.35, maxOutputTokens: Math.max(4096, maxTokens) };
+        if (m.includes("gemini-3")) genCfg.thinkingConfig = { thinkingBudget: 0 };
+        let res = await httpPostJsonSafe(url, { "x-goog-api-key": apiKey }, { contents: [{ parts: [{ text: promptText }] }], generationConfig: genCfg }, 45000);
+        if (res.status === 400 && genCfg.thinkingConfig) {
+          delete genCfg.thinkingConfig;
+          res = await httpPostJsonSafe(url, { "x-goog-api-key": apiKey }, { contents: [{ parts: [{ text: promptText }] }], generationConfig: genCfg }, 45000);
+        }
+        if (res.ok && res.text) {
+          try {
+            const d = JSON.parse(res.text);
             const parts = d?.candidates?.[0]?.content?.parts || [];
             const txt = parts.filter(p => p.text && !p.thought).map(p => p.text).join("").trim();
-            if (txt && txt.length > 1) {
-              return { ok: true, text: txt, source: `Key#${keyIdx + 1} (${m})` };
-            }
-          }
-          if (res.status === 429 || res.status === 401 || res.status === 403) break; // shift immediately to next key
-        } catch (e) {}
+            if (txt && txt.length > 1) return { ok: true, text: txt, source: `Key#${keyIdx + 1} (${m})` };
+          } catch (e) {}
+        }
+        if (res.status === 401 || res.status === 403) { authFailed = true; break; }
       }
+      if (authFailed) continue;
     }
   }
 
-  // 3. Final offline/unconfigured fallback (reject 402 rate limit banners strictly!)
-  try {
-    const res = await fetchWithTimeout("https://text.pollinations.ai/", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: [
-          { role: "system", content: "তুমি একজন অভিজ্ঞ বাংলা শিক্ষক ও ইউটিউব স্ক্রিপ্ট রাইটার। সবসময় সম্পূর্ণ বিস্তারিত ও নির্ভুল বাংলায় উত্তর দাও।" },
-          { role: "user", content: promptText }
-        ],
-        model: "openai",
-        seed: Math.floor(Math.random() * 99999)
-      })
-    }, 22000);
-    if (res.ok) {
-      const txt = (await res.text()).trim();
-      if (txt && txt.length > 8 && !txt.toLowerCase().includes("free limit reached")) {
-        return { ok: true, text: txt, source: "Pollinations Backup" };
-      }
+  const pr = await httpPostJsonSafe("https://text.pollinations.ai/", {}, {
+    messages: [
+      { role: "system", content: "তুমি একজন অভিজ্ঞ বাংলা শিক্ষক ও ইউটিউব স্ক্রিপ্ট রাইটার। সবসময় সম্পূর্ণ বিস্তারিত ও নির্ভুল বাংলায় উত্তর দাও।" },
+      { role: "user", content: promptText }
+    ],
+    model: "openai",
+    seed: Math.floor(Math.random() * 99999)
+  }, 24000);
+  if (pr.ok && pr.text) {
+    const txt = pr.text.trim();
+    if (txt && txt.length > 8 && !txt.toLowerCase().includes("free limit reached") && !txt.toLowerCase().includes("important notice") && !txt.startsWith("<!")) {
+      return { ok: true, text: txt, source: "Backup AI" };
     }
-  } catch (e) {}
-
+  }
   return { ok: false, text: "", source: "unavailable" };
 }
 
@@ -1279,13 +1407,40 @@ function getAccountEmail(ch) { return ch === "sahaj_ganit" ? (localStorage.getIt
 function saveDualAccounts() { localStorage.setItem("svs_email_sharanya", document.getElementById("cfgEmailSharanya").value.trim()); localStorage.setItem("svs_email_sahaj", document.getElementById("cfgEmailSahaj").value.trim()); showToast("✅ সেভ হয়েছে!"); }
 function downloadDataUrl(url, filename) { const a = document.createElement("a"); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove(); }
 async function downloadVideoToStorage(url, title) { if (!url) return; const a = document.createElement("a"); a.href = url; a.download = (title || "video").slice(0, 35) + ".mp4"; a.target = "_blank"; a.click(); }
-async function fetchJsonSafe(url) { try { const r = await fetchWithTimeout(url + (url.startsWith("http") || url.startsWith("/") ? "?t=" + Date.now() : ""), {}, 10000); if (r.ok) return await r.json(); } catch (e) {} return null; }
+async function fetchJsonSafe(url) {
+  try {
+    const sep = url.includes("?") ? "&t=" : "?t=";
+    const full = (url.startsWith("http") || url.startsWith("/")) ? (url + sep + Date.now()) : url;
+    const r = await fetchWithTimeout(full, { cache: "no-store" }, 10000);
+    if (r.ok) return await r.json();
+  } catch (e) {}
+  try {
+    if (window.AndroidStudioBridge && typeof window.AndroidStudioBridge.fetchJson === "function" && url.startsWith("https://")) {
+      const txt = window.AndroidStudioBridge.fetchJson(url + "?t=" + Date.now());
+      if (txt) return JSON.parse(txt);
+    }
+  } catch (e) {}
+  return null;
+}
 async function refreshState(toastOnOk) {
+  if (!IS_LOCAL_DESKTOP) {
+    const direct = await fetchGithubRawNoCache("video-studio/state.json");
+    if (direct && Array.isArray(direct.videos)) {
+      APP_STATE = direct;
+      renderAll(Boolean(toastOnOk));
+      const stampEl = document.getElementById("syncStamp");
+      if (stampEl) stampEl.textContent = `Live Sync · ${(direct.videos || []).length} Videos · ${new Date().toLocaleTimeString("bn-IN")}`;
+      if (toastOnOk) showToast("✅ লাইভ সিঙ্ক সফল!");
+      return true;
+    }
+  }
   for (const u of STATE_URLS) {
     const d = await fetchJsonSafe(u);
     if (d && Array.isArray(d.videos)) {
       APP_STATE = d;
       renderAll(Boolean(toastOnOk));
+      const stampEl = document.getElementById("syncStamp");
+      if (stampEl) stampEl.textContent = `Live Sync · ${(d.videos || []).length} Videos · ${new Date().toLocaleTimeString("bn-IN")}`;
       if (toastOnOk) showToast("✅ সিঙ্ক সফল!");
       return true;
     }
@@ -1445,7 +1600,7 @@ async function forceUpload(vid, idx) {
     showToast("🚀 " + targetChName + "-এ Cloud আপলোড ট্রিগার সফল!");
     checkLiveCloudJobs(true);
   } else {
-    showToast("❌ ট্রিগার ব্যর্থ—Tools-এ GitHub PAT যাচাই করুন অথবা ব্যক্তিগত APK v1.4.3 ব্যবহার করুন");
+    showToast("❌ ট্রিগার ব্যর্থ—Tools-এ GitHub PAT যাচাই করুন অথবা ব্যক্তিগত APK v1.4.5 ব্যবহার করুন");
   }
 }
 
@@ -1532,9 +1687,22 @@ async function sendChat() {
 
 document.getElementById("cfgEmailSharanya").value = getAccountEmail("sharanya");
 document.getElementById("cfgEmailSahaj").value = getAccountEmail("sahaj_ganit");
+const verTagEl = document.getElementById("verTag");
+if (verTagEl) verTagEl.textContent = "v" + LOCAL_APP_VERSION;
 updateEnvironmentBadges();
 refreshState(false);
 checkLiveCloudJobs(false);
+if (!IS_LOCAL_DESKTOP) {
+  LIVE_POLL_TIMER = setInterval(() => checkLiveCloudJobs(false), 20000);
+  setTimeout(() => checkAppUpdate(false), 1800);
+  setInterval(() => checkAppUpdate(false), 120000);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+      refreshState(false);
+      checkAppUpdate(false);
+    }
+  });
+}
 </script>
 </body>
 </html>
