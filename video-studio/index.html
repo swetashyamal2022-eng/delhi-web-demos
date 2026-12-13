@@ -502,7 +502,7 @@
 <div id="toast" class="toast hidden"></div>
 
 <script>
-const LOCAL_APP_VERSION = "1.4.2";
+const LOCAL_APP_VERSION = "1.4.3";
 const IS_LOCAL_DESKTOP = (location.hostname === "127.0.0.1" || location.hostname === "localhost") && location.protocol.startsWith("http");
 const STATE_URLS = IS_LOCAL_DESKTOP
   ? ["/api/state", "./state.json"]
@@ -564,6 +564,8 @@ let ACTIVE_CHANNEL = "ready", CHAT_HISTORY = [], SEO_CACHE = {}, THUMB_CACHE = {
 let LOCKED_VO_SCRIPT = "", LOCKED_THUMB_DATAURL = "", LIVE_POLL_TIMER = null;
 let MEDIA_REC = null, REC_CHUNKS = [], REC_BLOB = null, REC_INTERVAL = null, REC_SEC = 0;
 let KEY_RR_CURSOR = 0;
+let LAST_VIDEOS_SIG = "", LAST_SEEN_JOB_SIGN = "";
+const USER_PRIV = {}, USER_SDATE = {}, USER_STIME = {};
 
 function showToast(msg) {
   const el = document.getElementById("toast");
@@ -1080,9 +1082,15 @@ async function triggerDailySixVideos() {
         showToast("🎬 PC-তে ৬টি দৈনিক ভিডিও রেন্ডারিং শুরু হয়েছে!");
         document.getElementById("liveTracker").classList.remove("hidden");
         startLivePolling();
-        return;
+        setTimeout(() => checkLiveCloudJobs(true), 1200);
+      } else {
+        showToast("⚠️ " + (d.error || "আগের কাজ চলছে"));
       }
-    } catch (e) {}
+      return;
+    } catch (e) {
+      showToast("❌ ডেস্কটপ সংযোগ ত্রুটি: " + e.message);
+      return;
+    }
   }
   const pat = getGhPat();
   if (!pat) { showToast("⚠️ Cloud ট্রিগারের জন্য APK বা Desktop বা Tools-এ PAT দিন"); return; }
@@ -1211,12 +1219,34 @@ async function checkLiveCloudJobs(showPanel) {
   const box = document.getElementById("liveTracker"), body = document.getElementById("liveTrackerBody");
   if (showPanel) box.classList.remove("hidden");
   const lines = [];
+  let pcBusy = false;
   if (IS_LOCAL_DESKTOP) {
     try {
       const rl = await fetchWithTimeout("/api/logs", {}, 6000);
       if (rl.ok) {
         const d = await rl.json();
-        if (d.active_job) lines.push(`🖥️ <b>PC রেন্ডার:</b> ${d.active_job}`);
+        if (d.active_job) {
+          pcBusy = true;
+          lines.push(`🖥️ <b>PC চালু কাজ:</b> ${d.active_job}`);
+        }
+        const lj = d.last_job_status || {};
+        if (lj.id && (lj.state === "done" || lj.state === "error")) {
+          const sign = lj.id + ":" + lj.state;
+          if (sign !== LAST_SEEN_JOB_SIGN) {
+            LAST_SEEN_JOB_SIGN = sign;
+            if (lj.state === "done") {
+              setStepState(3, "done", "✅ ৩. ভিডিও রেন্ডার ও সিঙ্ক সম্পূর্ণ সম্পন্ন!");
+              setStepState(4, "done", "✅ ৪. প্রিভিউ Approve ট্যাবে প্রস্তুত (Sync চাপুন)");
+              if (lj.video_id) clearLocalOverride(lj.video_id);
+              showToast("✅ কাজ সম্পন্ন হয়েছে: " + (lj.label || lj.id));
+            } else {
+              setStepState(3, "err", "❌ এরর: " + (lj.error || "Check Live Logs"));
+              if (lj.video_id) clearLocalOverride(lj.video_id);
+              showToast("❌ কাজ ব্যর্থ: " + (lj.error || "Check Logs"));
+            }
+          }
+          if (lj.state === "error") lines.push(`❌ <b>শেষ ত্রুটি:</b> ${lj.error || lj.label}`);
+        }
       }
     } catch (e) {}
   }
@@ -1237,8 +1267,13 @@ async function checkLiveCloudJobs(showPanel) {
   await refreshState(false);
   lines.push(`🎬 প্রিভিউ রেডি: <b>${(APP_STATE.videos || []).filter(v => hasPreview(v)).length}টি</b> (${new Date().toLocaleTimeString("bn-IN")})`);
   body.innerHTML = lines.join("<br>");
+  if (!pcBusy && LIVE_POLL_TIMER) {
+    // Slow down idle polling automatically once job ends
+    clearInterval(LIVE_POLL_TIMER);
+    LIVE_POLL_TIMER = setInterval(() => checkLiveCloudJobs(false), 25000);
+  }
 }
-function startLivePolling() { if (LIVE_POLL_TIMER) clearInterval(LIVE_POLL_TIMER); LIVE_POLL_TIMER = setInterval(() => checkLiveCloudJobs(false), 18000); }
+function startLivePolling() { if (LIVE_POLL_TIMER) clearInterval(LIVE_POLL_TIMER); LIVE_POLL_TIMER = setInterval(() => checkLiveCloudJobs(false), 6000); }
 
 function getAccountEmail(ch) { return ch === "sahaj_ganit" ? (localStorage.getItem("svs_email_sahaj") || "swetashyamal2022@gmail.com") : (localStorage.getItem("svs_email_sharanya") || "shyamalsingha420@gmail.com"); }
 function saveDualAccounts() { localStorage.setItem("svs_email_sharanya", document.getElementById("cfgEmailSharanya").value.trim()); localStorage.setItem("svs_email_sahaj", document.getElementById("cfgEmailSahaj").value.trim()); showToast("✅ সেভ হয়েছে!"); }
@@ -1250,36 +1285,63 @@ async function refreshState(toastOnOk) {
     const d = await fetchJsonSafe(u);
     if (d && Array.isArray(d.videos)) {
       APP_STATE = d;
-      renderAll();
+      renderAll(Boolean(toastOnOk));
       if (toastOnOk) showToast("✅ সিঙ্ক সফল!");
       return true;
     }
   }
   return false;
 }
-function filterChannel(ch, btn) { ACTIVE_CHANNEL = ch; document.querySelectorAll(".ch-pill").forEach(b => b.classList.remove("active")); if (btn) btn.classList.add("active"); renderVideos(); }
+function filterChannel(ch, btn) { ACTIVE_CHANNEL = ch; document.querySelectorAll(".ch-pill").forEach(b => b.classList.remove("active")); if (btn) btn.classList.add("active"); renderVideos(true); }
 function getLocalOverrides() { try { return JSON.parse(localStorage.getItem("svs_overrides") || "{}"); } catch { return {}; } }
 function setLocalOverride(vid, st) { const ov = getLocalOverrides(); ov[vid] = st; localStorage.setItem("svs_overrides", JSON.stringify(ov)); }
+function clearLocalOverride(vid) { const ov = getLocalOverrides(); if (ov[vid]) { delete ov[vid]; localStorage.setItem("svs_overrides", JSON.stringify(ov)); } }
 function hasPreview(v) { return Boolean(v.preview_r2_url || v.mp4_url || v.video_url || v.local_stream_url || v.drive_url); }
+function mergedVideos() {
+  const ov = getLocalOverrides();
+  let ovChanged = false;
+  const res = (APP_STATE.videos || []).map(v => {
+    const srv = String(v.status || "").toUpperCase();
+    if (srv === "UPLOADED" || srv === "DELETED") {
+      if (ov[v.id]) { delete ov[v.id]; ovChanged = true; }
+      return v;
+    }
+    return ov[v.id] ? { ...v, status: ov[v.id] } : v;
+  }).filter(v => String(v.status || "").toUpperCase() !== "DELETED");
+  if (ovChanged) localStorage.setItem("svs_overrides", JSON.stringify(ov));
+  return res;
+}
 
-function renderAll() {
-  const rep = APP_STATE.ai_report || {}, ov = getLocalOverrides();
-  const vids = (APP_STATE.videos || []).map(v => ov[v.id] ? { ...v, status: ov[v.id] } : v).filter(v => v.status !== "DELETED");
+function renderAll(force) {
+  const rep = APP_STATE.ai_report || {};
+  const vids = mergedVideos();
   document.getElementById("kReady").textContent = vids.filter(v => hasPreview(v)).length;
   document.getElementById("kAwait").textContent = vids.filter(v => v.status !== "UPLOADED").length;
   document.getElementById("kToday").textContent = (rep.today_stats && rep.today_stats.total) || 0;
   document.getElementById("kUp").textContent = vids.filter(v => v.status === "UPLOADED").length;
-  renderVideos();
+  renderVideos(Boolean(force));
   renderDailyTable();
-  if (CHAT_HISTORY.length === 0) addChatBubble("ai", "নমস্কার শ্যামল! Sharanya v8.0 Unified Studio রেডি। সব ১০টি API কী পুল এবং ভিডিও ইঞ্জিন সচল—যেকোনো নির্দেশ দিন।");
+  if (CHAT_HISTORY.length === 0) addChatBubble("ai", "নমস্কার শ্যামল! Sharanya v8.0 Unified Studio রেডি। সক্রিয় Gemini AI পুল এবং ভিডিও ইঞ্জিন সচল—যেকোনো নির্দেশ দিন।");
 }
 
-function toggleSchedInputs(idx) { document.getElementById("schedBox_" + idx)?.classList.toggle("hidden", document.getElementById("priv_" + idx)?.value !== "scheduled"); }
-function renderVideos() {
-  const container = document.getElementById("videoList"), ov = getLocalOverrides();
-  let vids = (APP_STATE.videos || []).map(v => ov[v.id] ? { ...v, status: ov[v.id] } : v).filter(v => v.status !== "DELETED");
+function onPrivChange(vid, idx) {
+  const val = document.getElementById("priv_" + idx)?.value || "unlisted";
+  USER_PRIV[vid] = val;
+  document.getElementById("schedBox_" + idx)?.classList.toggle("hidden", val !== "scheduled");
+}
+function renderVideos(force) {
+  const container = document.getElementById("videoList");
+  if (!force && Array.from(container.querySelectorAll("video")).some(el => !el.paused && !el.ended)) {
+    return; // Never interrupt active video preview playback during background polling
+  }
+  let vids = mergedVideos();
   if (ACTIVE_CHANNEL === "ready") vids = vids.filter(v => hasPreview(v));
   else if (ACTIVE_CHANNEL !== "all") vids = vids.filter(v => v.channel === ACTIVE_CHANNEL);
+
+  const sig = ACTIVE_CHANNEL + "::" + vids.map(v => [v.id, v.status, v.preview_r2_url, v.local_stream_url, v.youtube_url, Boolean(SEO_CACHE[v.id]), Boolean(THUMB_CACHE[v.id])].join("|")).join(";");
+  if (!force && sig === LAST_VIDEOS_SIG) return;
+  LAST_VIDEOS_SIG = sig;
+
   if (!vids.length) { container.innerHTML = '<div class="card" style="text-align:center;color:var(--muted);">এই ফিল্টারে ভিডিও নেই।</div>'; return; }
   const defDate = new Date().toISOString().split("T")[0];
   container.innerHTML = vids.map((v, idx) => {
@@ -1292,30 +1354,46 @@ function renderVideos() {
     const seoHtml = seo ? `<div class="seo-box"><b>Title:</b> ${seo.title}\n<b>Desc:</b> ${seo.desc}\n<b>Tags:</b> ${seo.tags}</div>` : "";
     const st = String(v.status || "AWAITING_APPROVAL").toUpperCase();
     const safeUrl = (directUrl || v.drive_url || "").replace(/'/g, "\\'"), safeTitle = String(displayTitle).replace(/'/g, "\\'");
-    const dlBtn = (directUrl || v.drive_url) ? `<button class="btn btn-dl" onclick="downloadVideoToStorage('${safeUrl}', '${safeTitle}')">⬇️ MP4</button>` : `<button class="btn btn-dl" disabled>⏳ MP4</button>`;
-    const actionArea = st === "UPLOADED"
-      ? `<div class="btn-row-3"><a class="btn btn-approve" href="${v.youtube_url || 'https://youtube.com'}" target="_blank">▶️ YT</a>${dlBtn}<button class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Hide</button></div>`
-      : `<div style="margin-bottom:7px;"><select id="priv_${idx}" onchange="toggleSchedInputs(${idx})"><option value="unlisted" selected>🔒 Unlisted</option><option value="public">🌍 Public</option><option value="private">👤 Private</option><option value="scheduled">📅 Scheduled</option></select></div>
-         <div id="schedBox_${idx}" class="sched-row hidden"><div><input type="date" id="sDate_${idx}" value="${defDate}"></div><div><input type="time" id="sTime_${idx}" value="18:30"></div></div>
-         <div class="btn-row-3"><button class="btn btn-violet" onclick="generateSeoForVideo('${v.id}')">✨ AI SEO</button><button class="btn btn-warn" onclick="attachAutoThumbToVideo('${v.id}')">🎨 AI Thumb</button>${dlBtn}</div>
-         <div class="btn-row"><button class="btn btn-approve" onclick="forceUpload('${v.id}', ${idx})">🚀 Publish / Schedule</button><button class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Delete</button></div>`;
+    const dlBtn = (directUrl || v.drive_url) ? `<button type="button" class="btn btn-dl" onclick="downloadVideoToStorage('${safeUrl}', '${safeTitle}')">⬇️ MP4</button>` : `<button type="button" class="btn btn-dl" disabled>⏳ MP4</button>`;
+    const chosenPriv = USER_PRIV[v.id] || "unlisted";
+    const chosenDate = USER_SDATE[v.id] || defDate;
+    const chosenTime = USER_STIME[v.id] || "18:30";
+
+    let actionArea = "";
+    if (st === "UPLOADED") {
+      actionArea = `<div class="btn-row-3"><a class="btn btn-approve" href="${v.youtube_url || 'https://youtube.com'}" target="_blank">▶️ YT</a>${dlBtn}<button type="button" class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Hide</button></div>`;
+    } else if (st === "FORCE_APPROVED" || st === "SCHEDULED") {
+      actionArea = `<div class="seo-box" style="margin:4px 0 7px;color:#fde047;">🟡 YouTube আপলোড/শিডিউল চলছে (${isSg ? 'সহজ গণিত' : 'Sharanya Hub'})...</div>
+        <div class="btn-row"><button type="button" class="btn btn-dl" onclick="openInAppGithubLogs()">🔍 Live Logs</button><button type="button" class="btn btn-warn" onclick="clearLocalOverride('${v.id}'); renderAll(true);">↻ রিসেট</button></div>`;
+    } else {
+      actionArea = `<div style="margin-bottom:7px;"><select id="priv_${idx}" onchange="onPrivChange('${v.id}', ${idx})">
+          <option value="unlisted"${chosenPriv === 'unlisted' ? ' selected' : ''}>🔒 Unlisted</option>
+          <option value="public"${chosenPriv === 'public' ? ' selected' : ''}>🌍 Public</option>
+          <option value="private"${chosenPriv === 'private' ? ' selected' : ''}>👤 Private</option>
+          <option value="scheduled"${chosenPriv === 'scheduled' ? ' selected' : ''}>📅 Scheduled</option>
+        </select></div>
+        <div id="schedBox_${idx}" class="sched-row${chosenPriv === 'scheduled' ? '' : ' hidden'}"><div><input type="date" id="sDate_${idx}" value="${chosenDate}" onchange="USER_SDATE['${v.id}']=this.value"></div><div><input type="time" id="sTime_${idx}" value="${chosenTime}" onchange="USER_STIME['${v.id}']=this.value"></div></div>
+        <div class="btn-row-3"><button type="button" class="btn btn-violet" onclick="generateSeoForVideo('${v.id}')">✨ AI SEO</button><button type="button" class="btn btn-warn" onclick="attachAutoThumbToVideo('${v.id}')">🎨 AI Thumb</button>${dlBtn}</div>
+        <div class="btn-row"><button type="button" class="btn btn-approve" onclick="forceUpload('${v.id}', ${idx})">🚀 Publish / Schedule</button><button type="button" class="btn btn-delete" onclick="deleteVideo('${v.id}')">🗑️ Delete</button></div>`;
+    }
     return `<div class="v-card"><div><div class="v-head"><div class="badges"><span class="badge ${isSg ? 'b-sg' : 'b-sh'}">${isSg ? 'সহজ গণিত' : 'Sharanya Hub'}</span><span class="badge b-fmt">${v.video_format || 'short'}</span><span class="badge ${st === 'UPLOADED' ? 'b-up' : 'b-wait'}">${st}</span></div><span style="font-size:10px;color:#94a3b8;">${accEmail}</span></div><div class="v-title">${displayTitle}</div><div class="v-meta">${v.date_ist || ""} · ${v.duration_sec ? v.duration_sec + "s" : ""} ${driveBar}</div>${prevHtml}${thumbHtml}${seoHtml}</div><div>${actionArea}</div></div>`;
   }).join("");
 }
 
 function renderDailyTable() { document.getElementById("dailyTableBody").innerHTML = (APP_STATE.daily_summary || []).map(r => `<tr><td><b>${r.date_ist}</b></td><td>${r.total}</td><td>${r.sharanya_short}</td><td>${r.sharanya_long}</td><td>${r.sahaj_short}</td><td>${r.sahaj_long}</td><td>${r.sahaj_concept}</td></tr>`).join("") || '<tr><td colspan="7">ডেটা নেই।</td></tr>'; }
-async function attachAutoThumbToVideo(vid) { const v = (APP_STATE.videos || []).find(x => x.id === vid); if (!v) return; THUMB_CACHE[vid] = renderSmartThumbnailOnCanvas(document.getElementById("offscreenThumbCanvas"), { isShort: String(v.video_format||"").toLowerCase()==="short", channel: v.channel, badge: v.channel === "sahaj_ganit" ? "🔥 সহজ গণিত শর্টকাট" : "🏆 ২০২৭ সুপার কমন", headline: (SEO_CACHE[vid]?.title || v.title || v.chapter_code).replace(/[🔥🏆|]/g, "").trim(), sub: "১০০% কমন প্রশ্নোত্তর", theme: v.channel === "sahaj_ganit" ? "purple" : "fire" }); renderVideos(); showToast("✅ অটো AI থাম্বনেল যুক্ত হয়েছে!"); }
-async function generateSeoForVideo(vid) { const v = (APP_STATE.videos || []).find(x => x.id === vid); if (!v) return; showToast("✨ AI SEO বানাচ্ছে..."); const baseTitle = v.title || v.chapter_code; const res = await callWorkingAI(`YouTube SEO হিসেবে "${baseTitle}" ভিডিওর জন্য শুধু বাংলা JSON দাও: {"title":"...","desc":"...","tags":"#..."}`, 2048); let seoObj = null; if (res.ok) { try { seoObj = JSON.parse(res.text.match(/\{[\s\S]*\}/)[0]); } catch (e) {} } SEO_CACHE[vid] = seoObj || { title: `🔥 ${baseTitle} | ২০২৭ সুপার কমন`, desc: `${baseTitle} — সম্পূর্ণ প্রশ্নোত্তর।`, tags: "#SharanyaEducationHub #2027" }; renderVideos(); }
+async function attachAutoThumbToVideo(vid) { const v = (APP_STATE.videos || []).find(x => x.id === vid); if (!v) return; THUMB_CACHE[vid] = renderSmartThumbnailOnCanvas(document.getElementById("offscreenThumbCanvas"), { isShort: String(v.video_format||"").toLowerCase()==="short", channel: v.channel, badge: v.channel === "sahaj_ganit" ? "🔥 সহজ গণিত শর্টকাট" : "🏆 ২০২৭ সুপার কমন", headline: (SEO_CACHE[vid]?.title || v.title || v.chapter_code).replace(/[🔥🏆|]/g, "").trim(), sub: "১০০% কমন প্রশ্নোত্তর", theme: v.channel === "sahaj_ganit" ? "purple" : "fire" }); renderVideos(true); showToast("✅ অটো AI থাম্বনেল যুক্ত হয়েছে!"); }
+async function generateSeoForVideo(vid) { const v = (APP_STATE.videos || []).find(x => x.id === vid); if (!v) return; showToast("✨ AI SEO বানাচ্ছে..."); const baseTitle = v.title || v.chapter_code; const res = await callWorkingAI(`YouTube SEO হিসেবে "${baseTitle}" ভিডিওর জন্য শুধু বাংলা JSON দাও: {"title":"...","desc":"...","tags":"#..."}`, 2048); let seoObj = null; if (res.ok) { try { seoObj = JSON.parse(res.text.match(/\{[\s\S]*\}/)[0]); } catch (e) {} } SEO_CACHE[vid] = seoObj || { title: `🔥 ${baseTitle} | ২০২৭ সুপার কমন`, desc: `${baseTitle} — সম্পূর্ণ প্রশ্নোত্তর।`, tags: "#SharanyaEducationHub #2027" }; renderVideos(true); }
 
 async function forceUpload(vid, idx) {
   const v = (APP_STATE.videos || []).find(x => x.id === vid); if (!v) return;
-  const selPriv = document.getElementById("priv_" + idx)?.value || "unlisted";
+  const selPriv = USER_PRIV[vid] || document.getElementById("priv_" + idx)?.value || "unlisted";
   const isSched = selPriv === "scheduled";
-  const sDate = document.getElementById("sDate_" + idx)?.value || "";
-  const sTime = document.getElementById("sTime_" + idx)?.value || "18:30";
+  const sDate = USER_SDATE[vid] || document.getElementById("sDate_" + idx)?.value || "";
+  const sTime = USER_STIME[vid] || document.getElementById("sTime_" + idx)?.value || "18:30";
   const apiPrivacy = isSched ? "private" : selPriv;
   const finalTitle = (SEO_CACHE[vid] && SEO_CACHE[vid].title) || v.title || v.chapter_code;
-  if (!confirm(`YouTube-এ আপলোড নিশ্চিত করছেন?\n${finalTitle}\n(${apiPrivacy}${isSched ? " @ " + sTime : ""})`)) return;
+  const targetChName = v.channel === "sahaj_ganit" ? "সহজ গণিত (Sahaj Ganit)" : "Sharanya Education Hub";
+  if (!confirm(`${targetChName} YouTube চ্যানেলে আপলোড নিশ্চিত করছেন?\n${finalTitle}\n(${apiPrivacy}${isSched ? " @ " + sTime : ""})`)) return;
 
   if (IS_LOCAL_DESKTOP) {
     try {
@@ -1325,8 +1403,26 @@ async function forceUpload(vid, idx) {
         body: JSON.stringify({ video_id: v.id, channel: v.channel, title: finalTitle, r2_url: v.preview_r2_url || v.drive_url || "", privacy: apiPrivacy, publish_time_ist: isSched ? sTime : "" })
       }, 20000);
       const dj = await r.json();
-      if (dj.ok) { setLocalOverride(vid, "FORCE_APPROVED"); renderAll(); showToast("🚀 PC/Cloud থেকে YouTube Publish শুরু!"); checkLiveCloudJobs(true); return; }
-    } catch (e) {}
+      if (dj.ok) {
+        setLocalOverride(vid, isSched ? "SCHEDULED" : "FORCE_APPROVED");
+        renderAll(true);
+        startLivePolling();
+        showToast("🚀 " + targetChName + "-এ সরাসরি YouTube আপলোড শুরু হয়েছে!");
+        checkLiveCloudJobs(true);
+      } else {
+        showToast("❌ আপলোড শুরু হয়নি: " + (dj.error || "Unknown error"));
+      }
+      return;
+    } catch (e) {
+      showToast("❌ ডেস্কটপ সার্ভার সংযোগ ত্রুটি: " + e.message);
+      return;
+    }
+  }
+
+  const cdnUrl = v.preview_r2_url || v.drive_url || "";
+  if (!cdnUrl || !cdnUrl.startsWith("http")) {
+    showToast("⚠️ এই ভিডিওর ক্লাউড প্রিভিউ এখনো সিঙ্ক হয়নি—PC Desktop Studio থেকে Sync বা Publish করুন।");
+    return;
   }
 
   const pat = getGhPat();
@@ -1336,19 +1432,26 @@ async function forceUpload(vid, idx) {
       const resp = await fetchWithTimeout("https://api.github.com/repos/swetashyamal2022-eng/sharanya-video-studio/actions/workflows/force_publish_video.yml/dispatches", {
         method: "POST",
         headers: { "Authorization": "token " + pat, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
-        body: JSON.stringify({ ref: "main", inputs: { video_id: v.id, channel: v.channel, title: finalTitle, r2_url: v.preview_r2_url || v.drive_url || "", privacy_status: apiPrivacy, publish_time_ist: isSched ? sTime : "", force_upload: true } })
+        body: JSON.stringify({ ref: "main", inputs: { video_id: v.id, channel: v.channel, title: finalTitle, r2_url: cdnUrl, privacy_status: apiPrivacy, publish_time_ist: isSched ? sTime : "", force_upload: "true" } })
       }, 12000);
       if (resp.status === 204 || resp.ok) ghOk = true;
     } catch (e) {}
   }
   const gasOk = await postToGasSafe({ action: "force_approve", videoId: vid, privacy: apiPrivacy, scheduleIst: isSched ? `${sDate} ${sTime}` : "" });
-  if (ghOk || gasOk) { setLocalOverride(vid, isSched ? "SCHEDULED" : "FORCE_APPROVED"); renderAll(); showToast("🚀 ট্রিগার সফল!"); checkLiveCloudJobs(true); }
-  else showToast("❌ ট্রিগার ব্যর্থ—Tools-এ GitHub PAT চেক করুন");
+  if (ghOk || gasOk) {
+    setLocalOverride(vid, isSched ? "SCHEDULED" : "FORCE_APPROVED");
+    renderAll(true);
+    startLivePolling();
+    showToast("🚀 " + targetChName + "-এ Cloud আপলোড ট্রিগার সফল!");
+    checkLiveCloudJobs(true);
+  } else {
+    showToast("❌ ট্রিগার ব্যর্থ—Tools-এ GitHub PAT যাচাই করুন অথবা ব্যক্তিগত APK v1.4.3 ব্যবহার করুন");
+  }
 }
 
 async function deleteVideo(vid) {
   if (!confirm("রিমুভ করতে চান?")) return;
-  setLocalOverride(vid, "DELETED"); renderAll();
+  setLocalOverride(vid, "DELETED"); renderAll(true);
   if (IS_LOCAL_DESKTOP) {
     try { await fetchWithTimeout("/api/delete_video", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ video_id: vid }) }, 8000); } catch (e) {}
   }
