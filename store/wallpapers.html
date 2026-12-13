@@ -228,9 +228,7 @@ function formatMoney(priceStr) {
   const p = parsePricePair(priceStr);
   return CURR === "USD" ? `$${p.usd} USD` : `₹${p.inr.toLocaleString("en-IN")}`;
 }
-function toggleCurrency() {
-  CURR = CURR === "INR" ? "USD" : "INR";
-  localStorage.setItem("sds_currency", CURR);
+function syncPriceDom() {
   document.querySelectorAll(".curr-lbl").forEach(el => {
     el.textContent = CURR === "INR" ? "₹ INR" : "$ USD";
   });
@@ -240,6 +238,11 @@ function toggleCurrency() {
     el.innerHTML = (CURR === "USD" ? `$${p.usd}` : `₹${p.inr.toLocaleString("en-IN")}`) +
       `<small>${CURR === "USD" ? "India: ₹" + p.inr : "Intl: $" + p.usd}</small>`;
   });
+}
+function toggleCurrency() {
+  CURR = CURR === "INR" ? "USD" : "INR";
+  localStorage.setItem("sds_currency", CURR);
+  syncPriceDom();
   renderCartDrawer();
 }
 function copyUpi() {
@@ -261,6 +264,7 @@ function addToCartItem(title, priceStr, note) {
   if (hit) hit.qty += 1;
   else cart.push({ key, title, price: priceStr, note: note || "", qty: 1 });
   saveCart(cart);
+  document.querySelectorAll(".modal.open").forEach(m => m.classList.remove("open"));
   openCart();
 }
 function changeCartQty(idx, delta) {
@@ -323,10 +327,9 @@ function downloadSvgSample(containerId, fileSlug) {
   setTimeout(() => URL.revokeObjectURL(url), 1200);
 }
 document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".curr-lbl").forEach(el => {
-    el.textContent = CURR === "INR" ? "₹ INR" : "$ USD";
-  });
+  syncPriceDom();
   renderCartBadge();
+  renderCartDrawer();
 });
 
 const PRODS=[{"name": "Neon Horizon 4K Mountain Collection (6 Pack)", "badge": "3840×2160", "price": "₹19 / $1", "specs": "Desktop 4K + Smartphone Lockscreen Aspect Ratios Included", "svg": "<svg width=\"100%\" height=\"156\" viewBox=\"0 0 320 156\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"wp0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#06b6d4\"/><stop offset=\"55%\" stop-color=\"#4338ca\"/><stop offset=\"100%\" stop-color=\"#090d16\"/><\/linearGradient><\/defs><rect width=\"320\" height=\"156\" rx=\"12\" fill=\"url(#wp0)\"/><circle cx=\"248\" cy=\"44\" r=\"24\" fill=\"#fde047\" fill-opacity=\"0.88\"/><polygon points=\"0,156 96,52 198,156\" fill=\"#0f172a\" fill-opacity=\"0.72\"/><polygon points=\"118,156 226,42 320,156\" fill=\"#020617\" fill-opacity=\"0.88\"/><rect x=\"14\" y=\"118\" width=\"92\" height=\"24\" rx=\"7\" fill=\"rgba(255,255,255,0.12)\"/><text x=\"60\" y=\"134\" fill=\"#e0f2fe\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">3840 × 2160 4K<\/text><\/svg>"}, {"name": "Pure Pitch-Black AMOLED Sacred Mandala", "badge": "OLED Saver", "price": "₹29 / $1", "specs": "True #000000 Background with Gold & Cyan Geometry", "svg": "<svg width=\"100%\" height=\"156\" viewBox=\"0 0 320 156\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"156\" rx=\"12\" fill=\"#000000\"/><circle cx=\"160\" cy=\"78\" r=\"50\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><circle cx=\"160\" cy=\"78\" r=\"34\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"1.4\"/><circle cx=\"160\" cy=\"78\" r=\"14\" fill=\"#fde047\" fill-opacity=\"0.9\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"132\" rx=\"10\" fill=\"none\" stroke=\"rgba(255,255,255,0.08)\"/><\/svg>"}, {"name": "Nordic Developer Desk Glassmorphism Pack", "badge": "Dual Monitor", "price": "₹39 / $2", "specs": "8 Matched Dark & Slate Minimalist Abstract Backdrops", "svg": "<svg width=\"100%\" height=\"156\" viewBox=\"0 0 320 156\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"wp3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#1e3a8a\"/><\/linearGradient><\/defs><rect width=\"320\" height=\"156\" rx=\"12\" fill=\"url(#wp3)\"/><circle cx=\"110\" cy=\"78\" r=\"42\" fill=\"#38bdf8\" fill-opacity=\"0.22\"/><circle cx=\"210\" cy=\"78\" r=\"42\" fill=\"#10b981\" fill-opacity=\"0.22\"/><rect x=\"76\" y=\"42\" width=\"168\" height=\"72\" rx=\"12\" fill=\"rgba(15,23,42,0.7)\" stroke=\"rgba(255,255,255,0.2)\"/><text x=\"160\" y=\"83\" fill=\"#e2e8f0\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">WORKSPACE 4K<\/text><\/svg>"}, {"name": "Japanese Sunset Zen minimalist Vector Pack", "badge": "SVG + 5K", "price": "₹49 / $2", "specs": "Includes Vector Source SVG to Render at Any Resolution", "svg": "<svg width=\"100%\" height=\"156\" viewBox=\"0 0 320 156\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"156\" rx=\"12\" fill=\"#1e1b4b\"/><circle cx=\"160\" cy=\"74\" r=\"36\" fill=\"#fb7185\"/><path d=\"M0 116 Q80 96 160 116 T320 112 L320 156 L0 156 Z\" fill=\"#090d16\"/><\/svg>"}];
