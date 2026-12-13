@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-13 18:40:36 IST",
+  "generated_at_ist": "2026-12-13 18:44:03 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-13 18:40:24 IST",
+    "checked_at_ist": "2026-12-13 18:43:55 IST",
     "today_ist": "2026-12-13",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -32,7 +32,7 @@
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "আজ নির্ধারিত ৭টি ভিডিওর সবকটি সঠিক সময়ে তৈরি হলেও, কোনো ভিডিও এখনো অটো-আপলোড হয়নি কারণ সবগুলোই বর্তমানে আপনার অনুমোদনের অপেক্ষায় (awaiting_approval) রয়েছে। চ্যানেল দুটির অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে এই ৭টি ভিডিওর অনুমোদন সম্পন্ন করার অ্যাকশন বাকি আছে।"
+    "verdict_bn": "আজ নির্দিষ্ট সময়ে ৭টি ভিডিওর উৎপাদন সফলভাবে সম্পন্ন হলেও, শিডিউল অনুযায়ী কোনো ভিডিও এখনো আপলোড হয়নি। তাই অটো-আপলোড লক সক্রিয় করতে অবিলম্বে ড্যাশবোর্ড থেকে ৭টি ভিডিওর চূড়ান্ত অনুমোদন (Approval) দেওয়া প্রয়োজন।"
   },
   "daily_summary": [
     {
@@ -118,7 +118,8 @@
       "date_ist": "2026-12-13",
       "updated_at_ist": "2026-12-13 18:34:56 IST",
       "file_mb": 55.46,
-      "privacy": "unlisted"
+      "privacy": "unlisted",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-GKCONCEPT-01_long.mp4"
     },
     {
       "id": "sharanya__SUB-C10-01-C5_P1__short",
