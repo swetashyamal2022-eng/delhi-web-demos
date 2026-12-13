@@ -424,12 +424,12 @@
     <div class="card" id="browserVaultCard">
       <div class="card-title" style="color:var(--gold);">🔑 প্রাইভেট API কী ও কানেকশন সেটআপ (Zero-Leak Vault)</div>
       <p style="font-size:11px;color:var(--muted);margin-bottom:6px;line-height:1.45;">
-        নতুন <a href="https://aistudio.google.com/apikey" target="_blank" style="color:var(--gold);text-decoration:underline;">Google AI Studio (AIzaSy...)</a> কী এখানে দিন। Desktop অ্যাপ থেকে সেভ করলে তা গোপনে PC (.env) ও Private GitHub Secrets-এ আপডেট হয়ে যাবে—কখনো পাবলিক গিটহাবে যাবে না!
+        নতুন <a href="https://aistudio.google.com/apikey" target="_blank" style="color:var(--gold);text-decoration:underline;">Google AI Studio (AQ.Ab8... / AIzaSy...)</a> কী এখানে দিন। Desktop অ্যাপ থেকে সেভ করলে তা গোপনে PC (.env), Private GitHub Secrets ও Sheet-এ আপডেট হয়ে যাবে—কখনো পাবলিক গিটহাবে যাবে না!
       </p>
       <label class="fld-lbl">GitHub PAT Token (ঐচ্ছিক — শুধু এই ডিভাইসে থাকে)</label>
       <input type="password" id="cfgGhPatInput" placeholder="ghp_...">
       <label class="fld-lbl">Gemini API Keys (কমা বা নতুন লাইনে সবগুলো দিন)</label>
-      <textarea id="cfgGeminiKeysInput" style="min-height:56px;" placeholder="AIzaSy..."></textarea>
+      <textarea id="cfgGeminiKeysInput" style="min-height:56px;" placeholder="AQ.Ab8..., AIzaSy..."></textarea>
       <button class="btn btn-approve" style="width:100%;margin-top:6px;" onclick="saveVaultTokens()">🔐 কী যাচাই ও সেভ করুন (PC + Cloud + Sheet)</button>
       <button class="btn btn-dl hidden" id="btnCopyMobilePair" style="width:100%;margin-top:6px;" onclick="copyMobilePairingLink()">📱 ফোনের জন্য ১-ক্লিক সেটআপ লিংক কপি করুন (PC Only)</button>
       <div id="vaultSaveResult" class="seo-box hidden" style="margin-top:6px;"></div>
@@ -502,7 +502,7 @@
 <div id="toast" class="toast hidden"></div>
 
 <script>
-const LOCAL_APP_VERSION = "1.4.1";
+const LOCAL_APP_VERSION = "1.4.2";
 const IS_LOCAL_DESKTOP = (location.hostname === "127.0.0.1" || location.hostname === "localhost") && location.protocol.startsWith("http");
 const STATE_URLS = IS_LOCAL_DESKTOP
   ? ["/api/state", "./state.json"]
