@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-14 02:04:33 IST",
+  "generated_at_ist": "2026-12-14 02:06:12 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-14 02:04:31 IST",
+    "checked_at_ist": "2026-12-14 02:06:08 IST",
     "today_ist": "2026-12-14",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-14",
-      "total": 2,
+      "total": 3,
       "sharanya_short": 2,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 2,
+      "awaiting_approval": 3,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 27,
-    "verdict_bn": "আজকের নির্ধারিত ২টি ভিডিও সঠিক সময়ে তৈরি হলেও আপনার অনুমোদনের অপেক্ষায় থাকায় এখনও অটো-আপলোড লক সুরক্ষিত করা যায়নি। চ্যানেলগুলোর নিরবচ্ছিন্ন সচলতা বজায় রাখতে অবিলম্বে ভিডিও দুটি অনুমোদন করে আপলোড নিশ্চিত করুন।"
+    "verdict_bn": "আজকের ৩টি ভিডিও সঠিক সময়ে তৈরি হলেও এখনও অনুমোদন না পাওয়ায় অটো-আপলোড লক সুরক্ষিত হয়নি। চ্যানেল দুটি লাইভে নিতে অবিলম্বে আপনার ম্যানুয়াল অনুমোদন সম্পন্ন করা প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-14",
-      "total": 2,
+      "total": 3,
       "sharanya_short": 2,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 2,
+      "awaiting_approval": 3,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -48,13 +48,13 @@
     },
     {
       "date_ist": "2026-12-13",
-      "total": 8,
+      "total": 7,
       "sharanya_short": 3,
       "sharanya_long": 1,
-      "sahaj_short": 2,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 2,
-      "awaiting_approval": 8,
+      "awaiting_approval": 7,
       "uploaded": 0,
       "sources": [
         "AI Director (10-Key Studio)",
@@ -109,6 +109,26 @@
   ],
   "videos": [
     {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-14",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 51.04,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-14 02:06:06 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
+      "tts_mode": "studio_edge_bashkarneural"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C1_P1__short",
       "date_ist": "2026-12-14",
       "updated_at_ist": "2026-12-14 02:04:29 IST",
@@ -144,23 +164,6 @@
       "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
       "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
       "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-13",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "sahaj_ganit_bank",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "52.87",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-13 22:50:15 IST"
     },
     {
       "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
