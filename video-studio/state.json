@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-14 02:18:12 IST",
+  "generated_at_ist": "2026-12-14 02:26:27 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-14 02:18:02 IST",
+    "checked_at_ist": "2026-12-14 02:26:21 IST",
     "today_ist": "2026-12-14",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-14",
-      "total": 5,
+      "total": 6,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 2,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 5,
+      "sahaj_concept": 1,
+      "awaiting_approval": 6,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 28,
-    "verdict_bn": "শ্যামলদার চ্যানেলের জন্য নির্ধারিত ৫টি ভিডিওর উৎপাদন ঠিক সময়ে হলেও, আপনার চূড়ান্ত অনুমোদন না পাওয়ায় এখনও কোনো ভিডিও আপলোড হয়নি। অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে ৫টি ভিডিওর অনুমোদন সম্পন্ন করে আপলোড প্রক্রিয়া চালু করুন।"
+    "verdict_bn": "আজকের ৬টি ভিডিও নির্ধারিত সময়ে তৈরি হলেও কোনোটিই এখনো আপলোড হয়নি, কারণ সবগুলোই আপনার অনুমোদনের অপেক্ষায় আটকে আছে। অটো-আপলোড লক সুরক্ষিত রাখতে দ্রুত এই ৬টি ভিডিও রিভিউ করে অনুমোদন দিন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-14",
-      "total": 5,
+      "total": 6,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 2,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 5,
+      "sahaj_concept": 1,
+      "awaiting_approval": 6,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -48,13 +48,13 @@
     },
     {
       "date_ist": "2026-12-13",
-      "total": 7,
+      "total": 6,
       "sharanya_short": 3,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 2,
-      "awaiting_approval": 7,
+      "sahaj_concept": 1,
+      "awaiting_approval": 6,
       "uploaded": 0,
       "sources": [
         "AI Director (10-Key Studio)",
@@ -108,6 +108,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
+      "date_ist": "2026-12-14",
+      "channel": "sahaj_ganit",
+      "video_format": "concept",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-GKCONCEPT-01",
+      "title": "গণিতের সেরা ১০টি জিকে ও কনসেপ্ট প্রশ্ন — সরকারি চাকরি ও মাধ্যমিক স্পেশাল",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 433.6,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-14 02:26:17 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-GKCONCEPT-01_long/SG-GKCONCEPT-01_long_thumb.png",
+      "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2026-12-14",
@@ -201,23 +221,6 @@
       "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
       "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
       "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
-    },
-    {
-      "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
-      "date_ist": "2026-12-13",
-      "channel": "sahaj_ganit",
-      "video_format": "concept",
-      "source_pipeline": "sahaj_ganit_bank",
-      "chapter_code": "SG-GKCONCEPT-01",
-      "title": "গণিতের সেরা ১০টি জিকে ও কনসেপ্ট প্রশ্ন — সরকারি চাকরি ও মাধ্যমিক স্পেশাল",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "354.21",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-13 18:34:56 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C5_P1__short",
