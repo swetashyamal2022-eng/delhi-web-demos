@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>Shyamal Master OS — Mobile Control</title>
+  <link rel="manifest" href="./manifest.json">
+  <style>
+    :root { --bg:#020617; --card:#0f172a; --line:#1e293b; --text:#f8fafc; --muted:#94a3b8; --accent:#f59e0b; --ok:#10b981; --warn:#ef4444; --blue:#3b82f6; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family: system-ui, -apple-system, 'Noto Sans Bengali', sans-serif; background:var(--bg); color:var(--text); padding:14px; line-height:1.45; }
+    .hdr { display:flex; justify-content:space-between; align-items:center; padding:12px 14px; background:var(--card); border:1px solid var(--line); border-radius:14px; margin-bottom:12px; }
+    .hdr h1 { font-size:1.05rem; color:var(--accent); }
+    .badge { font-size:0.75rem; padding:4px 10px; border-radius:999px; background:#064e3b; color:#6ee7b7; font-weight:700; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin-bottom:12px; }
+    .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; }
+    .stat .k { font-size:0.78rem; color:var(--muted); }
+    .stat .v { font-size:1.3rem; font-weight:800; color:#fff; margin-top:4px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:12px; }
+    .card h2 { font-size:0.95rem; margin-bottom:10px; color:#93c5fd; }
+    .btn-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    button, a.btn { display:block; width:100%; text-align:center; padding:11px 10px; border-radius:10px; border:1px solid #334155; background:#1e293b; color:#fff; font-weight:700; font-size:0.85rem; text-decoration:none; cursor:pointer; }
+    button.primary { background:linear-gradient(135deg,#2563eb,#1d4ed8); border-color:#60a5fa; }
+    button.warn { background:#7f1d1d; border-color:#f87171; }
+    label { display:block; font-size:0.78rem; color:var(--muted); margin:8px 0 4px; }
+    input { width:100%; padding:9px 10px; border-radius:8px; border:1px solid #334155; background:#020617; color:#fff; font-size:0.85rem; }
+    .log { font-family:monospace; font-size:0.76rem; background:#020617; border:1px solid var(--line); border-radius:8px; padding:10px; max-height:170px; overflow:auto; color:#cbd5e1; white-space:pre-wrap; }
+    .safe-note { font-size:0.78rem; color:#a7f3d0; background:rgba(16,185,129,0.12); border:1px solid #059669; border-radius:10px; padding:10px; margin-bottom:12px; }
+  </style>
+</head>
+<body>
+  <div class="hdr">
+    <div>
+      <h1>🚀 Shyamal Master OS</h1>
+      <div style="font-size:0.75rem;color:#94a3b8;">24/7 Mobile PWA (Zero-Cost Safe)</div>
+    </div>
+    <span id="netBadge" class="badge">CHECKING</span>
+  </div>
+
+  <div class="safe-note">
+    🛡️ <strong>সুরক্ষা গাইড:</strong> আপনার ফোনে ব্যাংকিং অ্যাপ থাকায় কখনোই Developer Options বা অজানা APK অন করবেন না। Chrome থেকে "Add to Home Screen" করলেই এটি ২৪ ঘণ্টা নিরাপদ কন্ট্রোল অ্যাপ হিসেবে কাজ করবে।
+  </div>
+
+  <div class="grid">
+    <div class="stat"><div class="k">Sharanya Vault</div><div class="v" id="cntVault">-</div></div>
+    <div class="stat"><div class="k">Quiz Bank</div><div class="v" id="cntQuiz">-</div></div>
+    <div class="stat"><div class="k">StockBani Rows</div><div class="v" id="cntStock">-</div></div>
+    <div class="stat"><div class="k">Free-Tier Guard</div><div class="v" style="color:#34d399;">75% CAP</div></div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Cloud Automation Triggers (24/7 Mobile Data)</h2>
+    <div class="btn-row">
+      <button class="primary" onclick="refreshStats()">🔄 Refresh Supabase</button>
+      <button class="primary" onclick="dispatchWorkflow('swetashyamal2022-eng/sahaj-ganit-auto-short', 'auto_shorts.yml', {video_format:'SHORT_58S'})">▶️ Run Sahaj Ganit Short</button>
+      <button onclick="dispatchWorkflow('swetashyamal2022-eng/sahaj-ganit-v9-new', 'NEW_render_only_v9.yml', {})">🎬 Run Sahaj Ganit v9.2</button>
+      <a class="btn" href="https://t.me/Quizaddawbbot" target="_blank">🤖 Open Telegram Bot</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🌐 Live Portals & Monitors</h2>
+    <div class="btn-row">
+      <a class="btn" href="https://sharanyaeducationhub.blogspot.com/" target="_blank">📚 Sharanya Hub</a>
+      <a class="btn" href="https://quizadda-wb.blogspot.com/" target="_blank">🧠 QuizAdda WB</a>
+      <a class="btn" href="https://sarkarialertjob247.blogspot.com/" target="_blank">💼 SarkariAlert 247</a>
+      <a class="btn" href="https://github.com/swetashyamal2022-eng" target="_blank">⚙️ GitHub Actions</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>💼 Delhi ₹500 Website Agency &amp; Live AI Chat</h2>
+    <div class="btn-row" style="margin-bottom:10px;">
+      <a class="btn" href="https://swetashyamal2022-eng.github.io/delhi-web-demos/" target="_blank">🌐 View 12 Live Demos</a>
+      <button class="primary" onclick="runBrowserGemini()">🤖 Ask Gemini 2.5</button>
+    </div>
+    <label>Ask Gemini / Test ₹500 Bargaining Reply (uses Local Gemini Key)</label>
+    <input id="cfgGemKey" type="password" placeholder="AIza... (Free Google AI Studio Key)">
+    <div style="display:flex;gap:8px;margin-top:8px;">
+      <input id="gemPrompt" placeholder="যেমন: কাস্টমার বলছে ৪০০ টাকায় হবে? বা নতুন কোয়েরি লিখুন...">
+    </div>
+    <div id="gemReply" class="log" style="margin-top:8px;min-height:60px;">Gemini reply will appear here...</div>
+  </div>
+
+  <div class="card">
+    <h2>🔑 Local Device Settings (Saved ONLY in Phone Browser)</h2>
+    <label>Supabase Project URL</label>
+    <input id="cfgSupaUrl" placeholder="https://xxxx.supabase.co">
+    <label>Supabase Anon Read-Only Key</label>
+    <input id="cfgSupaAnon" type="password" placeholder="eyJ...">
+    <label>GitHub PAT (for 1-Tap Mobile Workflow Dispatch)</label>
+    <input id="cfgGhPat" type="password" placeholder="ghp_...">
+    <div style="margin-top:10px;display:flex;gap:8px;">
+      <button class="primary" onclick="saveSettings()">💾 Save on Device</button>
+      <button class="warn" onclick="clearSettings()">🧹 Wipe</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📟 Activity Log</h2>
+    <div id="logBox" class="log">Ready. Connect credentials once in Local Device Settings above.</div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
