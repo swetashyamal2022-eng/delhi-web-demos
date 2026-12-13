@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-13 13:30:21 IST",
+  "generated_at_ist": "2026-12-13 15:23:52 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-13 13:30:21 IST",
+    "checked_at_ist": "2026-12-13 15:23:43 IST",
     "today_ist": "2026-12-13",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,37 +16,39 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-13",
-      "total": 9,
-      "sharanya_short": 7,
-      "sharanya_long": 0,
-      "sahaj_short": 2,
+      "total": 12,
+      "sharanya_short": 8,
+      "sharanya_long": 1,
+      "sahaj_short": 3,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 9,
+      "awaiting_approval": 12,
       "uploaded": 0,
       "sources": [
         "AI Director (10-Key Studio)",
+        "Daily 6-Video AI Engine",
         "sahaj_ganit_bank",
         "sqlite_offline",
         "supabase_live"
       ]
     },
     "total_tracked": 36,
-    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-13 13:30:21 IST): আজ মোট 9টি ভিডিও ট্র্যাকড, 9টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
+    "verdict_bn": "শ্যামল স্যারের চ্যানেল দুটিতে সব ভিডিও সঠিক সময়ে তৈরি হলেও, ১২টি ভিডিওর একটিও এখনো অটো-আপলোড লক হয়নি কারণ সবগুলোই অনুমোদনের অপেক্ষায় রয়েছে। চ্যানেলগুলোর নিরবচ্ছিন্ন ২৪/৭ সম্প্রচার সচল রাখতে অবিলম্বে ড্যাশবোর্ড থেকে এই ১২টি ভিডিওর অনুমোদন সম্পন্ন করে অটো-আপলোড প্রক্রিয়া নিশ্চিত করতে হবে।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-13",
-      "total": 9,
-      "sharanya_short": 7,
-      "sharanya_long": 0,
-      "sahaj_short": 2,
+      "total": 12,
+      "sharanya_short": 8,
+      "sharanya_long": 1,
+      "sahaj_short": 3,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 9,
+      "awaiting_approval": 12,
       "uploaded": 0,
       "sources": [
         "AI Director (10-Key Studio)",
+        "Daily 6-Video AI Engine",
         "sahaj_ganit_bank",
         "sqlite_offline",
         "supabase_live"
@@ -72,13 +74,13 @@
     },
     {
       "date_ist": "2026-12-11",
-      "total": 5,
-      "sharanya_short": 1,
-      "sharanya_long": 3,
+      "total": 3,
+      "sharanya_short": 0,
+      "sharanya_long": 2,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 1,
       "uploaded": 2,
       "sources": [
         "offline_batch_worker"
@@ -86,13 +88,13 @@
     },
     {
       "date_ist": "2026-12-10",
-      "total": 10,
+      "total": 9,
       "sharanya_short": 0,
       "sharanya_long": 5,
-      "sahaj_short": 4,
+      "sahaj_short": 3,
       "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 10,
+      "awaiting_approval": 9,
       "uploaded": 0,
       "sources": [
         "offline_batch_worker"
@@ -100,6 +102,86 @@
     }
   ],
   "videos": [
+    {
+      "id": "sharanya__SUB-C10-01-C1__long",
+      "date_ist": "2026-12-13",
+      "channel": "sharanya",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 311.0,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-13 15:21:59 IST",
+      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sharanya_SUB-C10-01-C1_long.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sharanya_SUB-C10-01-C1_long\\SUB-C10-01-C1_long_thumb.png",
+      "tts_mode": "humanized_edge_tts"
+    },
+    {
+      "id": "sahaj_ganit__SG-ALG-01__short",
+      "date_ist": "2026-12-13",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ALG-01",
+      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 49.81,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-13 15:10:13 IST",
+      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sahaj_ganit_SG-ALG-01_short.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sahaj_ganit_SG-ALG-01_short\\SG-ALG-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+edge_fallback"
+    },
+    {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-13",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 51.3,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-13 15:07:53 IST",
+      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sahaj_ganit_SG-ARI-01_short\\SG-ARI-01_short_thumb.png",
+      "tts_mode": "cached_gemini_neural"
+    },
+    {
+      "id": "sharanya__SUB-C10-01-C1__short",
+      "date_ist": "2026-12-13",
+      "channel": "sharanya",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 37.35,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-13 15:03:07 IST",
+      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sharanya_SUB-C10-01-C1_short.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sharanya_SUB-C10-01-C1_short\\SUB-C10-01-C1_short_thumb.png",
+      "tts_mode": "cached_gemini_neural"
+    },
     {
       "id": "sahaj_ganit__SG-SH-04__short",
       "date_ist": "2026-12-13",
@@ -150,23 +232,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-13 09:07:58 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-13",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "sahaj_ganit_bank",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "49.37",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-13 08:03:09 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C4_P2__short",
@@ -475,40 +540,6 @@
       "updated_at_ist": "2026-12-11 13:10:29 IST"
     },
     {
-      "id": "sharanya__SUB-C10-01-C1__short",
-      "date_ist": "2026-12-11",
-      "channel": "sharanya",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "45.68",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-11 13:08:57 IST"
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1__long",
-      "date_ist": "2026-12-11",
-      "channel": "sharanya",
-      "video_format": "long",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "657.1",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-11 09:05:40 IST"
-    },
-    {
       "id": "sharanya__M10-S4__long",
       "date_ist": "2026-12-11",
       "channel": "sharanya",
@@ -694,23 +725,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-10 09:01:24 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ALG-01__short",
-      "date_ist": "2026-12-10",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SG-ALG-01",
-      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "52.26",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-10 08:29:27 IST"
     }
   ]
 }
