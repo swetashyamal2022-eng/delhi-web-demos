@@ -1,7 +1,7 @@
 {
-  "version": "1.4.3",
-  "updated_at_ist": "2026-12-13 15:15:00 IST",
-  "changelog_bn": "v1.4.3: ডাইরেক্ট লোকাল+ক্লাউড YouTube Publish ফিক্স, রিফ্রেশ-ফ্রি Live UI, জিরো রিসেট ও WebView ক্যাশ ফিক্স",
+  "version": "1.4.4",
+  "updated_at_ist": "2026-12-13 18:10:00 IST",
+  "changelog_bn": "v1.4.4: মোবাইল YouTube পাবলিশ ফিক্স + অটো CDN ক্লিন, নতুন Canva ব্যাকড্রপ ও স্টুডিও ভয়েসওভার, Vault PDF মাল্টি-পার্ট অটো-প্লেলিস্ট",
   "apk_url": "https://drive.google.com/file/d/1ByDHdRq2Fg8JhdHqfSM0ftSMDdXL4M5r/view?usp=drivesdk",
   "auto_check_status": "HEALTHY_0_BUGS"
 }
