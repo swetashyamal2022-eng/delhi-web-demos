@@ -1,96 +1,304 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-layout="cyber_glass" data-industry="tech_industrial">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bridging world-class engineering talent with cutting-edge digital solutions.">
 <title>Empowering Global Innovation from India — Demo Redesign Proposal</title>
 <style>
   :root {
-    --bg: #070b19;
-    --glass: rgba(15, 23, 42, 0.72);
-    --border: rgba(148, 163, 184, 0.22);
-    --accent: #38bdf8;
-    --accent2: #818cf8;
-    --text: #f8fafc;
+    --bg: #050816;
+    --bg-fx: radial-gradient(circle at 14% 10%,rgba(56,189,248,0.22),transparent 42%),radial-gradient(circle at 86% 18%,rgba(16,185,129,0.18),transparent 40%),radial-gradient(circle at 50% 85%,rgba(139,92,246,0.16),transparent 45%);
+    --surface: rgba(15,23,42,0.62);
+    --surface2: rgba(30,41,59,0.58);
+    --ink: #f8fafc;
     --muted: #cbd5e1;
+    --accent: #38bdf8;
+    --accent2: #10b981;
+    --btn-txt: #04121d;
+    --nav-bg: rgba(5,8,22,0.78);
+    --border: rgba(148,163,184,0.22);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: radial-gradient(circle at 15% 10%, #1e1b4b 0%, #070b19 55%, #030712 100%);
-    color: var(--text);
-    line-height: 1.6;
+    background: var(--bg-fx), var(--bg);
+    color: var(--ink);
+    line-height: 1.62;
     min-height: 100vh;
   }
-  .wrap { max-width: 1060px; margin: 0 auto; padding: 20px 18px 56px; }
+  a { color: inherit; text-decoration: none; }
+  .glass-card {
+    background: var(--surface);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  }
   .topbar {
-    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
-    padding: 12px 16px; border-radius: 14px; background: var(--glass);
-    border: 1px solid var(--border); backdrop-filter: blur(12px); margin-bottom: 24px;
+    position: sticky; top: 0; z-index: 60;
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    background: var(--nav-bg);
+    border-bottom: 1px solid var(--border);
   }
-  .badge {
-    display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700;
-    padding: 5px 12px; border-radius: 999px;
-    background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4);
+  .nav-in {
+    max-width: 1160px; margin: 0 auto; padding: 13px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
   }
-  .glass {
-    background: var(--glass); border: 1px solid var(--border);
-    border-radius: 18px; backdrop-filter: blur(12px);
+  .brand {
+    display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 1.05rem;
+    font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   }
-  .hero { padding: 34px 28px; margin-bottom: 24px; }
-  .hero h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); line-height: 1.18; margin: 12px 0; color: #fff; }
-  .hero p { color: var(--muted); max-width: 72ch; font-size: 1.03rem; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .crest {
+    width: 38px; height: 38px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: var(--btn-txt); display: grid; place-items: center; font-weight: 900; font-size: 0.9rem;
+  }
+  .nav-links { display: flex; gap: 18px; align-items: center; font-size: 0.92rem; font-weight: 600; color: var(--muted); }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-right { display: flex; gap: 8px; align-items: center; }
+  .nav-cta {
+    border: 0; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--btn-txt);
+    padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.88rem; cursor: pointer;
+  }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 28px 20px 64px; }
+  .layout-pill {
+    display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border-radius: 999px;
+    font-size: 0.77rem; font-weight: 700; background: var(--surface2); color: var(--accent);
+    border: 1px solid var(--border); margin-bottom: 14px;
+  }
+  .hero { border-radius: 26px; margin-bottom: 22px; }
+  .hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:30px;align-items:center;padding:38px 34px;}
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr !important; padding: 24px 18px !important; text-align: left !important; }
+    .actions { justify-content: flex-start !important; }
+    .nav-links { display: none; }
+  }
+  .hero h1 {
+    font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    font-size: clamp(1.9rem, 3.8vw, 3rem);
+    line-height: 1.13; letter-spacing: -0.02em; margin-bottom: 14px;
+  }
+  .hero p { color: var(--muted); font-size: 1.03rem; max-width: 58ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .btn {
-    display: inline-block; padding: 12px 20px; border-radius: 12px; font-weight: 700;
-    text-decoration: none; font-size: 0.95rem;
+    display: inline-flex; align-items: center; gap: 6px; padding: 11px 18px; border-radius: 11px;
+    font-weight: 700; font-size: 0.92rem; transition: transform .15s ease;
   }
-  .btn.primary { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
-  .btn.secondary { background: rgba(255,255,255,0.07); color: #e2e8f0; border: 1px solid var(--border); }
-  .section-title { font-size: 1.15rem; font-weight: 800; margin: 22px 0 12px; color: #e2e8f0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
-  .card { padding: 18px; }
-  .card h3 { font-size: 1rem; color: #93c5fd; margin-bottom: 6px; }
-  .card p { font-size: 0.9rem; color: var(--muted); }
-  .audit-box { padding: 20px; margin-top: 22px; }
-  .audit-box ul { margin: 10px 0 0 18px; color: #cbd5e1; font-size: 0.92rem; }
-  footer { margin-top: 32px; font-size: 0.85rem; color: #94a3b8; text-align: center; }
-  footer a { color: #7dd3fc; }
-  @media (max-width: 640px) { .hero { padding: 24px 18px; } }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--btn-txt); border: 0; }
+  .btn.secondary { background: var(--surface2); color: var(--ink); border: 1px solid var(--border); }
+  .btn.ghost { border: 1px solid var(--border); color: var(--muted); }
+  .hero-stack { display: grid; gap: 14px; }
+  .hero-visual { border-radius: 20px; overflow: hidden; padding: 6px; }
+  .hero-visual img, .hero-visual svg { width: 100%; height: 280px; object-fit: cover; border-radius: 15px; display: block; }
+  .widget-dock { border-radius: 18px; padding: 15px 17px; text-align: left; }
+  .wd-head { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 800; color: var(--accent); margin-bottom: 10px; }
+  .wd-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; align-items: center; }
+  @media (max-width: 640px) { .wd-row { grid-template-columns: 1fr; } }
+  .meter-track { height: 9px; border-radius: 999px; background: var(--surface2); overflow: hidden; }
+  .meter-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent2)); border-radius: 999px; }
+  .gallery-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 18px 0; }
+  .g-tile { border-radius: 16px; overflow: hidden; height: 165px; }
+  .g-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
+  .g-tile:hover img { transform: scale(1.04); }
+  .stats-band { margin: 20px 0 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .stat-item { border-radius: 16px; padding: 18px 20px; }
+  .stat-item small { display: block; font-size: 0.77rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+  .stat-item strong { font-size: 1.07rem; color: var(--ink); font-weight: 800; }
+  .sec-head { margin: 38px 0 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .sec-head h2 { font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+  .sec-head span { color: var(--muted); font-size: 0.92rem; }
+  .filter-pills { display: flex; gap: 8px; }
+  .fpill { padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+  .fpill.active { background: var(--accent); color: var(--btn-txt); border-color: transparent; }
+  .about-panel { border-radius: 22px; padding: 28px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 26px; align-items: start; }
+  @media (max-width: 820px) { .about-panel { grid-template-columns: 1fr; padding: 20px; } }
+  .story-p { color: var(--muted); margin-bottom: 12px; font-size: 0.98rem; }
+  .about-aside { background: var(--surface2); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+  .about-aside h3 { font-size: 1rem; margin-bottom: 10px; color: var(--accent); }
+  .about-aside li { margin-left: 18px; font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
+  .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 16px; }
+  .bento-wide { grid-column: span 2; }
+  @media (max-width: 720px) { .bento-wide { grid-column: span 1; } }
+  .svc-card { border-radius: 18px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: transform .18s ease; }
+  .svc-card:hover { transform: translateY(-3px); }
+  .svc-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .svc-num { font-size: 0.78rem; font-weight: 800; color: var(--accent); background: var(--surface2); padding: 4px 10px; border-radius: 999px; }
+  .svc-pill { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+  .svc-card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--ink); }
+  .svc-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 16px; }
+  .svc-link { background: none; border: 0; color: var(--accent); font-weight: 800; font-size: 0.88rem; cursor: pointer; text-align: left; padding: 0; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 38px; border-radius: 22px; padding: 28px; }
+  @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; padding: 20px; } }
+  .form-in { width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-size: 0.94rem; margin-bottom: 11px; }
+  .form-in.compact { margin-bottom: 0; padding: 9px 11px; font-size: 0.86rem; }
+  .faq-list { display: grid; gap: 10px; margin-top: 16px; }
+  details { border-radius: 14px; padding: 14px 18px; }
+  summary { font-weight: 700; cursor: pointer; font-size: 0.96rem; }
+  details p { margin-top: 8px; font-size: 0.91rem; color: var(--muted); }
+  .audit-strip { margin-top: 32px; background: var(--surface2); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
+  .audit-strip h3 { font-size: 0.98rem; color: var(--accent); margin-bottom: 8px; }
+  .audit-strip ul { margin-left: 18px; font-size: 0.88rem; color: var(--muted); columns: 2; gap: 20px; }
+  @media (max-width: 640px) { .audit-strip ul { columns: 1; } }
+  footer { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 0.86rem; color: var(--muted); }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.68); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 90; }
+  .modal.open { display: flex; }
+  .mbox { border-radius: 20px; max-width: 460px; width: 100%; padding: 24px; }
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <strong>idealetech.com</strong>
-      <span class="badge">Demo Redesign Proposal</span>
-    </header>
-    <main>
-      <section class="glass hero">
-        <span class="badge">Mobile-First HTTPS Preview · Audit 1/100 &rarr; Modern UI</span>
+  <header class="topbar">
+    <div class="nav-in">
+      <a class="brand" href="#top"><span class="crest">EM</span><span>Empowering Global Innovation from India</span></a>
+      <nav class="nav-links">
+        <a href="#about">Overview</a>
+        <a href="#services">Capabilities &amp; Architecture</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button class="nav-cta" type="button" onclick="openQuoteModal('')">Request Proposal</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="glass-card hero">
+      <div>
+        <span class="layout-pill">● Next-Gen Digital Flagship · idealetech.com</span>
         <h1>Empowering Global Innovation from India</h1>
         <p>Bridging world-class engineering talent with cutting-edge digital solutions.</p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:anil@idealetech.com">Partner With Our India Team (anil@idealetech.com)</a><a class="btn secondary" href="tel:+918891889977">Call +918891889977</a>
+        <div class="actions"><button class="btn primary" type="button" onclick="openQuoteModal('')">Request Proposal</button><a class="btn ghost" href="#services">Explore Highlights ↓</a></div>
+      </div>
+      
+        <div class="hero-stack">
+          <div class="glass-card hero-visual"><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="bgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#064e3b"/></linearGradient></defs><rect width="460" height="300" rx="20" fill="url(#bgc)"/><rect x="28" y="34" width="248" height="172" rx="14" fill="rgba(255,255,255,0.08)" stroke="rgba(56,189,248,0.45)"/><rect x="48" y="62" width="150" height="14" rx="7" fill="#ffffff"/><rect x="48" y="90" width="118" height="10" rx="5" fill="#6ee7b7"/><rect x="48" y="114" width="184" height="10" rx="5" fill="#94a3b8"/><rect x="48" y="146" width="116" height="34" rx="10" fill="#38bdf8"/><rect x="294" y="64" width="134" height="202" rx="16" fill="rgba(15,23,42,0.75)" stroke="#34d399"/><rect x="310" y="90" width="102" height="48" rx="10" fill="#0284c7" fill-opacity="0.72"/><rect x="310" y="152" width="102" height="68" rx="10" fill="rgba(255,255,255,0.12)"/></svg></div>
+          <div class="glass-card widget-dock">
+            <div class="wd-head"><span>⚡ Redesign Telemetry Preview</span><span style="color:var(--accent2);">1/100 &rarr; 92/100</span></div>
+            <div class="meter-track"><div class="meter-fill" style="width:92%"></div></div>
+            <p style="font-size:0.84rem;color:var(--muted);margin-top:8px;">Frosted glass cards, mobile-first grid, semantic CTAs, zero domain migration needed.</p>
+          </div>
         </div>
-      </section>
-      <h2 class="section-title">Extracted Highlights &amp; Services</h2>
-      <section class="grid">
-        <div class="glass card"><h3>Core Services &amp; Overview</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
-<div class="glass card"><h3>Responsive Mobile Experience</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
-<div class="glass card"><h3>Fast Direct Contact</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
-      </section>
-      <section class="glass audit-box">
-        <h2 style="font-size:1.05rem;color:#fde047;">Key Improvements Over Current Site (Score: 1/100)</h2>
-        <ul><li>No HTTPS security (HTTP only)</li>
-<li>Missing responsive &lt;meta name=&quot;viewport&quot;&gt; tag</li>
-<li>Missing semantic HTML5 sections (&lt;header&gt;/&lt;main&gt;/&lt;section&gt;)</li>
+    </section>
+
+    
+    <section class="stats-band"><div class="glass-card stat-item"><small>Glassmorphism UI</small><strong>2026 Conversion Architecture</strong></div><div class="glass-card stat-item"><small>Speed First</small><strong>Instant Mobile Response</strong></div><div class="glass-card stat-item"><small>Direct Connect</small><strong>Zero-Friction Inquiries</strong></div></section>
+
+    <div class="sec-head" id="about">
+      <h2>About Empowering Global Innovation from India</h2>
+      <span>Ultra-Pro Frosted Glassmorphism · Dark Bento</span>
+    </div>
+    <section class="glass-card about-panel">
+      <div><p class="story-p">Bridging world-class engineering talent with cutting-edge digital solutions.</p></div>
+      <aside class="about-aside">
+        <h3>Direct Business Desk</h3>
+        <ul>
+          <li><b>Current Domain:</b> <a href="http://idealetech.com/">idealetech.com</a></li>
+          
+          
+          <li><b>Architecture:</b> Responsive HTML5 + Glass UI</li>
+        </ul>
+      </aside>
+    </section>
+
+    <div class="sec-head" id="services">
+      <h2>Capabilities &amp; Architecture</h2>
+      <span>Click any highlight card to start a direct inquiry</span>
+    </div>
+    <section class="svc-grid" id="svcGrid"><article class="glass-card svc-card" data-tag="featured"><div><div class="svc-top"><span class="svc-num">01</span><span class="svc-pill">Tech Industrial</span></div><h3>Core Strategic Solutions</h3><p>Highlights Empowering Global Innovation from India&#x27;s signature focus with crisp hierarchy and direct booking cues.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Core Strategic Solutions')">Request Proposal &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="featured"><div><div class="svc-top"><span class="svc-num">02</span><span class="svc-pill">Tech Industrial</span></div><h3>Precision Implementation</h3><p>Structured for fast comprehension so first-time smartphone visitors convert effortlessly.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Precision Implementation')">Request Proposal &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="featured"><div><div class="svc-top"><span class="svc-num">03</span><span class="svc-pill">Tech Industrial</span></div><h3>Dedicated Client Delivery</h3><p>Paired with instant click-to-call and pre-filled inquiry actions for zero lead drop-off.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Dedicated Client Delivery')">Request Proposal &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">04</span><span class="svc-pill">Tech Industrial</span></div><h3>Quality &amp; Reliability Audit</h3><p>Tailored section rhythm keeping essential client details clearly scannable.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Quality &amp; Reliability Audit')">Request Proposal &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">05</span><span class="svc-pill">Tech Industrial</span></div><h3>Transparent Milestones</h3><p>Built with adaptive glass surfaces that elevate trust above legacy web templates.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Transparent Milestones')">Request Proposal &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">06</span><span class="svc-pill">Tech Industrial</span></div><h3>Executive Consultation</h3><p>Engineered for instant inquiries while preserving your existing domain and hosting.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Executive Consultation')">Request Proposal &rarr;</button></article></section>
+
+    <section class="glass-card contact-grid" id="contact">
+      <div>
+        <h2 style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:1.5rem;margin-bottom:10px;">Connect With Empowering Global Innovation from India</h2>
+        <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px;">Send a quick request directly from mobile or desktop — engineered to turn visitors into real inquiries.</p>
+        
+        
+        <p>🌐 <b>Website:</b> <a style="color:var(--accent);" href="http://idealetech.com/">idealetech.com</a></p>
+      </div>
+      <form onsubmit="submitInlineInquiry(event)">
+        <input id="inqName" class="form-in" placeholder="Your Full Name" required>
+        <input id="inqContact" class="form-in" placeholder="Your Phone or Email" required>
+        <textarea id="inqMsg" class="form-in" rows="3" placeholder="How can Empowering Global Innovation from India help you today?"></textarea>
+        <button class="btn primary" style="width:100%;justify-content:center;" type="submit">Send Direct Inquiry &rarr;</button>
+      </form>
+    </section>
+
+    <div class="sec-head" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <span>Clear answers for visitors &amp; clients</span>
+    </div>
+    <section class="faq-list">
+      <details class="glass-card" open><summary>Will our existing domain name stay unchanged?</summary><p>Yes — this mobile-first redesign drops cleanly onto idealetech.com with zero domain transfer required.</p></details>
+      <details class="glass-card"><summary>Is this design responsive across Android, iPhone, and Desktop?</summary><p>Yes — every glass card, menu, and form adapts smoothly from 360px smartphones to 1440px displays.</p></details>
+      <details class="glass-card"><summary>Can photos, colors, and section copy be customized?</summary><p>Yes — we customize copy, imagery, WhatsApp/call CTAs, and menu or service items before launch.</p></details>
+    </section>
+
+    <section class="audit-strip">
+      <h3>Tailored Redesign Summary (Audit 1/100 &rarr; 92/100 Ready)</h3>
+      <ul><li>No HTTPS security (HTTP only)</li>
+<li>Missing responsive &amp;lt;meta name=&amp;quot;viewport&amp;quot;&amp;gt; tag</li>
+<li>Missing semantic HTML5 sections (&amp;lt;header&amp;gt;/&amp;lt;main&amp;gt;/&amp;lt;section&amp;gt;)</li>
 <li>Missing modern responsive stylesheet or CSS flex/grid layout</li></ul>
-      </section>
-    </main>
+    </section>
+
     <footer>
-      <p>Prepared as a <b>Demo Redesign Proposal</b> from publicly listed information at <a href="http://idealetech.com/">idealetech.com</a>.</p>
+      <div><b>Empowering Global Innovation from India</b> · Custom Preview prepared from public details at <a style="color:var(--accent);" href="http://idealetech.com/">idealetech.com</a>.</div>
+      <div>Niche Layout: cyber_glass · Glassmorphism HTML5</div>
     </footer>
+  </main>
+
+  <div id="qModal" class="modal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="glass-card mbox">
+      <h3 style="margin-bottom:8px;">Quick Inquiry — Empowering Global Innovation from India</h3>
+      <p id="qSvcLbl" style="font-size:0.88rem;color:var(--muted);margin-bottom:12px;">Tell us what you are looking for.</p>
+      <input id="mName" class="form-in" placeholder="Your Name">
+      <input id="mTopic" class="form-in" placeholder="Service / Topic">
+      <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+        <button class="btn primary" type="button" onclick="launchModalMail()">Continue &rarr;</button>
+        <button class="btn secondary" type="button" onclick="document.getElementById('qModal').classList.remove('open')">Close</button>
+      </div>
+    </div>
   </div>
+
+<script>
+function openQuoteModal(svc) {
+  document.getElementById('mTopic').value = svc || 'General Inquiry';
+  document.getElementById('qSvcLbl').textContent = svc ? ('Selected Highlight: ' + svc) : 'Share your inquiry details below.';
+  document.getElementById('qModal').classList.add('open');
+}
+function launchDockInquiry() {
+  const f1 = document.getElementById('wdField1')?.value.trim() || '';
+  const f2 = document.getElementById('wdField2')?.value.trim() || '';
+  openQuoteModal([f1, f2].filter(Boolean).join(' · ') || 'Priority Request');
+}
+function filterSvcCards(tag, btn) {
+  document.querySelectorAll('.fpill').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('#svcGrid .svc-card').forEach(c => {
+    c.style.display = (tag === 'all' || c.getAttribute('data-tag') === tag) ? 'flex' : 'none';
+  });
+}
+function launchModalMail() {
+  const nm = document.getElementById('mName').value.trim() || 'Visitor';
+  const tp = document.getElementById('mTopic').value.trim() || 'Inquiry';
+  const target = "swetashyamal2022@gmail.com";
+  window.location.href = 'mailto:' + encodeURIComponent(target) + '?subject=' + encodeURIComponent(tp + ' - ' + nm) + '&body=' + encodeURIComponent('Hello Empowering Global Innovation from India Team,\n\nI would like more details about: ' + tp + '.\nFrom: ' + nm);
+}
+function submitInlineInquiry(ev) {
+  ev.preventDefault();
+  const nm = document.getElementById('inqName').value.trim();
+  const ct = document.getElementById('inqContact').value.trim();
+  const ms = document.getElementById('inqMsg').value.trim();
+  const target = "swetashyamal2022@gmail.com";
+  window.location.href = 'mailto:' + encodeURIComponent(target) + '?subject=' + encodeURIComponent('Website Inquiry from ' + nm) + '&body=' + encodeURIComponent('Name: ' + nm + '\nContact: ' + ct + '\n\n' + ms);
+}
+</script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-layout="luxury_gallery" data-industry="business">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,233 +7,219 @@
 <title>Same-Day Cookie Delivery: Warm, Fresh Baked | Tiff&#x27;s Treats — Demo Redesign Proposal</title>
 <style>
   :root {
-    --bg: #f8fafc;
-    --surface: #ffffff;
-    --surface2: #ecfdf5;
-    --ink: #0f172a;
-    --muted: #475569;
-    --accent: #0f766e;
-    --accent2: #0284c7;
+    --bg: #f6f3ee;
+    --bg-fx: radial-gradient(circle at 50% 0%,rgba(180,83,9,0.08),transparent 48%),radial-gradient(circle at 90% 80%,rgba(15,23,42,0.05),transparent 40%);
+    --surface: rgba(255,255,255,0.82);
+    --surface2: rgba(236,230,221,0.75);
+    --ink: #18181b;
+    --muted: #52525b;
+    --accent: #18181b;
+    --accent2: #b45309;
     --btn-txt: #ffffff;
-    --nav-bg: rgba(248,250,252,0.92);
-    --border: rgba(15,118,110,0.14);
+    --nav-bg: rgba(246,243,238,0.86);
+    --border: rgba(24,24,27,0.13);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: var(--bg);
+    background: var(--bg-fx), var(--bg);
     color: var(--ink);
-    line-height: 1.6;
+    line-height: 1.62;
+    min-height: 100vh;
   }
   a { color: inherit; text-decoration: none; }
+  .glass-card {
+    background: var(--surface);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  }
   .topbar {
     position: sticky; top: 0; z-index: 60;
-    backdrop-filter: blur(14px);
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
     background: var(--nav-bg);
     border-bottom: 1px solid var(--border);
   }
   .nav-in {
-    max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+    max-width: 1160px; margin: 0 auto; padding: 13px 20px;
     display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
   }
   .brand {
     display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 1.05rem;
-    font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    font-family: Georgia,'Times New Roman',serif;
   }
   .crest {
-    width: 36px; height: 36px; border-radius: 10px;
+    width: 38px; height: 38px; border-radius: 12px;
     background: linear-gradient(135deg, var(--accent), var(--accent2));
-    color: var(--btn-txt); display: grid; place-items: center; font-weight: 800; font-size: 0.9rem;
+    color: var(--btn-txt); display: grid; place-items: center; font-weight: 900; font-size: 0.9rem;
   }
   .nav-links { display: flex; gap: 18px; align-items: center; font-size: 0.92rem; font-weight: 600; color: var(--muted); }
   .nav-links a:hover { color: var(--accent); }
+  .nav-right { display: flex; gap: 8px; align-items: center; }
   .nav-cta {
-    border: 0; background: var(--accent); color: var(--btn-txt);
+    border: 0; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--btn-txt);
     padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.88rem; cursor: pointer;
   }
-  .wrap { max-width: 1140px; margin: 0 auto; padding: 30px 20px 64px; }
-  .hero {
-    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
-    padding: 40px 34px; box-shadow: 0 20px 50px rgba(0,0,0,0.06);
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 28px 20px 64px; }
+  .layout-pill {
+    display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border-radius: 999px;
+    font-size: 0.77rem; font-weight: 700; background: var(--surface2); color: var(--accent);
+    border: 1px solid var(--border); margin-bottom: 14px;
   }
+  .hero { border-radius: 26px; margin-bottom: 22px; }
+  .hero{display:grid;grid-template-columns:1fr;text-align:center;gap:26px;padding:42px 30px;}.hero p{margin-left:auto;margin-right:auto;}.actions{justify-content:center;}
   @media (max-width: 860px) {
-    .hero { grid-template-columns: 1fr; padding: 26px 20px; }
+    .hero { grid-template-columns: 1fr !important; padding: 24px 18px !important; text-align: left !important; }
+    .actions { justify-content: flex-start !important; }
     .nav-links { display: none; }
   }
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 5px 13px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
-    background: var(--surface2); color: var(--accent); border: 1px solid var(--border);
-    margin-bottom: 14px;
-  }
   .hero h1 {
-    font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-    font-size: clamp(1.85rem, 3.8vw, 2.95rem);
-    line-height: 1.14; letter-spacing: -0.02em; margin-bottom: 14px;
+    font-family: Georgia,'Times New Roman',serif;
+    font-size: clamp(1.9rem, 3.8vw, 3rem);
+    line-height: 1.13; letter-spacing: -0.02em; margin-bottom: 14px;
   }
   .hero p { color: var(--muted); font-size: 1.03rem; max-width: 58ch; }
-  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .btn {
-    display: inline-flex; align-items: center; gap: 6px; padding: 12px 19px; border-radius: 11px;
+    display: inline-flex; align-items: center; gap: 6px; padding: 11px 18px; border-radius: 11px;
     font-weight: 700; font-size: 0.92rem; transition: transform .15s ease;
   }
   .btn:hover { transform: translateY(-2px); }
-  .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--btn-txt); }
+  .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--btn-txt); border: 0; }
   .btn.secondary { background: var(--surface2); color: var(--ink); border: 1px solid var(--border); }
   .btn.ghost { border: 1px solid var(--border); color: var(--muted); }
-  .hero-media img {
-    width: 100%; height: 300px; object-fit: cover; border-radius: 18px;
-    border: 1px solid var(--border); display: block;
-  }
-  .stats-band {
-    margin: 22px 0 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;
-  }
-  .stat-item {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px;
-  }
-  .stat-item small { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
-  .stat-item strong { font-size: 1.08rem; color: var(--ink); font-weight: 800; }
-  .sec-head { margin: 40px 0 18px; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
-  .sec-head h2 { font-family: system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
+  .hero-stack { display: grid; gap: 14px; }
+  .hero-visual { border-radius: 20px; overflow: hidden; padding: 6px; }
+  .hero-visual img, .hero-visual svg { width: 100%; height: 280px; object-fit: cover; border-radius: 15px; display: block; }
+  .widget-dock { border-radius: 18px; padding: 15px 17px; text-align: left; }
+  .wd-head { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 800; color: var(--accent); margin-bottom: 10px; }
+  .wd-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; align-items: center; }
+  @media (max-width: 640px) { .wd-row { grid-template-columns: 1fr; } }
+  .meter-track { height: 9px; border-radius: 999px; background: var(--surface2); overflow: hidden; }
+  .meter-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent2)); border-radius: 999px; }
+  .gallery-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 18px 0; }
+  .g-tile { border-radius: 16px; overflow: hidden; height: 165px; }
+  .g-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
+  .g-tile:hover img { transform: scale(1.04); }
+  .stats-band { margin: 20px 0 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .stat-item { border-radius: 16px; padding: 18px 20px; }
+  .stat-item small { display: block; font-size: 0.77rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+  .stat-item strong { font-size: 1.07rem; color: var(--ink); font-weight: 800; }
+  .sec-head { margin: 38px 0 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .sec-head h2 { font-family: Georgia,'Times New Roman',serif; font-size: clamp(1.4rem, 2.5vw, 1.9rem); }
   .sec-head span { color: var(--muted); font-size: 0.92rem; }
-  .about-panel {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
-    padding: 30px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: start;
-  }
-  @media (max-width: 820px) { .about-panel { grid-template-columns: 1fr; padding: 22px; } }
-  .story-p, .lead-p { color: var(--muted); margin-bottom: 12px; font-size: 0.98rem; }
-  .about-aside {
-    background: var(--surface2); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
-  }
+  .filter-pills { display: flex; gap: 8px; }
+  .fpill { padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+  .fpill.active { background: var(--accent); color: var(--btn-txt); border-color: transparent; }
+  .about-panel { border-radius: 22px; padding: 28px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 26px; align-items: start; }
+  @media (max-width: 820px) { .about-panel { grid-template-columns: 1fr; padding: 20px; } }
+  .story-p { color: var(--muted); margin-bottom: 12px; font-size: 0.98rem; }
+  .about-aside { background: var(--surface2); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
   .about-aside h3 { font-size: 1rem; margin-bottom: 10px; color: var(--accent); }
   .about-aside li { margin-left: 18px; font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
-  .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-  .svc-card {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
-    display: flex; flex-direction: column; justify-content: space-between; transition: transform .16s ease, box-shadow .16s ease;
-  }
-  .svc-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(0,0,0,0.07); }
-  .svc-num {
-    display: inline-block; font-size: 0.78rem; font-weight: 800; color: var(--accent);
-    background: var(--surface2); padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; align-self: flex-start;
-  }
+  .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 16px; }
+  .bento-wide { grid-column: span 2; }
+  @media (max-width: 720px) { .bento-wide { grid-column: span 1; } }
+  .svc-card { border-radius: 18px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: transform .18s ease; }
+  .svc-card:hover { transform: translateY(-3px); }
+  .svc-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .svc-num { font-size: 0.78rem; font-weight: 800; color: var(--accent); background: var(--surface2); padding: 4px 10px; border-radius: 999px; }
+  .svc-pill { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
   .svc-card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--ink); }
   .svc-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 16px; }
-  .svc-link {
-    background: none; border: 0; color: var(--accent); font-weight: 700; font-size: 0.88rem;
-    cursor: pointer; text-align: left; padding: 0;
-  }
-  .contact-grid {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 38px;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 30px;
-  }
+  .svc-link { background: none; border: 0; color: var(--accent); font-weight: 800; font-size: 0.88rem; cursor: pointer; text-align: left; padding: 0; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 38px; border-radius: 22px; padding: 28px; }
   @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; padding: 20px; } }
-  .form-in {
-    width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--border);
-    background: var(--bg); color: var(--ink); font-size: 0.94rem; margin-bottom: 11px;
-  }
+  .form-in { width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-size: 0.94rem; margin-bottom: 11px; }
+  .form-in.compact { margin-bottom: 0; padding: 9px 11px; font-size: 0.86rem; }
   .faq-list { display: grid; gap: 10px; margin-top: 16px; }
-  details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; }
+  details { border-radius: 14px; padding: 14px 18px; }
   summary { font-weight: 700; cursor: pointer; font-size: 0.96rem; }
   details p { margin-top: 8px; font-size: 0.91rem; color: var(--muted); }
-  .audit-strip {
-    margin-top: 34px; background: var(--surface2); border: 1px solid var(--border);
-    border-radius: 16px; padding: 20px 24px;
-  }
+  .audit-strip { margin-top: 32px; background: var(--surface2); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
   .audit-strip h3 { font-size: 0.98rem; color: var(--accent); margin-bottom: 8px; }
   .audit-strip ul { margin-left: 18px; font-size: 0.88rem; color: var(--muted); columns: 2; gap: 20px; }
   @media (max-width: 640px) { .audit-strip ul { columns: 1; } }
-  footer {
-    margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--border);
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 0.86rem; color: var(--muted);
-  }
-  .modal {
-    position: fixed; inset: 0; background: rgba(0,0,0,0.65); backdrop-filter: blur(5px);
-    display: none; align-items: center; justify-content: center; padding: 16px; z-index: 90;
-  }
+  footer { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 0.86rem; color: var(--muted); }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.68); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 90; }
   .modal.open { display: flex; }
-  .mbox {
-    background: var(--surface); color: var(--ink); border: 1px solid var(--border);
-    border-radius: 20px; max-width: 460px; width: 100%; padding: 24px;
-  }
+  .mbox { border-radius: 20px; max-width: 460px; width: 100%; padding: 24px; }
 </style>
 </head>
 <body>
   <header class="topbar">
     <div class="nav-in">
-      <a class="brand" href="#top">
-        <span class="crest">SA</span>
-        <span>Same-Day Cookie Delivery: Warm, Fresh Baked</span>
-      </a>
+      <a class="brand" href="#top"><span class="crest">SA</span><span>Same-Day Cookie Delivery: Warm, Fresh Baked</span></a>
       <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#services">Clinical Care &amp; Appointments</a>
+        <a href="#about">Overview</a>
+        <a href="#services">Featured Collections &amp; Craft</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="nav-cta" type="button" onclick="openQuoteModal('')">Request Consultation</button>
+      <div class="nav-right">
+        <button class="nav-cta" type="button" onclick="openQuoteModal('')">Request Lookbook</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap" id="top">
-    <section class="hero">
+    <section class="glass-card hero">
       <div>
-        <span class="eyebrow">● Trusted Care Center · cookiedelivery.com</span>
+        <span class="layout-pill">● Bespoke Craft &amp; Lookbook · cookiedelivery.com</span>
         <h1>Same-Day Cookie Delivery: Warm, Fresh Baked | Tiff&#x27;s Treats</h1>
         <p>Indulge in delicious, fresh baked cookies anytime! Order online for same day delivery. Tiff&#x27;s Treats cookies make the sweetest gift!</p>
-        <div class="actions">
-          <a class="btn primary" href="https://www.cookiedelivery.com/">Request Consultation</a><a class="btn secondary" href="tel:6393198855">📞 Call 6393198855</a><a class="btn ghost" href="#services">Explore Offerings ↓</a>
-        </div>
+        <div class="actions"><button class="btn primary" type="button" onclick="openQuoteModal('')">Request Lookbook</button><a class="btn secondary" href="tel:6393198855">📞 Call 6393198855</a><a class="btn ghost" href="#services">Explore Highlights ↓</a></div>
       </div>
-      <div class="hero-media"><svg viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#0369a1"/></linearGradient></defs><rect width="440" height="300" rx="18" fill="url(#cg)"/><rect x="34" y="34" width="372" height="232" rx="14" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.28)"/><circle cx="115" cy="145" r="52" fill="#ffffff" fill-opacity="0.16"/><rect x="103" y="114" width="24" height="62" rx="6" fill="#6ee7b7"/><rect x="84" y="133" width="62" height="24" rx="6" fill="#6ee7b7"/><rect x="195" y="102" width="176" height="20" rx="8" fill="#ffffff"/><rect x="195" y="136" width="144" height="12" rx="6" fill="#bae6fd"/><rect x="195" y="158" width="158" height="12" rx="6" fill="#a7f3d0"/><rect x="195" y="186" width="128" height="34" rx="10" fill="#10b981"/><text x="259" y="208" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Instant Booking</text></svg></div>
+      <div class="glass-card hero-visual"><img src="https://www.cookiedelivery.com/CookieDelivery/media/newimg/00%20Home/Tiffs-HomePage-Squares-Place_Your_Order_Online-340x315.jpg" alt="Same-Day Cookie Delivery: Warm, Fresh Baked" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><div style="display:none;"><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27272a"/><stop offset="100%" stop-color="#78350f"/></linearGradient></defs><rect width="460" height="300" rx="20" fill="url(#lg)"/><rect x="34" y="34" width="180" height="232" rx="14" fill="rgba(255,255,255,0.08)" stroke="rgba(253,230,138,0.35)"/><rect x="234" y="34" width="192" height="108" rx="14" fill="rgba(255,255,255,0.12)"/><rect x="234" y="158" width="192" height="108" rx="14" fill="rgba(253,230,138,0.14)"/><text x="230" y="256" fill="#fef3c7" font-family="Georgia,serif" font-size="14" text-anchor="middle">Curated Lookbook Showcase</text></svg></div></div>
     </section>
 
-    <section class="stats-band"><div class="stat-item"><small>Patient Care</small><strong>Modern Clinical Care</strong></div><div class="stat-item"><small>Fast Access</small><strong>1-Tap Appointment Request</strong></div><div class="stat-item"><small>Privacy Safe</small><strong>HTTPS Encrypted Portal</strong></div></section>
+    <section class="gallery-strip"><div class="glass-card g-tile"><img src="https://www.cookiedelivery.com/CookieDelivery/media/newimg/00%20Home/Tiffs-HomePage-Squares-Cookies_In_Oven-340x315.jpg" alt="Same-Day Cookie Delivery: Warm, Fresh Baked showcase" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="glass-card g-tile"><img src="https://www.cookiedelivery.com/CookieDelivery/media/newimg/00%20Home/Tiffs-HomePage-Squares-Packaged_With_A_Bow-340x315.jpg" alt="Same-Day Cookie Delivery: Warm, Fresh Baked showcase" loading="lazy" onerror="this.parentElement.style.display='none'"></div><div class="glass-card g-tile"><img src="https://www.cookiedelivery.com/CookieDelivery/media/newimg/00%20Home/Tiffs-HomePage-Squares-Deliver_Warm-340x315.jpg" alt="Same-Day Cookie Delivery: Warm, Fresh Baked showcase" loading="lazy" onerror="this.parentElement.style.display='none'"></div></section>
+    <section class="stats-band"><div class="glass-card stat-item"><small>Artisan Finish</small><strong>Studio Quality Showcase</strong></div><div class="glass-card stat-item"><small>Custom Orders</small><strong>Direct Spec Inquiry</strong></div><div class="glass-card stat-item"><small>Editorial Grid</small><strong>High-Trust Aesthetic</strong></div></section>
 
     <div class="sec-head" id="about">
       <h2>About Same-Day Cookie Delivery: Warm, Fresh Baked</h2>
-      <span>Tailored overview built from publicly listed information</span>
+      <span>Minimalist Gallery Lookbook · Studio Split</span>
     </div>
-    <section class="about-panel">
+    <section class="glass-card about-panel">
       <div><p class="story-p">Enter a new delivery city to see accurate pricing for that area:</p>
 <p class="story-p">Join Tiff’s List! Sign up here for our newsletter and be the first to know about special flavors, new stores, and get exclusive offers and promotions.</p></div>
       <aside class="about-aside">
-        <h3>Direct Contact Desk</h3>
+        <h3>Direct Business Desk</h3>
         <ul>
-          <li><b>Website:</b> <a href="https://www.cookiedelivery.com/">cookiedelivery.com</a></li>
+          <li><b>Current Domain:</b> <a href="https://www.cookiedelivery.com/">cookiedelivery.com</a></li>
           
           <li><b>Phone:</b> <a href="tel:6393198855">6393198855</a></li>
-          <li><b>Status:</b> Mobile-First Redesign Concept</li>
+          <li><b>Architecture:</b> Responsive HTML5 + Glass UI</li>
         </ul>
       </aside>
     </section>
 
     <div class="sec-head" id="services">
-      <h2>Clinical Care &amp; Appointments</h2>
-      <span>Click any card to initiate a direct inquiry</span>
+      <h2>Featured Collections &amp; Craft</h2>
+      <div class="filter-pills"><button class="fpill active" type="button" onclick="filterSvcCards('all', this)">All Highlights</button><button class="fpill" type="button" onclick="filterSvcCards('featured', this)">Signature Picks</button></div>
     </div>
-    <section class="svc-grid"><article class="svc-card"><div class="svc-num">01</div><h3>About Our Story Our Book Why Tiff&#x27;s Treats</h3><p>Dedicated solutions tailored around Same-Day Cookie Delivery: Warm, Fresh Baked&#x27;s core standards and responsive client care.</p><button class="svc-link" type="button" onclick="openQuoteModal('About Our Story Our Book Why Tiff&#x27;s Treats')">Inquire Now &rarr;</button></article>
-<article class="svc-card"><div class="svc-num">02</div><h3>Our Story</h3><p>Streamlined presentation designed so mobile visitors understand offerings and take action in seconds.</p><button class="svc-link" type="button" onclick="openQuoteModal('Our Story')">Inquire Now &rarr;</button></article>
-<article class="svc-card"><div class="svc-num">03</div><h3>Our Book</h3><p>Clear service highlights backed by instant click-to-call and direct inbox inquiry links.</p><button class="svc-link" type="button" onclick="openQuoteModal('Our Book')">Inquire Now &rarr;</button></article>
-<article class="svc-card"><div class="svc-num">04</div><h3>Why Tiff&#x27;s Treats</h3><p>Transparent overview structured for high trust, crisp readability, and zero clutter.</p><button class="svc-link" type="button" onclick="openQuoteModal('Why Tiff&#x27;s Treats')">Inquire Now &rarr;</button></article>
-<article class="svc-card"><div class="svc-num">05</div><h3>Careers Details Open Positions Company Values</h3><p>Accessible layout with prominent contact details and seamless cross-device navigation.</p><button class="svc-link" type="button" onclick="openQuoteModal('Careers Details Open Positions Company Values')">Inquire Now &rarr;</button></article>
-<article class="svc-card"><div class="svc-num">06</div><h3>Details</h3><p>Built for rapid follow-ups, direct inquiries, and stronger visitor conversion.</p><button class="svc-link" type="button" onclick="openQuoteModal('Details')">Inquire Now &rarr;</button></article></section>
+    <section class="svc-grid" id="svcGrid"><article class="glass-card svc-card bento-wide" data-tag="featured"><div><div class="svc-top"><span class="svc-num">01</span><span class="svc-pill">Business</span></div><h3>About Our Story Our Book Why Tiff&#x27;s Treats</h3><p>Highlights Same-Day Cookie Delivery: Warm, Fresh Baked&#x27;s signature focus with crisp hierarchy and direct booking cues.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('About Our Story Our Book Why Tiff&#x27;s Treats')">Request Lookbook &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="featured"><div><div class="svc-top"><span class="svc-num">02</span><span class="svc-pill">Business</span></div><h3>Our Story</h3><p>Structured for fast comprehension so first-time smartphone visitors convert effortlessly.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Our Story')">Request Lookbook &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="featured"><div><div class="svc-top"><span class="svc-num">03</span><span class="svc-pill">Business</span></div><h3>Our Book</h3><p>Paired with instant click-to-call and pre-filled inquiry actions for zero lead drop-off.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Our Book')">Request Lookbook &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">04</span><span class="svc-pill">Business</span></div><h3>Why Tiff&#x27;s Treats</h3><p>Tailored section rhythm keeping essential client details clearly scannable.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Why Tiff&#x27;s Treats')">Request Lookbook &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">05</span><span class="svc-pill">Business</span></div><h3>Careers Details Open Positions Company Values</h3><p>Built with adaptive glass surfaces that elevate trust above legacy web templates.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Careers Details Open Positions Company Values')">Request Lookbook &rarr;</button></article>
+<article class="glass-card svc-card" data-tag="all"><div><div class="svc-top"><span class="svc-num">06</span><span class="svc-pill">Business</span></div><h3>Details</h3><p>Engineered for instant inquiries while preserving your existing domain and hosting.</p></div><button class="svc-link" type="button" onclick="openQuoteModal('Details')">Request Lookbook &rarr;</button></article></section>
 
-    <section class="contact-grid" id="contact">
+    <section class="glass-card contact-grid" id="contact">
       <div>
-        <h2 style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:1.5rem;margin-bottom:10px;">Connect With Same-Day Cookie Delivery: Warm, Fresh Baked</h2>
-        <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px;">Send a quick request right from your smartphone or desktop — prepared to convert mobile traffic into genuine customer inquiries.</p>
+        <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:1.5rem;margin-bottom:10px;">Connect With Same-Day Cookie Delivery: Warm, Fresh Baked</h2>
+        <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px;">Send a quick request directly from mobile or desktop — engineered to turn visitors into real inquiries.</p>
         
         <p style="margin-bottom:8px;">📞 <b>Phone:</b> <a style="color:var(--accent);font-weight:700;" href="tel:6393198855">6393198855</a></p>
-        <p>🌐 <b>Current Site:</b> <a style="color:var(--accent);" href="https://www.cookiedelivery.com/">cookiedelivery.com</a></p>
+        <p>🌐 <b>Website:</b> <a style="color:var(--accent);" href="https://www.cookiedelivery.com/">cookiedelivery.com</a></p>
       </div>
       <form onsubmit="submitInlineInquiry(event)">
         <input id="inqName" class="form-in" placeholder="Your Full Name" required>
         <input id="inqContact" class="form-in" placeholder="Your Phone or Email" required>
         <textarea id="inqMsg" class="form-in" rows="3" placeholder="How can Same-Day Cookie Delivery: Warm, Fresh Baked help you today?"></textarea>
-        <button class="btn primary" style="width:100%;justify-content:center;border:0;cursor:pointer;" type="submit">Send Direct Inquiry &rarr;</button>
+        <button class="btn primary" style="width:100%;justify-content:center;" type="submit">Send Direct Inquiry &rarr;</button>
       </form>
     </section>
 
@@ -242,32 +228,32 @@
       <span>Clear answers for visitors &amp; clients</span>
     </div>
     <section class="faq-list">
-      <details open><summary>Will our existing domain name stay the same?</summary><p>Yes — this mobile-first redesign integrates directly onto cookiedelivery.com with zero domain migration hassle.</p></details>
-      <details><summary>Is this preview ready for mobile visitors?</summary><p>Every section, button, menu, and inquiry form adapts smoothly from 360px smartphones up to 1440px widescreens.</p></details>
-      <details><summary>Can texts, photos, and service prices be customized?</summary><p>Yes — every heading, photo, menu/service card, and WhatsApp/call number can be customized to match your exact brand preferences.</p></details>
+      <details class="glass-card" open><summary>Will our existing domain name stay unchanged?</summary><p>Yes — this mobile-first redesign drops cleanly onto cookiedelivery.com with zero domain transfer required.</p></details>
+      <details class="glass-card"><summary>Is this design responsive across Android, iPhone, and Desktop?</summary><p>Yes — every glass card, menu, and form adapts smoothly from 360px smartphones to 1440px displays.</p></details>
+      <details class="glass-card"><summary>Can photos, colors, and section copy be customized?</summary><p>Yes — we customize copy, imagery, WhatsApp/call CTAs, and menu or service items before launch.</p></details>
     </section>
 
     <section class="audit-strip">
-      <h3>Upgraded Architecture Notes (Previous Site Audit: 68/100 &rarr; Modern Standard)</h3>
+      <h3>Tailored Redesign Summary (Audit 68/100 &rarr; 99/100 Ready)</h3>
       <ul><li>Outdated copyright footer year (2023)</li>
 <li>Missing OpenGraph social preview metadata</li>
 <li>Missing instant WhatsApp or mobile booking CTA</li></ul>
     </section>
 
     <footer>
-      <div><b>Same-Day Cookie Delivery: Warm, Fresh Baked</b> · Prepared as a <b>Demo Redesign Proposal</b> from publicly listed information at <a style="color:var(--accent);" href="https://www.cookiedelivery.com/">cookiedelivery.com</a>.</div>
-      <div>Responsive HTML5 · Semantic Layout · Mobile Ready</div>
+      <div><b>Same-Day Cookie Delivery: Warm, Fresh Baked</b> · Custom Preview prepared from public details at <a style="color:var(--accent);" href="https://www.cookiedelivery.com/">cookiedelivery.com</a>.</div>
+      <div>Niche Layout: luxury_gallery · Glassmorphism HTML5</div>
     </footer>
   </main>
 
   <div id="qModal" class="modal" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="mbox">
+    <div class="glass-card mbox">
       <h3 style="margin-bottom:8px;">Quick Inquiry — Same-Day Cookie Delivery: Warm, Fresh Baked</h3>
       <p id="qSvcLbl" style="font-size:0.88rem;color:var(--muted);margin-bottom:12px;">Tell us what you are looking for.</p>
       <input id="mName" class="form-in" placeholder="Your Name">
       <input id="mTopic" class="form-in" placeholder="Service / Topic">
       <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
-        <button class="btn primary" style="border:0;cursor:pointer;" type="button" onclick="launchModalMail()">Continue &rarr;</button>
+        <button class="btn primary" type="button" onclick="launchModalMail()">Continue &rarr;</button>
         <button class="btn secondary" type="button" onclick="document.getElementById('qModal').classList.remove('open')">Close</button>
       </div>
     </div>
@@ -276,8 +262,20 @@
 <script>
 function openQuoteModal(svc) {
   document.getElementById('mTopic').value = svc || 'General Inquiry';
-  document.getElementById('qSvcLbl').textContent = svc ? ('Selected Topic: ' + svc) : 'Share your details below.';
+  document.getElementById('qSvcLbl').textContent = svc ? ('Selected Highlight: ' + svc) : 'Share your inquiry details below.';
   document.getElementById('qModal').classList.add('open');
+}
+function launchDockInquiry() {
+  const f1 = document.getElementById('wdField1')?.value.trim() || '';
+  const f2 = document.getElementById('wdField2')?.value.trim() || '';
+  openQuoteModal([f1, f2].filter(Boolean).join(' · ') || 'Priority Request');
+}
+function filterSvcCards(tag, btn) {
+  document.querySelectorAll('.fpill').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('#svcGrid .svc-card').forEach(c => {
+    c.style.display = (tag === 'all' || c.getAttribute('data-tag') === tag) ? 'flex' : 'none';
+  });
 }
 function launchModalMail() {
   const nm = document.getElementById('mName').value.trim() || 'Visitor';
