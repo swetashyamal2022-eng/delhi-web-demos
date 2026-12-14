@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-15 02:30:07 IST",
+  "generated_at_ist": "2026-12-15 02:40:30 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-15 02:29:57 IST",
+    "checked_at_ist": "2026-12-15 02:40:28 IST",
     "today_ist": "2026-12-15",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-15",
-      "total": 4,
-      "sharanya_short": 2,
-      "sharanya_long": 0,
-      "sahaj_short": 2,
+      "total": 8,
+      "sharanya_short": 3,
+      "sharanya_long": 1,
+      "sahaj_short": 4,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "awaiting_approval": 8,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
-    "total_tracked": 34,
-    "verdict_bn": "আজকের ৪টি ভিডিওর সবকটি সঠিক সময়ে তৈরি হলেও এখনো আপনার চূড়ান্ত অনুমোদনের অপেক্ষায় থাকায় একটিও অটো-আপলোড হয়নি। শিডিউল অনুযায়ী ভিডিওগুলো লাইভ করতে দ্রুত প্যানেলে প্রবেশ করে এপ্রুভাল বা অনুমোদন দিন।"
+    "total_tracked": 35,
+    "verdict_bn": "সবগুলো ভিডিও সঠিক সময়ে তৈরি হলেও আপনার অনুমোদনের অপেক্ষায় থাকায় অটো-আপলোড লক এখনো সুরক্ষিত হয়নি। চ্যানেল দুটি সচল রাখতে অনুগ্রহ করে দ্রুত ভিডিওগুলো অনুমোদন করুন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-15",
-      "total": 4,
-      "sharanya_short": 2,
-      "sharanya_long": 0,
-      "sahaj_short": 2,
+      "total": 8,
+      "sharanya_short": 3,
+      "sharanya_long": 1,
+      "sahaj_short": 4,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "awaiting_approval": 8,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -63,17 +63,16 @@
     },
     {
       "date_ist": "2026-12-13",
-      "total": 8,
+      "total": 7,
       "sharanya_short": 3,
       "sharanya_long": 1,
-      "sahaj_short": 2,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 2,
-      "awaiting_approval": 8,
+      "awaiting_approval": 7,
       "uploaded": 0,
       "sources": [
         "AI Director (10-Key Studio)",
-        "Daily 6-Video AI Engine",
         "sahaj_ganit_bank",
         "supabase_live"
       ]
@@ -96,13 +95,13 @@
     },
     {
       "date_ist": "2026-12-11",
-      "total": 5,
-      "sharanya_short": 1,
+      "total": 4,
+      "sharanya_short": 0,
       "sharanya_long": 3,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 2,
       "uploaded": 2,
       "sources": [
         "offline_batch_worker"
@@ -110,13 +109,13 @@
     },
     {
       "date_ist": "2026-12-10",
-      "total": 10,
+      "total": 9,
       "sharanya_short": 0,
       "sharanya_long": 5,
-      "sahaj_short": 4,
+      "sahaj_short": 3,
       "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 10,
+      "awaiting_approval": 9,
       "uploaded": 0,
       "sources": [
         "offline_batch_worker"
@@ -124,6 +123,23 @@
     }
   ],
   "videos": [
+    {
+      "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
+      "date_ist": "2026-12-15",
+      "updated_at_ist": "2026-12-15 02:40:23 IST",
+      "channel": "sharanya",
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1__V2_long/SUB-C10-01-C1_P1__V2_long_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
+      "duration_sec": 532.08,
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4"
+    },
     {
       "id": "sahaj_ganit__SG-LG-01__short",
       "date_ist": "2026-12-15",
@@ -140,6 +156,29 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-LG-01_short.mp4"
+    },
+    {
+      "id": "sahaj_ganit__SG-ALG-01__short",
+      "date_ist": "2026-12-15",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ALG-01",
+      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 56.13,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-15 02:26:25 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ALG-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ALG-01_short/SG-ALG-01_short_thumb.png",
+      "tts_mode": "studio_edge_bashkarneural",
+      "subject": "Math",
+      "question_count": 3,
+      "file_mb": 1.91
     },
     {
       "id": "sahaj_ganit__SG-SH-05__short",
@@ -162,6 +201,43 @@
       "tts_mode": "studio_edge_bashkarneural"
     },
     {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-15",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 54.29,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-15 02:24:33 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
+    {
+      "id": "sharanya__SUB-C10-01-C1_P1__short",
+      "date_ist": "2026-12-15",
+      "updated_at_ist": "2026-12-15 02:22:22 IST",
+      "channel": "sharanya",
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 1)",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1_short/SUB-C10-01-C1_P1_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
+      "duration_sec": 48.93,
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_short.mp4"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C2_P1__short",
       "date_ist": "2026-12-15",
       "updated_at_ist": "2026-12-15 02:20:44 IST",
@@ -179,21 +255,27 @@
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C2_P1_short.mp4"
     },
     {
-      "id": "sharanya__SUB-C10-01-C1_P1__short",
+      "id": "sharanya__SUB-C10-01-C1__short",
       "date_ist": "2026-12-15",
-      "updated_at_ist": "2026-12-15 02:16:12 IST",
       "channel": "sharanya",
-      "chapter_code": "SUB-C10-01-C1_P1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 1)",
       "video_format": "short",
       "source_pipeline": "Daily 6-Video AI Engine",
-      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sharanya_SUB-C10-01-C1_P1_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sharanya_SUB-C10-01-C1_P1_short\\SUB-C10-01-C1_P1_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge",
-      "duration_sec": 45.78,
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_short.mp4"
+      "publish_time_ist": "",
+      "duration_sec": 44.79,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-15 02:20:05 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
+      "tts_mode": "gemini_3.8_flash_lite_tts_charon",
+      "subject": "ভৌতবিজ্ঞান (Physical Science)",
+      "question_count": 4,
+      "file_mb": 7.22
     },
     {
       "id": "sahaj_ganit__SG-LG-01__long",
@@ -291,26 +373,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-13 17:57:20 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-13",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 51.3,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-13 15:07:53 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sahaj_ganit_SG-ARI-01_short\\SG-ARI-01_short_thumb.png",
-      "tts_mode": "cached_gemini_neural"
     },
     {
       "id": "sahaj_ganit__SG-CONCEPT-01__long",
@@ -501,29 +563,6 @@
       "updated_at_ist": "2026-12-11 13:10:29 IST",
       "file_mb": 5.52,
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-03_short.mp4"
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1__short",
-      "date_ist": "2026-12-11",
-      "channel": "sharanya",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 45.68,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-11 13:08:57 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_short\\SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "cached_gemini_neural",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "question_count": 4,
-      "file_mb": 7.22
     },
     {
       "id": "sharanya__SUB-C10-01-C1__long",
@@ -778,29 +817,6 @@
       "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-MIX-LONG-01_long\\SG-MIX-LONG-01_long_thumb.png",
       "question_count": 15,
       "file_mb": 21.08
-    },
-    {
-      "id": "sahaj_ganit__SG-ALG-01__short",
-      "date_ist": "2026-12-10",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SG-ALG-01",
-      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 52.26,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-10 08:29:27 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-ALG-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-ALG-01_short\\SG-ALG-01_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+edge_fallback",
-      "subject": "Math",
-      "question_count": 3,
-      "file_mb": 1.91
     }
   ]
 }
