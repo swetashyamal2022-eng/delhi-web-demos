@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-15 03:06:40 IST",
+  "generated_at_ist": "2026-12-15 03:08:35 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-15 03:06:31 IST",
+    "checked_at_ist": "2026-12-15 03:08:26 IST",
     "today_ist": "2026-12-15",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 36,
-    "verdict_bn": "আজকের নির্ধারিত ৬টি ভিডিও সঠিক সময়ে তৈরি হলেও কোনো আপলোড হয়নি, কারণ সবগুলো ভিডিও এখনও আপনার অনুমোদনের অপেক্ষায় লক করা আছে। চ্যানেল দুটির অটো-আপলোড চালু করতে দ্রুত ভিডিওগুলোর অনুমোদন দিন।"
+    "verdict_bn": "আজকের ৬টি ভিডিও (শরণ্য ও সহজ গণিত চ্যানেলের জন্য) ঠিক সময়ে সফলভাবে তৈরি হলেও একটিরও অটো-আপলোড লক সুরক্ষিত হয়নি কারণ সবগুলোই এখনো অনুমোদনের অপেক্ষায় (awaiting_approval) রয়েছে। চ্যানেলগুলোর শিডিউল বজায় রাখতে অবিলম্বে ভিডিওগুলোর ম্যানুয়াল বা এআই অনুমোদন সম্পন্ন করে আপলোড প্রক্রিয়া নিশ্চিত করতে হবে।"
   },
   "daily_summary": [
     {
