@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-14 07:50:59 IST",
+  "generated_at_ist": "2026-12-14 10:24:43 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-14 07:50:50 IST",
+    "checked_at_ist": "2026-12-14 10:24:43 IST",
     "today_ist": "2026-12-14",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -27,7 +27,7 @@
       "sources": []
     },
     "total_tracked": 29,
-    "verdict_bn": "আজকের শিডিউল অনুযায়ী কোনো ভিডিও তৈরি বা আপলোড না হওয়ায় সময়মতো কাজ সম্পন্ন হয়নি এবং অটো-আপলোড লক সুরক্ষিত থাকলেও সোর্স ফাইল ও কন্টেন্ট জেনারেশনের কাজ অবিলম্বে শুরু করা বাকি আছে।"
+    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-14 10:24:43 IST): আজ মোট 0টি ভিডিও ট্র্যাকড, 0টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
   },
   "daily_summary": [
     {
@@ -104,17 +104,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 354.21,
+      "duration_sec": "354.21",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
       "drive_url": "",
       "youtube_url": "https://youtu.be/3tqn_DG0ebg",
-      "updated_at_ist": "2026-12-13 18:34:56 IST",
-      "subject": "Math Concept & GK",
-      "class_level": "Govt Exam & Math GK",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-GKCONCEPT-01_long\\SG-GKCONCEPT-01_long_thumb.png",
-      "question_count": 10,
-      "file_mb": 55.46
+      "updated_at_ist": "2026-12-13 18:34:56 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C5_P1__short",
@@ -127,17 +121,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 52.23,
+      "duration_sec": "52.23",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C5_P1_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-13 18:23:14 IST",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "class_level": "Class 10",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C5_P1_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C5_P1_short\\SUB-C10-01-C5_P1_short_thumb.png",
-      "question_count": 5,
-      "file_mb": 9.04
+      "updated_at_ist": "2026-12-13 18:23:14 IST"
     },
     {
       "id": "sahaj_ganit__SG-SH-05__short",
@@ -184,14 +172,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 51.3,
+      "duration_sec": "51.3",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
       "drive_url": "",
       "youtube_url": "https://youtu.be/7fT0VfEpM9o",
-      "updated_at_ist": "2026-12-13 15:07:53 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sahaj_ganit_SG-ARI-01_short\\SG-ARI-01_short_thumb.png",
-      "tts_mode": "cached_gemini_neural"
+      "updated_at_ist": "2026-12-13 15:07:53 IST"
     },
     {
       "id": "sahaj_ganit__SG-CONCEPT-01__long",
@@ -204,17 +189,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "16:30",
-      "duration_sec": 656.54,
+      "duration_sec": "656.54",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-13 15:05:53 IST",
-      "subject": "Math Concept",
-      "class_level": "Govt Exam & Class 10",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-CONCEPT-01_long\\SG-CONCEPT-01_long_thumb.png",
-      "question_count": 15,
-      "file_mb": 71.97
+      "updated_at_ist": "2026-12-13 15:05:53 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P2__long",
@@ -227,38 +206,28 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "16:30",
-      "duration_sec": 503.88,
+      "duration_sec": "503.88",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P2_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-13 14:47:44 IST",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "class_level": "Class 10",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_P2_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_P2_long\\SUB-C10-01-C1_P2_long_thumb.png",
-      "question_count": 15,
-      "file_mb": 55.07
+      "updated_at_ist": "2026-12-13 14:47:44 IST"
     },
     {
       "id": "sahaj_ganit__SG-SH-04__short",
+      "date_ist": "2026-12-13",
       "channel": "sahaj_ganit",
-      "chapter_code": "SG-SH-04",
-      "title": "সহজ গণিত - মাধ্যমিক ২০২৭ ও সরকারি চাকরি পরীক্ষার বিশেষ গণিত MCQ",
-      "subject": "Math",
-      "class_level": "Class 10",
       "video_format": "short",
       "source_pipeline": "sahaj_ganit_bank",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-SH-04_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-SH-04_short\\SG-SH-04_short_thumb.png",
-      "duration_sec": 42.35,
-      "question_count": 5,
-      "publish_time_ist": "",
+      "chapter_code": "SG-SH-04",
+      "title": "সহজ গণিত - মাধ্যমিক ২০২৭ ও সরকারি চাকরি পরীক্ষার বিশেষ গণিত MCQ",
       "status": "AWAITING_APPROVAL",
-      "date_ist": "2026-12-13",
-      "updated_at_ist": "2026-12-13 12:34:04 IST",
-      "file_mb": 5.66,
       "privacy": "unlisted",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-04_short.mp4"
+      "publish_time_ist": "",
+      "duration_sec": "42.35",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-04_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-13 12:34:04 IST"
     },
     {
       "id": "sharanya__TEST-OPTICS-01__short",
@@ -366,22 +335,18 @@
       "id": "sahaj_ganit__SG-SH-03__short",
       "date_ist": "2026-12-11",
       "channel": "sahaj_ganit",
-      "chapter_code": "SG-SH-03",
-      "title": "সহজ গণিত মাধ্যমিক ২০২৭ ও সরকারি চাকরি প্রস্তুতি - বিশেষ গণিত MCQ সেট",
-      "subject": "Math",
       "video_format": "short",
       "source_pipeline": "offline_batch_worker",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-SH-03_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-SH-03_short\\SG-SH-03_short_thumb.png",
-      "duration_sec": 44.64,
-      "question_count": 3,
-      "publish_time_ist": "",
-      "youtube_url": "",
+      "chapter_code": "SG-SH-03",
+      "title": "সহজ গণিত মাধ্যমিক ২০২৭ ও সরকারি চাকরি প্রস্তুতি - বিশেষ গণিত MCQ সেট",
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "updated_at_ist": "2026-12-11 13:10:29 IST",
-      "file_mb": 5.52,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-03_short.mp4"
+      "publish_time_ist": "",
+      "duration_sec": "44.64",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-03_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-11 13:10:29 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
@@ -394,17 +359,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 45.68,
+      "duration_sec": "45.68",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-11 13:08:57 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_short\\SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "cached_gemini_neural",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "question_count": 4,
-      "file_mb": 7.22
+      "updated_at_ist": "2026-12-11 13:08:57 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__long",
@@ -417,17 +376,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 657.1,
+      "duration_sec": "657.1",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-11 09:05:40 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_long\\SUB-C10-01-C1_long_thumb.png",
-      "tts_mode": "humanized_edge_tts",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "question_count": 25,
-      "file_mb": 76.31
+      "updated_at_ist": "2026-12-11 09:05:40 IST"
     },
     {
       "id": "sharanya__M10-S4__long",
@@ -474,37 +427,28 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 42.31,
+      "duration_sec": "42.31",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-02_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 22:39:00 IST",
-      "subject": "Math",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-SH-02_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-SH-02_short\\SG-SH-02_short_thumb.png",
-      "question_count": 3,
-      "file_mb": 2.09
+      "updated_at_ist": "2026-12-10 22:39:00 IST"
     },
     {
       "id": "sahaj_ganit__SG-SH-01__short",
       "date_ist": "2026-12-10",
       "channel": "sahaj_ganit",
-      "chapter_code": "SG-SH-01",
-      "title": "সহজ গণিত - মাধ্যমিক ২০২৭ ও সরকারি চাকরি প্রস্তুতি স্পেশাল গণিত সেট",
-      "subject": "Math",
       "video_format": "short",
       "source_pipeline": "offline_batch_worker",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-SH-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-SH-01_short\\SG-SH-01_short_thumb.png",
-      "duration_sec": 21.14,
-      "question_count": 5,
-      "publish_time_ist": "",
-      "youtube_url": "",
+      "chapter_code": "SG-SH-01",
+      "title": "সহজ গণিত - মাধ্যমিক ২০২৭ ও সরকারি চাকরি প্রস্তুতি স্পেশাল গণিত সেট",
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "updated_at_ist": "2026-12-10 21:39:48 IST",
-      "file_mb": 1.19,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-01_short.mp4"
+      "publish_time_ist": "",
+      "duration_sec": "21.14",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-10 21:39:48 IST"
     },
     {
       "id": "sahaj_ganit__SG-MIX-LONG-01__short",
@@ -517,16 +461,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 38.18,
+      "duration_sec": "38.18",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 20:14:10 IST",
-      "subject": "Math",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-MIX-LONG-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-MIX-LONG-01_short\\SG-MIX-LONG-01_short_thumb.png",
-      "question_count": 3,
-      "file_mb": 1.58
+      "updated_at_ist": "2026-12-10 20:14:10 IST"
     },
     {
       "id": "sharanya__SUB-C10-02-C4_P2__long",
@@ -539,16 +478,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 750.08,
+      "duration_sec": "750.08",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-02-C4_P2_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 16:25:24 IST",
-      "subject": "জীবনবিজ্ঞান (Life Science)",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-02-C4_P2_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-02-C4_P2_long\\SUB-C10-02-C4_P2_long_thumb.png",
-      "question_count": 15,
-      "file_mb": 24.78
+      "updated_at_ist": "2026-12-10 16:25:24 IST"
     },
     {
       "id": "sharanya__SUB-C10-02-C4_P1__long",
@@ -561,16 +495,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 571.55,
+      "duration_sec": "571.55",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-02-C4_P1_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 14:22:34 IST",
-      "subject": "জীবনবিজ্ঞান (Life Science)",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-02-C4_P1_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-02-C4_P1_long\\SUB-C10-02-C4_P1_long_thumb.png",
-      "question_count": 18,
-      "file_mb": 19.55
+      "updated_at_ist": "2026-12-10 14:22:34 IST"
     },
     {
       "id": "sharanya__SUB-C10-02-C3_P2__long",
@@ -583,16 +512,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 601.83,
+      "duration_sec": "601.83",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-02-C3_P2_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 12:25:37 IST",
-      "subject": "জীবনবিজ্ঞান (Life Science)",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-02-C3_P2_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-02-C3_P2_long\\SUB-C10-02-C3_P2_long_thumb.png",
-      "question_count": 15,
-      "file_mb": 20.51
+      "updated_at_ist": "2026-12-10 12:25:37 IST"
     },
     {
       "id": "sharanya__P2-C10-04__long",
@@ -605,16 +529,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 570.02,
+      "duration_sec": "570.02",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_P2-C10-04_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 11:05:57 IST",
-      "subject": "ভৌতবিজ্ঞান",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_P2-C10-04_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_P2-C10-04_long\\P2-C10-04_long_thumb.png",
-      "question_count": 19,
-      "file_mb": 18.97
+      "updated_at_ist": "2026-12-10 11:05:57 IST"
     },
     {
       "id": "sharanya__P2-C10-02__long",
@@ -627,16 +546,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 564.86,
+      "duration_sec": "564.86",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_P2-C10-02_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 09:11:11 IST",
-      "subject": "বাংলা",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_P2-C10-02_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_P2-C10-02_long\\P2-C10-02_long_thumb.png",
-      "question_count": 18,
-      "file_mb": 18.88
+      "updated_at_ist": "2026-12-10 09:11:11 IST"
     },
     {
       "id": "sahaj_ganit__SG-MIX-LONG-01__long",
@@ -649,16 +563,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 630.25,
+      "duration_sec": "630.25",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 09:01:24 IST",
-      "subject": "Math",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-MIX-LONG-01_long.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-MIX-LONG-01_long\\SG-MIX-LONG-01_long_thumb.png",
-      "question_count": 15,
-      "file_mb": 21.08
+      "updated_at_ist": "2026-12-10 09:01:24 IST"
     },
     {
       "id": "sahaj_ganit__SG-ALG-01__short",
@@ -671,17 +580,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 52.26,
+      "duration_sec": "52.26",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-10 08:29:27 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sahaj_ganit_SG-ALG-01_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-ALG-01_short\\SG-ALG-01_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+edge_fallback",
-      "subject": "Math",
-      "question_count": 3,
-      "file_mb": 1.91
+      "updated_at_ist": "2026-12-10 08:29:27 IST"
     }
   ]
 }
