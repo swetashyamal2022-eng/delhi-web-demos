@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-14 19:28:24 IST",
+  "generated_at_ist": "2026-12-14 22:14:49 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-14 19:28:24 IST",
+    "checked_at_ist": "2026-12-14 22:14:49 IST",
     "today_ist": "2026-12-14",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -27,7 +27,7 @@
       "sources": []
     },
     "total_tracked": 29,
-    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-14 19:28:24 IST): আজ মোট 4টি ভিডিও ট্র্যাকড, 4টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
+    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-14 22:14:49 IST): আজ মোট 4টি ভিডিও ট্র্যাকড, 4টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
   },
   "daily_summary": [
     {
@@ -94,6 +94,23 @@
   ],
   "videos": [
     {
+      "id": "sharanya__SUB-C10-01-C1__short",
+      "date_ist": "2026-12-14",
+      "channel": "sharanya",
+      "video_format": "short",
+      "source_pipeline": "supabase_live",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": "46.13",
+      "preview_r2_url": "",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-14 20:05:17 IST"
+    },
+    {
       "id": "sahaj_ganit__SG-LG-01__long",
       "date_ist": "2026-12-14",
       "channel": "sahaj_ganit",
@@ -143,23 +160,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-14 08:10:09 IST"
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1__short",
-      "date_ist": "2026-12-14",
-      "channel": "sharanya",
-      "video_format": "short",
-      "source_pipeline": "supabase_live",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "46.58",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-14 08:05:52 IST"
     },
     {
       "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
