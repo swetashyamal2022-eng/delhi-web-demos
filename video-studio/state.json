@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-15 02:20:09 IST",
+  "generated_at_ist": "2026-12-15 02:21:05 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-15 02:20:07 IST",
+    "checked_at_ist": "2026-12-15 02:20:56 IST",
     "today_ist": "2026-12-15",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -28,8 +28,8 @@
         "Daily 6-Video AI Engine"
       ]
     },
-    "total_tracked": 32,
-    "verdict_bn": "আজ 'Sharanya Education Hub' চ্যানেলের জন্য সময়মতো ২টি শর্ট ভিডিও তৈরি হলেও এখনো সেগুলো ইউটিউবে আপলোড করা হয়নি। অটো-আপলোড লক সুরক্ষিত রাখতে এবং লাইভ করতে দ্রুত এই ২টি ভিডিওর অনুমোদন সম্পন্ন করা প্রয়োজন।"
+    "total_tracked": 33,
+    "verdict_bn": "আজ 'শারণ্য এডুকেশন হাব'-এর জন্য সময়মতো ২টি শর্ট ভিডিও তৈরি হলেও অটো-আপলোড লক সুরক্ষিত করার জন্য আপনার চূড়ান্ত অনুমোদন (Approval) বাকি আছে। 'সহজ গণিত'-এর কাজ আজকের মতো সম্পূর্ণ করতে দ্রুত বাকি ভিডিওগুলোর জেনারেশন ও শিডিউলিং সম্পন্ন করুন।"
   },
   "daily_summary": [
     {
@@ -96,13 +96,13 @@
     },
     {
       "date_ist": "2026-12-11",
-      "total": 4,
-      "sharanya_short": 0,
+      "total": 5,
+      "sharanya_short": 1,
       "sharanya_long": 3,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 2,
+      "awaiting_approval": 3,
       "uploaded": 2,
       "sources": [
         "offline_batch_worker"
@@ -125,27 +125,21 @@
   ],
   "videos": [
     {
-      "id": "sharanya__SUB-C10-01-C1__short",
+      "id": "sharanya__SUB-C10-01-C2_P1__short",
       "date_ist": "2026-12-15",
+      "updated_at_ist": "2026-12-15 02:20:44 IST",
       "channel": "sharanya",
+      "chapter_code": "SUB-C10-01-C2_P1",
+      "title": "অধ্যায় 2: গ্যাসের আচরণ (Behavior of Gases) (Part 1)",
       "video_format": "short",
       "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sharanya_SUB-C10-01-C2_P1_short.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sharanya_SUB-C10-01-C2_P1_short\\SUB-C10-01-C2_P1_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
+      "duration_sec": 52.28,
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 44.79,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-15 02:20:05 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_lite_tts_charon",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "question_count": 4,
-      "file_mb": 7.22
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C2_P1_short.mp4"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__short",
@@ -487,6 +481,29 @@
       "updated_at_ist": "2026-12-11 13:10:29 IST",
       "file_mb": 5.52,
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-03_short.mp4"
+    },
+    {
+      "id": "sharanya__SUB-C10-01-C1__short",
+      "date_ist": "2026-12-11",
+      "channel": "sharanya",
+      "video_format": "short",
+      "source_pipeline": "offline_batch_worker",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 45.68,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-11 13:08:57 IST",
+      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_short.mp4",
+      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_short\\SUB-C10-01-C1_short_thumb.png",
+      "tts_mode": "cached_gemini_neural",
+      "subject": "ভৌতবিজ্ঞান (Physical Science)",
+      "question_count": 4,
+      "file_mb": 7.22
     },
     {
       "id": "sharanya__SUB-C10-01-C1__long",
