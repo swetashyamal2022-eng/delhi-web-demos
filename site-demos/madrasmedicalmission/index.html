@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World-Class Heart Care, Rooted in Compassion. — Demo Redesign Proposal</title>
+<style>
+  :root {
+    --bg: #070b19;
+    --glass: rgba(15, 23, 42, 0.72);
+    --border: rgba(148, 163, 184, 0.22);
+    --accent: #38bdf8;
+    --accent2: #818cf8;
+    --text: #f8fafc;
+    --muted: #cbd5e1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at 15% 10%, #1e1b4b 0%, #070b19 55%, #030712 100%);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 20px 18px 56px; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    padding: 12px 16px; border-radius: 14px; background: var(--glass);
+    border: 1px solid var(--border); backdrop-filter: blur(12px); margin-bottom: 24px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700;
+    padding: 5px 12px; border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4);
+  }
+  .glass {
+    background: var(--glass); border: 1px solid var(--border);
+    border-radius: 18px; backdrop-filter: blur(12px);
+  }
+  .hero { padding: 34px 28px; margin-bottom: 24px; }
+  .hero h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); line-height: 1.18; margin: 12px 0; color: #fff; }
+  .hero p { color: var(--muted); max-width: 72ch; font-size: 1.03rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 12px; font-weight: 700;
+    text-decoration: none; font-size: 0.95rem;
+  }
+  .btn.primary { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
+  .btn.secondary { background: rgba(255,255,255,0.07); color: #e2e8f0; border: 1px solid var(--border); }
+  .section-title { font-size: 1.15rem; font-weight: 800; margin: 22px 0 12px; color: #e2e8f0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .card { padding: 18px; }
+  .card h3 { font-size: 1rem; color: #93c5fd; margin-bottom: 6px; }
+  .card p { font-size: 0.9rem; color: var(--muted); }
+  .audit-box { padding: 20px; margin-top: 22px; }
+  .audit-box ul { margin: 10px 0 0 18px; color: #cbd5e1; font-size: 0.92rem; }
+  footer { margin-top: 32px; font-size: 0.85rem; color: #94a3b8; text-align: center; }
+  footer a { color: #7dd3fc; }
+  @media (max-width: 640px) { .hero { padding: 24px 18px; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <strong>madrasmedicalmission.org</strong>
+      <span class="badge">Demo Redesign Proposal</span>
+    </header>
+    <main>
+      <section class="glass hero">
+        <span class="badge">Mobile-First HTTPS Preview · Audit 1/100 &rarr; Modern UI</span>
+        <h1>World-Class Heart Care, Rooted in Compassion.</h1>
+        <p>Pioneering excellence in cardiovascular medicine at the Institute of Cardio Vascular Diseases.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:icvddoctors@mmm.org.in">Book a Consultation (icvddoctors@mmm.org.in)</a><a class="btn secondary" href="tel:04426565991">Call 044 2656 5991</a>
+        </div>
+      </section>
+      <h2 class="section-title">Extracted Highlights &amp; Services</h2>
+      <section class="grid">
+        <div class="glass card"><h3>Core Services &amp; Overview</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
+<div class="glass card"><h3>Responsive Mobile Experience</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
+<div class="glass card"><h3>Fast Direct Contact</h3><p>Structured for instant mobile readability and clear navigation.</p></div>
+      </section>
+      <section class="glass audit-box">
+        <h2 style="font-size:1.05rem;color:#fde047;">Key Improvements Over Current Site (Score: 1/100)</h2>
+        <ul><li>No HTTPS security (HTTP only)</li>
+<li>Missing responsive &lt;meta name=&quot;viewport&quot;&gt; tag</li>
+<li>Missing semantic HTML5 sections (&lt;header&gt;/&lt;main&gt;/&lt;section&gt;)</li>
+<li>Missing modern responsive stylesheet or CSS flex/grid layout</li></ul>
+      </section>
+    </main>
+    <footer>
+      <p>Prepared as a <b>Demo Redesign Proposal</b> from publicly listed information at <a href="http://www.madrasmedicalmission.org/">madrasmedicalmission.org</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>
