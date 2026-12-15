@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-16 02:35:01 IST",
+  "generated_at_ist": "2026-12-16 02:43:22 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-16 02:34:56 IST",
+    "checked_at_ist": "2026-12-16 02:43:16 IST",
     "today_ist": "2026-12-16",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 37,
-    "verdict_bn": "আজকের ৬টি নির্ধারিত ভিডিও সময়মতো তৈরি হলেও অনুমোদনের অপেক্ষায় থাকায় এখনও আপলোড শুরু হয়নি। অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে ভিডিওগুলোর চূড়ান্ত অনুমোদন বা অ্যাকশন সম্পন্ন করা প্রয়োজন।"
+    "verdict_bn": "আজকের ৬টি ভিডিওর উৎপাদন ঠিক সময়ে সম্পন্ন হলেও সবকটি ভিডিও এখনও অ্যাপ্রুভালের অপেক্ষায় থাকায় অটো-আপলোড লক সুরক্ষিত করতে অবিলম্বে সেগুলোতে অনুমোদন দিতে হবে।"
   },
   "daily_summary": [
     {
@@ -139,6 +139,26 @@
   ],
   "videos": [
     {
+      "id": "sahaj_ganit__SG-CONCEPT-01__long",
+      "date_ist": "2026-12-16",
+      "channel": "sahaj_ganit",
+      "video_format": "concept",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-CONCEPT-01",
+      "title": "শতকরা ও লাভ-ক্ষতি সুপার কনসেপ্ট — সরকারি চাকরি পরীক্ষা স্পেশাল",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "16:30",
+      "duration_sec": 351.07,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-16 02:43:13 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-CONCEPT-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-CONCEPT-01_long/SG-CONCEPT-01_long_thumb.png",
+      "tts_mode": "gemini_2.5_flash_preview_tts_charon+studio_edge"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2026-12-16",
       "channel": "sharanya",
@@ -217,26 +237,6 @@
       "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
       "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
       "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
-    },
-    {
-      "id": "sahaj_ganit__SG-CONCEPT-01__long",
-      "date_ist": "2026-12-16",
-      "channel": "sahaj_ganit",
-      "video_format": "concept",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-CONCEPT-01",
-      "title": "শতকরা ও লাভ-ক্ষতি সুপার কনসেপ্ট — সরকারি চাকরি পরীক্ষা স্পেশাল",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "16:30",
-      "duration_sec": 410.02,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-16 00:59:08 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-CONCEPT-01_long/SG-CONCEPT-01_long_thumb.png",
-      "tts_mode": "studio_edge_bashkarneural"
     },
     {
       "id": "sahaj_ganit__SG-ALG-01__short",
