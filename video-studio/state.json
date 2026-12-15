@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-15 17:40:20 IST",
+  "generated_at_ist": "2026-12-15 17:40:41 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-15 17:38:49 IST",
+    "checked_at_ist": "2026-12-15 17:40:30 IST",
     "today_ist": "2026-12-15",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -30,7 +30,7 @@
       ]
     },
     "total_tracked": 37,
-    "verdict_bn": "আজকের ৭টি ভিডিওর মধ্যে মাত্র ১টি আপলোড হয়েছে এবং বাকি ৬টি অনুমোদনের অপেক্ষায় রয়েছে, তবে অটো-আপলোড লক সুরক্ষিত আছে। শিডিউল অনুযায়ী সব ভিডিও সঠিক সময়ে প্রকাশ করতে দ্রুত বাকি ৬টি ভিডিওর অনুমোদন সম্পন্ন করা প্রয়োজন।"
+    "verdict_bn": "আজকের ৭টি ভিডিওর মধ্যে মাত্র ১টি আপলোড হয়েছে এবং বাকি ৬টি অনুমোদনের অপেক্ষায় থাকায় সময়মতো ভিডিও প্রকাশ ব্যাহত হচ্ছে। অটো-আপলোড লক সুরক্ষিত থাকলেও, আটকে থাকা ভিডিওগুলো দ্রুত অনুমোদন করা বাকি আছে।"
   },
   "daily_summary": [
     {
@@ -202,14 +202,14 @@
       "source_pipeline": "Daily 6-Video AI Engine",
       "chapter_code": "SG-SH-05",
       "title": "সহজ গণিত: মাধ্যমিক ২০২৭ ও সরকারি চাকরির পরীক্ষার প্রস্তুতি",
-      "status": "UPLOADED",
-      "privacy": "public",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
       "publish_time_ist": "",
       "duration_sec": 54.27,
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-SH-05_short.mp4",
       "drive_url": "",
       "youtube_url": "https://youtu.be/ixdeJoo8Njg",
-      "updated_at_ist": "2026-12-15 17:40:20 IST",
+      "updated_at_ist": "2026-12-15 02:25:04 IST",
       "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sahaj_ganit_SG-SH-05_short.mp4",
       "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sahaj_ganit_SG-SH-05_short\\SG-SH-05_short_thumb.png",
       "tts_mode": "studio_edge_bashkarneural"
