@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-16 00:59:29 IST",
+  "generated_at_ist": "2026-12-16 02:16:18 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-16 00:59:23 IST",
+    "checked_at_ist": "2026-12-16 02:16:09 IST",
     "today_ist": "2026-12-16",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 37,
-    "verdict_bn": "আজ নির্ধারিত সময়ে সবকটি ৬টি ভিডিও তৈরি হলেও, কোনো অটো-আপলোড হয়নি কারণ সবগুলো ভিডিও এখনও অনুমোদনের অপেক্ষায় (awaiting approval) আছে। চ্যানেল দুটির অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে এই ভিডিওগুলো ম্যানুয়ালি বা সিস্টেমের মাধ্যমে অনুমোদন করা প্রয়োজন।"
+    "verdict_bn": "আজকের নির্ধারিত ৬টি ভিডিওর কাজ ঠিক সময়ে সম্পন্ন হয়ে সফলভাবে তৈরি হয়েছে এবং অটো-আপলোড লক পুরোপুরি সুরক্ষিত আছে। তবে প্রতিটি ভিডিও এখনো মানুষের অনুমোদনের অপেক্ষায় (Awaiting Approval) আছে, তাই শিডিউল অনুযায়ী লাইভ করতে দ্রুত অনুমোদন দেওয়া প্রয়োজন।"
   },
   "daily_summary": [
     {
@@ -139,6 +139,26 @@
   ],
   "videos": [
     {
+      "id": "sharanya__SUB-C10-01-C1__short",
+      "date_ist": "2026-12-16",
+      "channel": "sharanya",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 48.28,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-16 02:16:07 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
+    {
       "id": "sahaj_ganit__SG-CONCEPT-01__long",
       "date_ist": "2026-12-16",
       "channel": "sahaj_ganit",
@@ -237,26 +257,6 @@
       "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1_short.mp4",
       "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1_short/SUB-C10-01-C1_P1_short_thumb.png",
       "tts_mode": "gemini_2.5_flash_preview_tts_charon+studio_edge"
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1__short",
-      "date_ist": "2026-12-16",
-      "channel": "sharanya",
-      "video_format": "short",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 49.03,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-16 00:34:06 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
     },
     {
       "id": "sharanya__SUB-C10-02-C3_P2__V2__long",
