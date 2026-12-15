@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-16 02:18:43 IST",
+  "generated_at_ist": "2026-12-16 02:20:42 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-16 02:18:40 IST",
+    "checked_at_ist": "2026-12-16 02:20:39 IST",
     "today_ist": "2026-12-16",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 37,
-    "verdict_bn": "আজকের সবকটি ৬টি ভিডিও সঠিক সময়ে তৈরি হলেও, কোনো ভিডিও এখনও আপলোড হয়নি কারণ সবগুলোই অনুমোদনের অপেক্ষায় (awaiting approval) আটকে আছে। অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে এই ৬টি ভিডিওর অনুমোদন সম্পন্ন করে আপলোড প্রক্রিয়া চালু করা প্রয়োজন।"
+    "verdict_bn": "আজকের নির্ধারিত ৬টি ভিডিও সঠিক সময়ে তৈরি হলেও সবকটি এখনো অ্যাপ্রুভালের অপেক্ষায় থাকায় অটো-আপলোড লক সুরক্ষিত রাখতে দ্রুত সেগুলোতে অনুমোদন দিতে হবে। চ্যানেল দুটির শিডিউল বজায় রাখতে অবিলম্বে ভিডিওগুলো ফাইনাল রিভিউ করে আপলোড নিশ্চিত করার অ্যাকশন বাকি আছে।"
   },
   "daily_summary": [
     {
@@ -139,6 +139,26 @@
   ],
   "videos": [
     {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-16",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 54.21,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-16 02:20:36 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C1_P1__short",
       "date_ist": "2026-12-16",
       "channel": "sharanya",
@@ -237,26 +257,6 @@
       "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ALG-01_short.mp4",
       "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ALG-01_short/SG-ALG-01_short_thumb.png",
       "tts_mode": "studio_edge_bashkarneural"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-16",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 52.47,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-16 00:38:06 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge"
     },
     {
       "id": "sharanya__SUB-C10-02-C3_P2__V2__long",
