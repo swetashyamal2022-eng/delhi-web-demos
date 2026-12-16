@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-16 07:08:37 IST",
+  "generated_at_ist": "2026-12-16 08:51:35 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-16 07:08:17 IST",
+    "checked_at_ist": "2026-12-16 08:51:25 IST",
     "today_ist": "2026-12-16",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-16",
-      "total": 1,
-      "sharanya_short": 1,
+      "total": 2,
+      "sharanya_short": 2,
       "sharanya_long": 0,
       "sahaj_short": 0,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 38,
-    "verdict_bn": "আজকের শিডিউল অনুযায়ী ভিডিও তৈরি হলেও এখনো আপলোড হয়নি এবং অটো-আপলোড লক সুরক্ষিত রাখতে ১টি ভিডিওর অনুমোদন বাকি আছে। চ্যানেল দুটির নিয়মিত ধারাবাহিকতা বজায় রাখতে অনুগ্রহ করে অবিলম্বে অপেক্ষমাণ ভিডিওটি অনুমোদন করুন।"
+    "verdict_bn": "নির্ধারিত সময়ে ২টি ভিডিও তৈরি হলেও অনুমোদনের অপেক্ষায় থাকায় এখনও অটো-আপলোড লক সুরক্ষিত হয়নি; তাই চ্যানেল দুটিতে অবিলম্বে ভিডিওগুলো ম্যানুয়ালি বা এআই-এর মাধ্যমে অনুমোদন করে আপলোড নিশ্চিত করতে হবে।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-16",
-      "total": 1,
-      "sharanya_short": 1,
+      "total": 2,
+      "sharanya_short": 2,
       "sharanya_long": 0,
       "sahaj_short": 0,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -111,13 +111,13 @@
     },
     {
       "date_ist": "2026-12-11",
-      "total": 5,
-      "sharanya_short": 1,
+      "total": 4,
+      "sharanya_short": 0,
       "sharanya_long": 3,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 2,
       "uploaded": 2,
       "sources": [
         "offline_batch_worker"
@@ -139,6 +139,29 @@
     }
   ],
   "videos": [
+    {
+      "id": "sharanya__SUB-C10-01-C1__short",
+      "date_ist": "2026-12-16",
+      "channel": "sharanya",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SUB-C10-01-C1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 44.84,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-16 08:51:23 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
+      "tts_mode": "gemini_2.5_flash_preview_tts_charon",
+      "subject": "ভৌতবিজ্ঞান (Physical Science)",
+      "question_count": 4,
+      "file_mb": 7.22
+    },
     {
       "id": "sharanya__SUB-C10-01-C2_P2__short",
       "date_ist": "2026-12-16",
@@ -602,29 +625,6 @@
       "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sahaj_ganit_SG-SH-03_short\\SG-SH-03_short_thumb.png",
       "question_count": 3,
       "file_mb": 5.52
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1__short",
-      "date_ist": "2026-12-11",
-      "channel": "sharanya",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SUB-C10-01-C1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concern for Our Environment)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": 45.68,
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-11 13:08:57 IST",
-      "video_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\output\\sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "D:\\Shyamal_Master_Projects\\01_Sharanya_YouTube_Engine\\tmp\\sharanya_SUB-C10-01-C1_short\\SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "cached_gemini_neural",
-      "subject": "ভৌতবিজ্ঞান (Physical Science)",
-      "question_count": 4,
-      "file_mb": 7.22
     },
     {
       "id": "sharanya__SUB-C10-01-C1__long",
