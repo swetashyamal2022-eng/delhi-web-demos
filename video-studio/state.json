@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-16 21:16:42 IST",
+  "generated_at_ist": "2026-12-16 21:36:54 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
@@ -146,14 +146,14 @@
       "source_pipeline": "supabase_live",
       "chapter_code": "SUB-C10-01-C4_P1",
       "title": "অধ্যায় 4: তাপের ঘটনাপ্রবাহ (Thermal Phenomena) (Part 1)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
+      "status": "UPLOADED",
+      "privacy": "public",
       "publish_time_ist": "",
       "duration_sec": "56.32",
       "preview_r2_url": "",
       "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-16 20:03:39 IST"
+      "youtube_url": "https://youtu.be/FhZpYoQLFUU",
+      "updated_at_ist": "2026-12-16 21:36:54 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C3__short",
