@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-16 21:43:16 IST",
+  "generated_at_ist": "2026-12-16 21:43:50 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-16 21:37:04 IST",
+    "checked_at_ist": "2026-12-16 21:43:30 IST",
     "today_ist": "2026-12-16",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -31,7 +31,7 @@
       ]
     },
     "total_tracked": 39,
-    "verdict_bn": "শ্যামলের চ্যানেলগুলোর জন্য আজকের নির্ধারিত ১টি ভিডিও সঠিক সময়ে আপলোড হলেও, বাকি ২টি ভিডিওর অটো-আপলোড লক সুরক্ষিত রাখতে আপনার দ্রুত অনুমোদন প্রয়োজন। তাই চ্যানেল দুটির কার্যক্রম সম্পূর্ণ সচল রাখতে অবিলম্বে অপর ২, awaiting_approval ভিডিওগুলোর অনুমোদন সম্পন্ন করুন।"
+    "verdict_bn": "শ্যামলদার 'Sharanya Education Hub' ও 'সহজ গণিত' চ্যানেলের জন্য ২৪/৭ এআই ভিডিও ইঞ্জিন সময়মতো ১টি ভিডিও আপলোড করলেও, এখনও ২টি ভিডিও এপ্রুভালের অপেক্ষায় রয়েছে এবং অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে বাকি ভিডিওগুলো অনুমোদন করা প্রয়োজন।"
   },
   "daily_summary": [
     {
@@ -295,14 +295,14 @@
       "source_pipeline": "Daily 6-Video AI Engine",
       "chapter_code": "SUB-C10-01-C1_P1",
       "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 1)",
-      "status": "UPLOADED",
+      "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
       "duration_sec": 45.78,
-      "preview_r2_url": "",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_short.mp4",
       "drive_url": "",
       "youtube_url": "https://youtu.be/U2bxC5_bzik",
-      "updated_at_ist": "2026-12-16 21:43:16 IST",
+      "updated_at_ist": "2026-12-15 02:16:12 IST",
       "video_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\output\\sharanya_SUB-C10-01-C1_P1_short.mp4",
       "thumb_path": "D:\\Shyamal_Master_Projects\\08_Video_Control_Studio\\engine\\tmp\\sharanya_SUB-C10-01-C1_P1_short\\SUB-C10-01-C1_P1_short_thumb.png",
       "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge"
