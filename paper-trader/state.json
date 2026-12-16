@@ -11,786 +11,594 @@
   "realized_net_pnl": 0.0,
   "open_position": null,
   "closed_trades": [],
-  "last_scan_ist": "2026-12-16T09:03:35+05:30",
-  "market_status": "CLOSED",
+  "last_scan_ist": "2026-12-16T09:54:34+05:30",
+  "market_status": "OPEN",
   "nifty_info": {
     "symbol": "NIFTYBEES.NS",
-    "ltp": 295.81,
-    "ema10": 294.5,
-    "ema20": 291.36,
-    "intraday_vwap": 295.74,
+    "ltp": 293.7,
+    "ema10": 294.35,
+    "ema20": 291.58,
+    "intraday_vwap": 294.17,
     "regime": "UP",
-    "as_of_day": "2026-12-15"
+    "as_of_day": "2026-12-16"
   },
   "multi_assets": [
     {
       "symbol": "^NSEI",
       "label": "NIFTY 50 Spot",
       "note": "Index (F&O Lots ~₹75K+)",
-      "ltp": 25900.6,
-      "chg_pct": -0.24
+      "ltp": 25735.35,
+      "chg_pct": 0.06
     },
     {
       "symbol": "NIFTYBEES.NS",
       "label": "NIFTYBEES ETF",
       "note": "1-Unit Nifty Proxy (₹295)",
-      "ltp": 295.81,
-      "chg_pct": -0.07
+      "ltp": 293.7,
+      "chg_pct": -0.12
     },
     {
       "symbol": "BANKBEES.NS",
       "label": "BANKBEES ETF",
       "note": "BankNifty Proxy",
-      "ltp": 665.15,
-      "chg_pct": -0.03
+      "ltp": 657.79,
+      "chg_pct": -0.8
     },
     {
       "symbol": "GOLDBEES.NS",
       "label": "GOLDBEES ETF",
       "note": "Gold Hedge ETF",
-      "ltp": 103.38,
-      "chg_pct": -2.07
+      "ltp": 103.2,
+      "chg_pct": -2.13
     },
     {
       "symbol": "SILVERBEES.NS",
       "label": "SILVERBEES ETF",
       "note": "Silver Commodity ETF",
-      "ltp": 140.61,
-      "chg_pct": -5.15
+      "ltp": 140.85,
+      "chg_pct": -4.95
     }
   ],
   "watchlist_radar": [
     {
-      "symbol": "NHPC",
-      "yahoo_symbol": "NHPC.NS",
-      "ltp": 76.21,
-      "chg_pct": -2.64,
-      "vwap": 76.76,
-      "vwap_diff_pct": -0.72,
-      "affordable_qty": 62,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 81,
-      "rsi": 40.0,
-      "atr_pct": 0.26,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        76.61,
-        76.7,
-        76.61,
-        76.6,
-        76.63,
-        76.61,
-        76.72,
-        76.69,
-        76.53,
-        76.58,
-        76.63,
-        76.21
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "SBIN",
-      "yahoo_symbol": "SBIN.NS",
-      "ltp": 1119.4,
-      "chg_pct": -1.16,
-      "vwap": 1122.15,
-      "vwap_diff_pct": -0.25,
-      "affordable_qty": 4,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 40.0,
-      "atr_pct": 0.24,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        1125.1,
-        1125.0,
-        1123.7,
-        1124.7,
-        1123.7,
-        1120.2,
-        1121.0,
-        1119.0,
-        1119.7,
-        1119.0,
-        1121.5,
-        1119.4
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "TATASTEEL",
-      "yahoo_symbol": "TATASTEEL.NS",
-      "ltp": 160.0,
-      "chg_pct": -2.29,
-      "vwap": 160.84,
-      "vwap_diff_pct": -0.52,
-      "affordable_qty": 30,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 36.2,
-      "atr_pct": 0.21,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        161.09,
-        161.26,
-        161.15,
-        160.88,
-        161.19,
-        161.16,
-        161.18,
-        161.03,
-        161.08,
-        161.0,
-        160.65,
-        160.0
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "PNB",
-      "yahoo_symbol": "PNB.NS",
-      "ltp": 145.15,
-      "chg_pct": -5.45,
-      "vwap": 145.27,
-      "vwap_diff_pct": -0.08,
-      "affordable_qty": 33,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 43.5,
-      "atr_pct": 0.19,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        145.17,
-        145.26,
-        145.09,
-        145.13,
-        145.25,
-        145.29,
-        145.09,
-        144.88,
-        145.19,
-        145.26,
-        145.43,
-        145.15
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "IRFC",
-      "yahoo_symbol": "IRFC.NS",
-      "ltp": 78.07,
-      "chg_pct": -1.92,
-      "vwap": 78.12,
-      "vwap_diff_pct": -0.06,
-      "affordable_qty": 61,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 47.2,
-      "atr_pct": 0.2,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        78.15,
-        78.22,
-        78.07,
-        77.96,
-        78.04,
-        78.01,
-        78.09,
-        78.1,
-        78.17,
-        78.37,
-        78.13,
-        78.07
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "ONGC",
-      "yahoo_symbol": "ONGC.NS",
-      "ltp": 218.0,
-      "chg_pct": -1.62,
-      "vwap": 218.57,
-      "vwap_diff_pct": -0.26,
-      "affordable_qty": 22,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 40.9,
-      "atr_pct": 0.15,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        218.71,
-        219.28,
-        219.2,
-        218.91,
-        218.78,
-        218.51,
-        218.54,
-        218.66,
-        218.19,
-        218.3,
-        218.38,
-        218.0
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "IOC",
-      "yahoo_symbol": "IOC.NS",
-      "ltp": 146.05,
-      "chg_pct": -1.82,
-      "vwap": 146.06,
-      "vwap_diff_pct": -0.01,
-      "affordable_qty": 32,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 55.2,
-      "atr_pct": 0.15,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        146.36,
-        146.4,
-        146.39,
-        146.38,
-        146.44,
-        146.34,
-        146.36,
-        146.33,
-        146.31,
-        146.41,
-        146.39,
-        146.05
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "BANKBARODA",
-      "yahoo_symbol": "BANKBARODA.NS",
-      "ltp": 296.45,
-      "chg_pct": 0.66,
-      "vwap": 296.84,
-      "vwap_diff_pct": -0.13,
-      "affordable_qty": 16,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 40.0,
-      "atr_pct": 0.2,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        297.15,
-        297.3,
-        297.0,
-        297.25,
-        297.25,
-        297.1,
-        297.35,
-        296.6,
-        297.35,
-        297.35,
-        297.45,
-        296.45
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "BHEL",
-      "yahoo_symbol": "BHEL.NS",
-      "ltp": 433.8,
-      "chg_pct": 1.18,
-      "vwap": 432.15,
-      "vwap_diff_pct": 0.38,
-      "affordable_qty": 11,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 61.3,
-      "atr_pct": 0.26,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        433.9,
-        434.0,
-        434.25,
-        433.25,
-        434.25,
-        433.75,
-        434.3,
-        433.45,
-        433.5,
-        433.5,
-        434.0,
-        433.8
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "NTPC",
-      "yahoo_symbol": "NTPC.NS",
-      "ltp": 319.0,
-      "chg_pct": 0.38,
-      "vwap": 318.98,
-      "vwap_diff_pct": 0.01,
-      "affordable_qty": 15,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 54.9,
-      "atr_pct": 0.28,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        319.35,
-        319.85,
-        319.5,
-        318.5,
-        318.65,
-        317.8,
-        317.85,
-        318.25,
-        318.25,
-        318.2,
-        318.0,
-        319.0
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "POWERGRID",
-      "yahoo_symbol": "POWERGRID.NS",
-      "ltp": 263.5,
-      "chg_pct": -2.04,
-      "vwap": 263.73,
-      "vwap_diff_pct": -0.09,
-      "affordable_qty": 18,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 43.5,
-      "atr_pct": 0.28,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        264.55,
-        264.65,
-        264.5,
-        263.95,
-        264.2,
-        263.75,
-        263.45,
-        263.05,
-        262.9,
-        262.65,
-        261.8,
-        263.5
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "COALINDIA",
-      "yahoo_symbol": "COALINDIA.NS",
-      "ltp": 384.95,
-      "chg_pct": -1.09,
-      "vwap": 387.21,
-      "vwap_diff_pct": -0.58,
-      "affordable_qty": 12,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 37.9,
-      "atr_pct": 0.26,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        388.05,
-        388.35,
-        388.15,
-        387.5,
-        387.6,
-        387.3,
-        387.25,
-        387.75,
-        387.0,
-        387.0,
-        387.0,
-        384.95
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "ITC",
-      "yahoo_symbol": "ITC.NS",
-      "ltp": 299.1,
-      "chg_pct": -0.47,
-      "vwap": 298.57,
-      "vwap_diff_pct": 0.18,
-      "affordable_qty": 16,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 48.0,
-      "atr_pct": 0.21,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        298.0,
-        298.6,
-        299.25,
-        298.5,
-        298.55,
-        298.6,
-        298.55,
-        298.2,
-        298.0,
-        297.6,
-        298.3,
-        299.1
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "HINDALCO",
-      "yahoo_symbol": "HINDALCO.NS",
-      "ltp": 923.95,
-      "chg_pct": -0.46,
-      "vwap": 923.43,
-      "vwap_diff_pct": 0.06,
-      "affordable_qty": 5,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 49.4,
-      "atr_pct": 0.31,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        925.15,
-        926.75,
-        929.3,
-        927.6,
-        928.45,
-        927.3,
-        927.1,
-        926.1,
-        924.6,
-        927.1,
-        927.8,
-        923.95
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
       "symbol": "VEDL",
       "yahoo_symbol": "VEDL.NS",
-      "ltp": 230.59,
-      "chg_pct": -5.11,
-      "vwap": 230.83,
-      "vwap_diff_pct": -0.1,
+      "ltp": 232.81,
+      "chg_pct": -1.88,
+      "vwap": 233.2,
+      "vwap_diff_pct": -0.17,
       "affordable_qty": 20,
       "pattern": "HAMMER_PINBAR",
       "bias": "BULLISH",
       "score": 76,
-      "rsi": 46.3,
-      "atr_pct": 0.29,
+      "rsi": 39.1,
+      "atr_pct": 0.34,
       "vol_ratio": 0.0,
       "sparkline": [
-        231.19,
-        231.32,
-        231.27,
-        230.94,
-        231.0,
-        231.02,
-        231.44,
-        231.38,
-        231.6,
-        231.31,
-        232.3,
-        230.59
+        233.0,
+        232.47,
+        232.57,
+        232.81
       ],
-      "data_day": "2026-12-15"
+      "data_day": "2026-12-16"
     },
     {
-      "symbol": "JIOFIN",
-      "yahoo_symbol": "JIOFIN.NS",
-      "ltp": 212.45,
-      "chg_pct": -1.51,
-      "vwap": 212.01,
-      "vwap_diff_pct": 0.21,
-      "affordable_qty": 22,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 52.2,
-      "atr_pct": 0.18,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        212.25,
-        212.6,
-        212.55,
-        212.04,
-        212.12,
-        211.9,
-        212.01,
-        211.92,
-        211.8,
-        211.85,
-        212.32,
-        212.45
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "PFC",
-      "yahoo_symbol": "PFC.NS",
-      "ltp": 316.0,
-      "chg_pct": -1.42,
-      "vwap": 316.58,
-      "vwap_diff_pct": -0.18,
-      "affordable_qty": 15,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 45.1,
-      "atr_pct": 0.16,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        316.85,
-        317.05,
-        317.1,
-        316.95,
-        316.9,
-        317.0,
-        317.1,
-        316.95,
-        317.1,
-        317.45,
-        317.75,
-        316.0
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "RECLTD",
-      "yahoo_symbol": "RECLTD.NS",
-      "ltp": 284.75,
-      "chg_pct": -2.15,
-      "vwap": 285.32,
-      "vwap_diff_pct": -0.2,
-      "affordable_qty": 16,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 76,
-      "rsi": 41.2,
-      "atr_pct": 0.17,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        285.25,
-        285.4,
-        285.3,
-        285.2,
-        285.1,
-        285.35,
-        285.45,
-        285.3,
-        285.3,
-        284.95,
-        285.6,
-        284.75
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "BEL",
-      "yahoo_symbol": "BEL.NS",
-      "ltp": 426.9,
-      "chg_pct": 3.69,
-      "vwap": 423.08,
-      "vwap_diff_pct": 0.9,
-      "affordable_qty": 11,
+      "symbol": "PNB",
+      "yahoo_symbol": "PNB.NS",
+      "ltp": 142.26,
+      "chg_pct": -5.9,
+      "vwap": 143.71,
+      "vwap_diff_pct": -1.01,
+      "affordable_qty": 33,
       "pattern": "HAMMER_PINBAR",
       "bias": "BULLISH",
       "score": 69,
-      "rsi": 70.4,
-      "atr_pct": 0.29,
+      "rsi": 0.0,
+      "atr_pct": 0.76,
       "vol_ratio": 0.0,
       "sparkline": [
-        422.75,
-        423.25,
-        423.2,
-        422.5,
-        423.05,
-        422.65,
-        424.25,
-        425.0,
-        425.85,
-        425.3,
-        425.0,
-        426.9
+        145.2,
+        143.57,
+        142.3,
+        142.26
       ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "WIPRO",
-      "yahoo_symbol": "WIPRO.NS",
-      "ltp": 194.19,
-      "chg_pct": -4.94,
-      "vwap": 195.96,
-      "vwap_diff_pct": -0.9,
-      "affordable_qty": 24,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 69,
-      "rsi": 33.9,
-      "atr_pct": 0.32,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        196.84,
-        196.75,
-        196.48,
-        196.23,
-        195.9,
-        195.97,
-        195.98,
-        196.14,
-        196.22,
-        196.22,
-        195.69,
-        194.19
-      ],
-      "data_day": "2026-12-15"
-    },
-    {
-      "symbol": "SAIL",
-      "yahoo_symbol": "SAIL.NS",
-      "ltp": 155.99,
-      "chg_pct": -3.86,
-      "vwap": 155.36,
-      "vwap_diff_pct": 0.41,
-      "affordable_qty": 30,
-      "pattern": "HAMMER_PINBAR",
-      "bias": "BULLISH",
-      "score": 64,
-      "rsi": 69.4,
-      "atr_pct": 0.2,
-      "vol_ratio": 0.0,
-      "sparkline": [
-        155.6,
-        155.49,
-        155.54,
-        155.2,
-        155.31,
-        155.49,
-        155.57,
-        155.7,
-        155.59,
-        155.49,
-        155.45,
-        155.99
-      ],
-      "data_day": "2026-12-15"
+      "data_day": "2026-12-16"
     },
     {
       "symbol": "CANBK",
       "yahoo_symbol": "CANBK.NS",
-      "ltp": 129.74,
-      "chg_pct": -4.6,
-      "vwap": 130.56,
-      "vwap_diff_pct": -0.63,
-      "affordable_qty": 36,
+      "ltp": 126.32,
+      "chg_pct": -6.98,
+      "vwap": 127.28,
+      "vwap_diff_pct": -0.75,
+      "affordable_qty": 37,
       "pattern": "HAMMER_PINBAR",
       "bias": "BULLISH",
-      "score": 64,
-      "rsi": 28.0,
-      "atr_pct": 0.23,
+      "score": 69,
+      "rsi": 9.2,
+      "atr_pct": 0.88,
       "vol_ratio": 0.0,
       "sparkline": [
-        130.47,
-        130.65,
-        130.53,
-        130.62,
-        130.63,
-        130.32,
-        130.28,
-        130.04,
-        130.23,
-        130.18,
-        130.2,
-        129.74
+        128.35,
+        126.31,
+        126.09,
+        126.32
       ],
-      "data_day": "2026-12-15"
+      "data_day": "2026-12-16"
     },
     {
-      "symbol": "HDFCBANK",
-      "yahoo_symbol": "HDFCBANK.NS",
-      "ltp": 874.2,
-      "chg_pct": 0.89,
-      "vwap": 878.92,
-      "vwap_diff_pct": -0.54,
-      "affordable_qty": 5,
+      "symbol": "BANKBARODA",
+      "yahoo_symbol": "BANKBARODA.NS",
+      "ltp": 289.15,
+      "chg_pct": -1.92,
+      "vwap": 291.67,
+      "vwap_diff_pct": -0.86,
+      "affordable_qty": 16,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 69,
+      "rsi": 5.7,
+      "atr_pct": 0.7,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        293.05,
+        289.95,
+        288.9,
+        289.15
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "SBIN",
+      "yahoo_symbol": "SBIN.NS",
+      "ltp": 1096.1,
+      "chg_pct": -3.04,
+      "vwap": 1102.92,
+      "vwap_diff_pct": -0.62,
+      "affordable_qty": 4,
       "pattern": "HAMMER_PINBAR",
       "bias": "BULLISH",
       "score": 64,
-      "rsi": 30.4,
+      "rsi": 3.6,
+      "atr_pct": 0.54,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        1109.1,
+        1098.5,
+        1095.6,
+        1096.1
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "yahoo_symbol": "TATASTEEL.NS",
+      "ltp": 162.4,
+      "chg_pct": 0.15,
+      "vwap": 161.47,
+      "vwap_diff_pct": 0.58,
+      "affordable_qty": 29,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 99.9,
+      "atr_pct": 0.49,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        161.36,
+        161.51,
+        162.18,
+        162.4
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "NHPC",
+      "yahoo_symbol": "NHPC.NS",
+      "ltp": 76.22,
+      "chg_pct": -2.28,
+      "vwap": 76.39,
+      "vwap_diff_pct": -0.22,
+      "affordable_qty": 62,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 0.0,
+      "atr_pct": 0.25,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        76.63,
+        76.37,
+        76.22,
+        76.22
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "IRFC",
+      "yahoo_symbol": "IRFC.NS",
+      "ltp": 77.81,
+      "chg_pct": -2.19,
+      "vwap": 78.0,
+      "vwap_diff_pct": -0.24,
+      "affordable_qty": 61,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 20.8,
       "atr_pct": 0.27,
       "vol_ratio": 0.0,
       "sparkline": [
-        879.05,
-        879.7,
-        878.5,
-        880.5,
-        880.2,
-        879.05,
-        878.7,
-        878.1,
-        878.45,
-        877.3,
-        877.3,
-        874.2
+        77.95,
+        77.77,
+        77.76,
+        77.81
       ],
-      "data_day": "2026-12-15"
+      "data_day": "2026-12-16"
     },
     {
-      "symbol": "BPCL",
-      "yahoo_symbol": "BPCL.NS",
-      "ltp": 301.0,
-      "chg_pct": 1.3,
-      "vwap": 299.93,
-      "vwap_diff_pct": 0.36,
+      "symbol": "ONGC",
+      "yahoo_symbol": "ONGC.NS",
+      "ltp": 217.44,
+      "chg_pct": -1.79,
+      "vwap": 217.49,
+      "vwap_diff_pct": -0.02,
+      "affordable_qty": 22,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 95.2,
+      "atr_pct": 0.13,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        217.25,
+        217.38,
+        217.37,
+        217.44
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "SAIL",
+      "yahoo_symbol": "SAIL.NS",
+      "ltp": 156.45,
+      "chg_pct": -1.44,
+      "vwap": 156.25,
+      "vwap_diff_pct": 0.13,
+      "affordable_qty": 30,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 86.7,
+      "atr_pct": 0.2,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        156.23,
+        156.45,
+        156.41,
+        156.45
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "IOC",
+      "yahoo_symbol": "IOC.NS",
+      "ltp": 144.56,
+      "chg_pct": -0.9,
+      "vwap": 145.01,
+      "vwap_diff_pct": -0.31,
+      "affordable_qty": 33,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 4.7,
+      "atr_pct": 0.27,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        144.95,
+        144.55,
+        144.54,
+        144.56
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "BEL",
+      "yahoo_symbol": "BEL.NS",
+      "ltp": 425.25,
+      "chg_pct": 1.42,
+      "vwap": 425.99,
+      "vwap_diff_pct": -0.17,
+      "affordable_qty": 11,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 4.3,
+      "atr_pct": 0.2,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        426.3,
+        425.35,
+        425.2,
+        425.25
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "BHEL",
+      "yahoo_symbol": "BHEL.NS",
+      "ltp": 441.75,
+      "chg_pct": 2.9,
+      "vwap": 442.68,
+      "vwap_diff_pct": -0.21,
+      "affordable_qty": 10,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 14.0,
+      "atr_pct": 0.54,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        446.1,
+        443.2,
+        440.9,
+        441.75
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "NTPC",
+      "yahoo_symbol": "NTPC.NS",
+      "ltp": 317.25,
+      "chg_pct": 1.18,
+      "vwap": 317.64,
+      "vwap_diff_pct": -0.12,
       "affordable_qty": 15,
       "pattern": "HAMMER_PINBAR",
       "bias": "BULLISH",
       "score": 64,
-      "rsi": 67.4,
-      "atr_pct": 0.14,
+      "rsi": 23.1,
+      "atr_pct": 0.21,
       "vol_ratio": 0.0,
       "sparkline": [
-        300.55,
-        301.5,
-        301.5,
-        301.4,
-        301.4,
-        301.05,
-        301.25,
-        300.9,
-        301.05,
-        301.35,
-        301.0,
-        301.0
+        317.6,
+        317.3,
+        317.1,
+        317.25
       ],
-      "data_day": "2026-12-15"
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "POWERGRID",
+      "yahoo_symbol": "POWERGRID.NS",
+      "ltp": 262.45,
+      "chg_pct": -0.55,
+      "vwap": 262.63,
+      "vwap_diff_pct": -0.07,
+      "affordable_qty": 18,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 29.2,
+      "atr_pct": 0.25,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        262.95,
+        262.1,
+        262.45,
+        262.45
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "COALINDIA",
+      "yahoo_symbol": "COALINDIA.NS",
+      "ltp": 385.3,
+      "chg_pct": -0.16,
+      "vwap": 385.71,
+      "vwap_diff_pct": -0.11,
+      "affordable_qty": 12,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 12.5,
+      "atr_pct": 0.25,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        386.5,
+        385.1,
+        385.25,
+        385.3
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "WIPRO",
+      "yahoo_symbol": "WIPRO.NS",
+      "ltp": 192.0,
+      "chg_pct": -4.01,
+      "vwap": 192.54,
+      "vwap_diff_pct": -0.28,
+      "affordable_qty": 25,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 10.3,
+      "atr_pct": 0.27,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        192.85,
+        192.23,
+        191.89,
+        192.0
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yahoo_symbol": "HDFCBANK.NS",
+      "ltp": 870.9,
+      "chg_pct": 1.98,
+      "vwap": 872.62,
+      "vwap_diff_pct": -0.2,
+      "affordable_qty": 5,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 5.2,
+      "atr_pct": 0.19,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        873.5,
+        871.7,
+        870.75,
+        870.9
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "ITC",
+      "yahoo_symbol": "ITC.NS",
+      "ltp": 299.3,
+      "chg_pct": -0.6,
+      "vwap": 299.0,
+      "vwap_diff_pct": 0.1,
+      "affordable_qty": 16,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 33.3,
+      "atr_pct": 0.23,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        299.7,
+        299.0,
+        299.4,
+        299.3
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "HINDALCO",
+      "yahoo_symbol": "HINDALCO.NS",
+      "ltp": 930.8,
+      "chg_pct": 2.24,
+      "vwap": 928.65,
+      "vwap_diff_pct": 0.23,
+      "affordable_qty": 5,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 96.6,
+      "atr_pct": 0.39,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        928.1,
+        928.0,
+        929.8,
+        930.8
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "JIOFIN",
+      "yahoo_symbol": "JIOFIN.NS",
+      "ltp": 212.22,
+      "chg_pct": -0.2,
+      "vwap": 212.61,
+      "vwap_diff_pct": -0.18,
+      "affordable_qty": 22,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 13.5,
+      "atr_pct": 0.35,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        212.87,
+        212.25,
+        212.1,
+        212.22
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "PFC",
+      "yahoo_symbol": "PFC.NS",
+      "ltp": 315.2,
+      "chg_pct": -1.21,
+      "vwap": 316.13,
+      "vwap_diff_pct": -0.29,
+      "affordable_qty": 15,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 3.1,
+      "atr_pct": 0.3,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        316.7,
+        315.9,
+        315.15,
+        315.2
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "RECLTD",
+      "yahoo_symbol": "RECLTD.NS",
+      "ltp": 283.75,
+      "chg_pct": -2.41,
+      "vwap": 284.73,
+      "vwap_diff_pct": -0.34,
+      "affordable_qty": 16,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 10.3,
+      "atr_pct": 0.32,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        284.9,
+        284.2,
+        283.6,
+        283.75
+      ],
+      "data_day": "2026-12-16"
+    },
+    {
+      "symbol": "BPCL",
+      "yahoo_symbol": "BPCL.NS",
+      "ltp": 297.2,
+      "chg_pct": 0.47,
+      "vwap": 298.16,
+      "vwap_diff_pct": -0.32,
+      "affordable_qty": 16,
+      "pattern": "HAMMER_PINBAR",
+      "bias": "BULLISH",
+      "score": 64,
+      "rsi": 5.6,
+      "atr_pct": 0.25,
+      "vol_ratio": 0.0,
+      "sparkline": [
+        298.0,
+        297.15,
+        297.2,
+        297.2
+      ],
+      "data_day": "2026-12-16"
     }
   ],
   "backtests": {
     "safe_1x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 1.0,
@@ -804,7 +612,6 @@
       "net_wins": 0,
       "win_rate_gross_pct": 50.0,
       "heatmap": {
-        "2026-12-07": {},
         "2026-12-08": {
           "CANBK": -4.01
         },
@@ -814,7 +621,8 @@
         "2026-12-14": {
           "BANKBARODA": -57.61
         },
-        "2026-12-15": {}
+        "2026-12-15": {},
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -851,7 +659,6 @@
     },
     "safe_1x_21d": {
       "days": [
-        "2026-11-16",
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
@@ -871,7 +678,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 21,
       "leverage": 1.0,
@@ -885,7 +693,6 @@
       "net_wins": 1,
       "win_rate_gross_pct": 75.0,
       "heatmap": {
-        "2026-11-16": {},
         "2026-11-17": {},
         "2026-11-18": {
           "BHEL": -5.75
@@ -921,7 +728,8 @@
         "2026-12-14": {
           "BANKBARODA": -57.61
         },
-        "2026-12-15": {}
+        "2026-12-15": {},
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1048,13 +856,13 @@
     },
     "mis_3x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 3.0,
@@ -1068,7 +876,6 @@
       "net_wins": 0,
       "win_rate_gross_pct": 50.0,
       "heatmap": {
-        "2026-12-07": {},
         "2026-12-08": {
           "CANBK": -9.71
         },
@@ -1078,7 +885,8 @@
         "2026-12-14": {
           "BANKBARODA": -176.06
         },
-        "2026-12-15": {}
+        "2026-12-15": {},
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1115,13 +923,13 @@
     },
     "mis_5x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 5.0,
@@ -1135,7 +943,6 @@
       "net_wins": 0,
       "win_rate_gross_pct": 50.0,
       "heatmap": {
-        "2026-12-07": {},
         "2026-12-08": {
           "CANBK": -8.02
         },
@@ -1145,7 +952,8 @@
         "2026-12-14": {
           "BANKBARODA": -288.45
         },
-        "2026-12-15": {}
+        "2026-12-15": {},
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1182,29 +990,26 @@
     },
     "candle_1x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 1.0,
       "start_cap": 5000.0,
-      "end_cap": 4845.57,
-      "net_pnl": -154.43,
-      "gross_pnl": -60.73,
-      "total_fees": 93.7,
-      "trade_count": 7,
-      "gross_wins": 3,
+      "end_cap": 4855.75,
+      "net_pnl": -144.25,
+      "gross_pnl": -63.98,
+      "total_fees": 80.27,
+      "trade_count": 6,
+      "gross_wins": 2,
       "net_wins": 1,
-      "win_rate_gross_pct": 42.9,
+      "win_rate_gross_pct": 33.3,
       "heatmap": {
-        "2026-12-07": {
-          "HINDALCO": -10.18
-        },
         "2026-12-08": {
           "JIOFIN": -59.19
         },
@@ -1222,24 +1027,10 @@
         },
         "2026-12-15": {
           "TATASTEEL": -26.83
-        }
+        },
+        "2026-12-16": {}
       },
       "trades": [
-        {
-          "day": "2026-12-07",
-          "symbol": "HINDALCO",
-          "side": "LONG",
-          "pattern": "MORNING_STAR",
-          "qty": 5,
-          "entry": 919.2,
-          "exit": 919.85,
-          "entry_time": "10:15",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 3.25,
-          "fees": 13.43,
-          "net": -10.18
-        },
         {
           "day": "2026-12-08",
           "symbol": "JIOFIN",
@@ -1334,34 +1125,31 @@
     },
     "candle_3x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 3.0,
       "start_cap": 5000.0,
-      "end_cap": 4549.96,
-      "net_pnl": -450.04,
-      "gross_pnl": -196.14,
-      "total_fees": 253.9,
-      "trade_count": 7,
-      "gross_wins": 3,
+      "end_cap": 4577.74,
+      "net_pnl": -422.26,
+      "gross_pnl": -205.01,
+      "total_fees": 217.25,
+      "trade_count": 6,
+      "gross_wins": 2,
       "net_wins": 2,
-      "win_rate_gross_pct": 42.9,
+      "win_rate_gross_pct": 33.3,
       "heatmap": {
-        "2026-12-07": {
-          "HINDALCO": -27.7
-        },
         "2026-12-08": {
           "JIOFIN": -177.24
         },
         "2026-12-09": {
-          "BANKBARODA": 3.61
+          "BANKBARODA": 3.69
         },
         "2026-12-10": {
           "COALINDIA": -168.86
@@ -1374,24 +1162,10 @@
         },
         "2026-12-15": {
           "TATASTEEL": -74.15
-        }
+        },
+        "2026-12-16": {}
       },
       "trades": [
-        {
-          "day": "2026-12-07",
-          "symbol": "HINDALCO",
-          "side": "LONG",
-          "pattern": "MORNING_STAR",
-          "qty": 15,
-          "entry": 919.2,
-          "exit": 919.85,
-          "entry_time": "10:15",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 9.75,
-          "fees": 37.45,
-          "net": -27.7
-        },
         {
           "day": "2026-12-08",
           "symbol": "JIOFIN",
@@ -1412,15 +1186,15 @@
           "symbol": "BANKBARODA",
           "side": "LONG",
           "pattern": "DOUBLE_BOTTOM_W",
-          "qty": 45,
+          "qty": 46,
           "entry": 294.15,
           "exit": 295.03,
           "entry_time": "11:00",
           "exit_time": "13:15",
           "reason": "BE_LOCK",
-          "gross": 39.6,
-          "fees": 35.99,
-          "net": 3.61
+          "gross": 40.48,
+          "fees": 36.79,
+          "net": 3.69
         },
         {
           "day": "2026-12-10",
@@ -1486,34 +1260,31 @@
     },
     "candle_5x_7d": {
       "days": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "window_days": 7,
       "leverage": 5.0,
       "start_cap": 5000.0,
-      "end_cap": 4288.13,
-      "net_pnl": -711.87,
-      "gross_pnl": -327.28,
-      "total_fees": 384.59,
-      "trade_count": 7,
-      "gross_wins": 3,
+      "end_cap": 4322.14,
+      "net_pnl": -677.86,
+      "gross_pnl": -348.29,
+      "total_fees": 329.57,
+      "trade_count": 6,
+      "gross_wins": 2,
       "net_wins": 2,
-      "win_rate_gross_pct": 42.9,
+      "win_rate_gross_pct": 33.3,
       "heatmap": {
-        "2026-12-07": {
-          "HINDALCO": -39.11
-        },
         "2026-12-08": {
-          "JIOFIN": -286.42
+          "JIOFIN": -288.68
         },
         "2026-12-09": {
-          "BANKBARODA": 10.18
+          "BANKBARODA": 10.95
         },
         "2026-12-10": {
           "COALINDIA": -273.87
@@ -1522,57 +1293,43 @@
           "BPCL": 266.21
         },
         "2026-12-14": {
-          "BANKBARODA": -272.4
+          "BANKBARODA": -275.48
         },
         "2026-12-15": {
-          "TATASTEEL": -116.46
-        }
+          "TATASTEEL": -116.99
+        },
+        "2026-12-16": {}
       },
       "trades": [
-        {
-          "day": "2026-12-07",
-          "symbol": "HINDALCO",
-          "side": "LONG",
-          "pattern": "MORNING_STAR",
-          "qty": 25,
-          "entry": 919.2,
-          "exit": 919.85,
-          "entry_time": "10:15",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 16.25,
-          "fees": 55.36,
-          "net": -39.11
-        },
         {
           "day": "2026-12-08",
           "symbol": "JIOFIN",
           "side": "LONG",
           "pattern": "MORNING_STAR",
-          "qty": 106,
+          "qty": 107,
           "entry": 218.28,
           "exit": 216.1,
           "entry_time": "10:15",
           "exit_time": "14:00",
           "reason": "SL",
-          "gross": -231.08,
-          "fees": 55.34,
-          "net": -286.42
+          "gross": -233.26,
+          "fees": 55.42,
+          "net": -288.68
         },
         {
           "day": "2026-12-09",
           "symbol": "BANKBARODA",
           "side": "LONG",
           "pattern": "DOUBLE_BOTTOM_W",
-          "qty": 74,
+          "qty": 75,
           "entry": 294.15,
           "exit": 295.03,
           "entry_time": "11:00",
           "exit_time": "13:15",
           "reason": "BE_LOCK",
-          "gross": 65.12,
-          "fees": 54.94,
-          "net": 10.18
+          "gross": 66.0,
+          "fees": 55.05,
+          "net": 10.95
         },
         {
           "day": "2026-12-10",
@@ -1609,30 +1366,30 @@
           "symbol": "BANKBARODA",
           "side": "LONG",
           "pattern": "HAMMER_PINBAR",
-          "qty": 73,
+          "qty": 74,
           "entry": 298.1,
           "exit": 295.12,
           "entry_time": "10:30",
           "exit_time": "12:00",
           "reason": "SL",
-          "gross": -217.54,
-          "fees": 54.86,
-          "net": -272.4
+          "gross": -220.52,
+          "fees": 54.96,
+          "net": -275.48
         },
         {
           "day": "2026-12-15",
           "symbol": "TATASTEEL",
           "side": "SHORT",
           "pattern": "BEAR_ENGULFING",
-          "qty": 129,
+          "qty": 130,
           "entry": 160.17,
           "exit": 160.65,
           "entry_time": "10:30",
           "exit_time": "15:15",
           "reason": "EOD",
-          "gross": -61.92,
-          "fees": 54.54,
-          "net": -116.46
+          "gross": -62.4,
+          "fees": 54.59,
+          "net": -116.99
         }
       ]
     }
