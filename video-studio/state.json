@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-17 02:13:13 IST",
+  "generated_at_ist": "2026-12-17 03:13:44 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-17 02:13:04 IST",
+    "checked_at_ist": "2026-12-17 03:13:44 IST",
     "today_ist": "2026-12-17",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 33,
-    "verdict_bn": "আজকের ৬টি ভিডিওর উৎপাদন ঠিক সময়ে হলেও, এখনো সবগুলো ভিডিও অনুমোদন বা অ্যাপ্ৰুভালের অপেক্ষায় রয়েছে। অটো-আপলোড লক সুরক্ষিত রাখতে এবং শিডিউল অনুযায়ী প্রকাশ করতে দ্রুত এগুলো এপ্রুভ করা প্রয়োজন।"
+    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-17 03:13:44 IST): আজ মোট 6টি ভিডিও ট্র্যাকড, 6টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
   },
   "daily_summary": [
     {
@@ -151,31 +151,28 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 407.25,
+      "duration_sec": "407.25",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-17 02:12:43 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-MIX-LONG-01_long/SG-MIX-LONG-01_long_thumb.png",
-      "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge"
+      "updated_at_ist": "2026-12-17 02:12:43 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2026-12-17",
-      "updated_at_ist": "2026-12-17 01:57:53 IST",
       "channel": "sharanya",
-      "chapter_code": "SUB-C10-01-C1_P1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
       "video_format": "long",
       "source_pipeline": "Daily 6-Video AI Engine",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1__V2_long/SUB-C10-01-C1_P1__V2_long_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
-      "duration_sec": 415.58,
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4"
+      "publish_time_ist": "",
+      "duration_sec": "415.58",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-17 01:57:53 IST"
     },
     {
       "id": "sahaj_ganit__SG-ALG-01__short",
@@ -188,14 +185,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 54.61,
+      "duration_sec": "54.61",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-17 01:41:10 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ALG-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ALG-01_short/SG-ALG-01_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_tts_charon+studio_edge"
+      "updated_at_ist": "2026-12-17 01:41:10 IST"
     },
     {
       "id": "sahaj_ganit__SG-ARI-01__short",
@@ -208,14 +202,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 54.91,
+      "duration_sec": "54.91",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-17 01:38:32 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+      "updated_at_ist": "2026-12-17 01:38:32 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__short",
@@ -228,14 +219,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 42.45,
+      "duration_sec": "42.45",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_short.mp4",
       "drive_url": "",
       "youtube_url": "https://youtu.be/U2bxC5_bzik",
-      "updated_at_ist": "2026-12-17 01:35:51 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1_short/SUB-C10-01-C1_P1_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+      "updated_at_ist": "2026-12-17 01:35:51 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
@@ -248,14 +236,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 48.51,
+      "duration_sec": "48.51",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-17 01:32:43 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+      "updated_at_ist": "2026-12-17 01:32:43 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C4_P1__short",
