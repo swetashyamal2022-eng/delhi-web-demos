@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-17 01:58:04 IST",
+  "generated_at_ist": "2026-12-17 02:13:02 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-17 01:57:57 IST",
+    "checked_at_ist": "2026-12-17 02:12:54 IST",
     "today_ist": "2026-12-17",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-17",
-      "total": 5,
+      "total": 6,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 2,
-      "sahaj_long": 0,
+      "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 5,
+      "awaiting_approval": 6,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 33,
-    "verdict_bn": "আজকের ৫টি ভিডিওর সবকটি সঠিক সময়ে তৈরি হলেও এখনও অনুমোদন বাকি থাকায় একটিও অটো-আপলোড হয়নি। তাই চ্যানেলগুলোর অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে ভিডিওগুলোর চূড়ান্ত অনুমোদন বা অ্যাকশন সম্পন্ন করা প্রয়োজন।"
+    "verdict_bn": "আজকের ৬টি ভিডিওর উৎপাদন ঠিক সময়ে হলেও, আপনার চূড়ান্ত অনুমোদন না পাওয়ায় একটিও অটো-আপলোড হয়নি। শিডিউল ঠিক রাখতে দয়া করে দ্রুত ভিডিওগুলো অনুমোদন করুন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-17",
-      "total": 5,
+      "total": 6,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 2,
-      "sahaj_long": 0,
+      "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 5,
+      "awaiting_approval": 6,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -126,13 +126,13 @@
     },
     {
       "date_ist": "2026-12-10",
-      "total": 8,
+      "total": 7,
       "sharanya_short": 0,
       "sharanya_long": 5,
       "sahaj_short": 2,
-      "sahaj_long": 1,
+      "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 8,
+      "awaiting_approval": 7,
       "uploaded": 0,
       "sources": [
         "offline_batch_worker"
@@ -140,6 +140,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-MIX-LONG-01__long",
+      "date_ist": "2026-12-17",
+      "channel": "sahaj_ganit",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-MIX-LONG-01",
+      "title": "মাধ্যমিক ২০২৭ গণিত সম্পূর্ণ সাজেশন — পাটিগণিত, বীজগণিত, জ্যামিতি ও ত্রিকোণমিতি (১৫ MCQ)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 407.25,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-17 02:12:43 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-MIX-LONG-01_long/SG-MIX-LONG-01_long_thumb.png",
+      "tts_mode": "gemini_3.8_flash_lite_tts_charon+studio_edge"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2026-12-17",
@@ -695,23 +715,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-10 09:11:11 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-MIX-LONG-01__long",
-      "date_ist": "2026-12-10",
-      "channel": "sahaj_ganit",
-      "video_format": "long",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SG-MIX-LONG-01",
-      "title": "মাধ্যমিক ২০২৭ গণিত সম্পূর্ণ সাজেশন — পাটিগণিত, বীজগণিত, জ্যামিতি ও ত্রিকোণমিতি (১৫ MCQ)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "630.25",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-10 09:01:24 IST"
     }
   ]
 }
