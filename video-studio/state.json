@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-17 01:41:15 IST",
+  "generated_at_ist": "2026-12-17 01:58:04 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-17 01:41:13 IST",
+    "checked_at_ist": "2026-12-17 01:57:57 IST",
     "today_ist": "2026-12-17",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-17",
-      "total": 4,
+      "total": 5,
       "sharanya_short": 2,
-      "sharanya_long": 0,
+      "sharanya_long": 1,
       "sahaj_short": 2,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "awaiting_approval": 5,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
-    "total_tracked": 32,
-    "verdict_bn": "আজ ২৪/৭ এআই ইঞ্জিনের মাধ্যমে ৪টি ভিডিওর সবকটিই ঠিক সময়ে তৈরি হয়েছে, তবে অটো-আপলোড লক সুরক্ষিত করতে এখনও কোনো ভিডিওর অনুমোদন দেওয়া হয়নি। চ্যানেল দুটির শিডিউল বজায় রাখতে অবিলম্বে অপেক্ষমাণ ৪টি ভিডিওর অনুমোদন সম্পন্ন করা প্রয়োজন।"
+    "total_tracked": 33,
+    "verdict_bn": "আজকের ৫টি ভিডিওর সবকটি সঠিক সময়ে তৈরি হলেও এখনও অনুমোদন বাকি থাকায় একটিও অটো-আপলোড হয়নি। তাই চ্যানেলগুলোর অটো-আপলোড লক সুরক্ষিত রাখতে অবিলম্বে ভিডিওগুলোর চূড়ান্ত অনুমোদন বা অ্যাকশন সম্পন্ন করা প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-17",
-      "total": 4,
+      "total": 5,
       "sharanya_short": 2,
-      "sharanya_long": 0,
+      "sharanya_long": 1,
       "sahaj_short": 2,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "awaiting_approval": 5,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -140,6 +140,23 @@
     }
   ],
   "videos": [
+    {
+      "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
+      "date_ist": "2026-12-17",
+      "updated_at_ist": "2026-12-17 01:57:53 IST",
+      "channel": "sharanya",
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1__V2_long/SUB-C10-01-C1_P1__V2_long_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
+      "duration_sec": 415.58,
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4"
+    },
     {
       "id": "sahaj_ganit__SG-ALG-01__short",
       "date_ist": "2026-12-17",
