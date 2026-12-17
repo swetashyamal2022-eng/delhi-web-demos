@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-18 01:30:44 IST",
+  "generated_at_ist": "2026-12-18 01:37:31 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-18 01:30:38 IST",
+    "checked_at_ist": "2026-12-18 01:37:22 IST",
     "today_ist": "2026-12-18",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-18",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 32,
-    "verdict_bn": "আজকের ১টি ভিডিও সঠিক সময়ে তৈরি হলেও এখনও অনুমোদন না পাওয়ায় অটো-আপলোড লক সুরক্ষিত হয়নি। চ্যানেল দুটি সচল রাখতে অবিলম্বে অপেক্ষমাণ ভিডিওটি অনুমোদন করে আপলোড সম্পন্ন করা প্রয়োজন।"
+    "verdict_bn": "আজকের দুটি ভিডিওর উৎপাদন ঠিক সময়ে সম্পন্ন হলেও, আপনার অনুমোদনের অপেক্ষায় থাকায় এখনও অটো-আপলোড লক সুরক্ষিত হয়নি। চ্যানেল দুটি লাইฟ করতে দ্রুত ভিডিওগুলোর অনুমোদন দেওয়া আবশ্যক।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-18",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -140,13 +140,13 @@
     },
     {
       "date_ist": "2026-12-10",
-      "total": 8,
+      "total": 7,
       "sharanya_short": 0,
       "sharanya_long": 5,
-      "sahaj_short": 3,
+      "sahaj_short": 2,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 8,
+      "awaiting_approval": 7,
       "uploaded": 0,
       "sources": [
         "offline_batch_worker"
@@ -154,6 +154,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-ALG-01__short",
+      "date_ist": "2026-12-18",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ALG-01",
+      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 57.62,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-18 01:37:19 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ALG-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ALG-01_short/SG-ALG-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
       "date_ist": "2026-12-18",
@@ -683,23 +703,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-10 09:11:11 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ALG-01__short",
-      "date_ist": "2026-12-10",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "offline_batch_worker",
-      "chapter_code": "SG-ALG-01",
-      "title": "বীজগণিত ও দ্বিঘাত সমীকরণ — মাধ্যমিক ২০২৭ ব্রেইন বুস্টার",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "52.26",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-10 08:29:27 IST"
     }
   ]
 }
