@@ -11,13 +11,13 @@
   "realized_net_pnl": 0.0,
   "open_position": null,
   "closed_trades": [],
-  "last_scan_ist": "2026-12-16T16:58:13+05:30",
+  "last_scan_ist": "2026-12-17T09:01:59+05:30",
   "market_status": "CLOSED",
   "nifty_info": {
     "symbol": "NIFTYBEES.NS",
     "ltp": 293.26,
-    "ema10": 294.47,
-    "ema20": 291.92,
+    "ema10": 294.73,
+    "ema20": 291.78,
     "intraday_vwap": 293.83,
     "regime": "UP",
     "as_of_day": "2026-12-16"
@@ -795,14 +795,14 @@
       "window_days": 7,
       "leverage": 1.0,
       "start_cap": 5000.0,
-      "end_cap": 4943.2,
-      "net_pnl": -56.8,
-      "gross_pnl": -16.56,
-      "total_fees": 40.24,
-      "trade_count": 3,
-      "gross_wins": 2,
-      "net_wins": 1,
-      "win_rate_gross_pct": 66.7,
+      "end_cap": 4938.38,
+      "net_pnl": -61.62,
+      "gross_pnl": -34.8,
+      "total_fees": 26.82,
+      "trade_count": 2,
+      "gross_wins": 1,
+      "net_wins": 0,
+      "win_rate_gross_pct": 50.0,
       "heatmap": {
         "2026-12-08": {
           "CANBK": -4.01
@@ -814,9 +814,7 @@
           "BANKBARODA": -57.61
         },
         "2026-12-15": {},
-        "2026-12-16": {
-          "PNB": 4.82
-        }
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -848,21 +846,6 @@
           "gross": -44.25,
           "fees": 13.36,
           "net": -57.61
-        },
-        {
-          "day": "2026-12-16",
-          "symbol": "PNB",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 32,
-          "entry": 142.44,
-          "exit": 143.01,
-          "entry_time": "12:30",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 18.24,
-          "fees": 13.42,
-          "net": 4.82
         }
       ]
     },
@@ -893,14 +876,14 @@
       "window_days": 21,
       "leverage": 1.0,
       "start_cap": 5000.0,
-      "end_cap": 4902.43,
-      "net_pnl": -97.57,
-      "gross_pnl": 23.19,
-      "total_fees": 120.76,
-      "trade_count": 9,
-      "gross_wins": 7,
-      "net_wins": 2,
-      "win_rate_gross_pct": 77.8,
+      "end_cap": 4897.61,
+      "net_pnl": -102.39,
+      "gross_pnl": 4.95,
+      "total_fees": 107.34,
+      "trade_count": 8,
+      "gross_wins": 6,
+      "net_wins": 1,
+      "win_rate_gross_pct": 75.0,
       "heatmap": {
         "2026-11-17": {},
         "2026-11-18": {
@@ -938,9 +921,7 @@
           "BANKBARODA": -57.61
         },
         "2026-12-15": {},
-        "2026-12-16": {
-          "PNB": 4.82
-        }
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1062,21 +1043,6 @@
           "gross": -44.25,
           "fees": 13.36,
           "net": -57.61
-        },
-        {
-          "day": "2026-12-16",
-          "symbol": "PNB",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 32,
-          "entry": 142.44,
-          "exit": 143.01,
-          "entry_time": "12:30",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 18.24,
-          "fees": 13.42,
-          "net": 4.82
         }
       ]
     },
@@ -1093,14 +1059,14 @@
       "window_days": 7,
       "leverage": 3.0,
       "start_cap": 5000.0,
-      "end_cap": 4831.56,
-      "net_pnl": -168.44,
-      "gross_pnl": -56.15,
-      "total_fees": 112.29,
-      "trade_count": 3,
-      "gross_wins": 2,
-      "net_wins": 1,
-      "win_rate_gross_pct": 66.7,
+      "end_cap": 4814.23,
+      "net_pnl": -185.77,
+      "gross_pnl": -110.3,
+      "total_fees": 75.47,
+      "trade_count": 2,
+      "gross_wins": 1,
+      "net_wins": 0,
+      "win_rate_gross_pct": 50.0,
       "heatmap": {
         "2026-12-08": {
           "CANBK": -9.71
@@ -1112,9 +1078,7 @@
           "BANKBARODA": -176.06
         },
         "2026-12-15": {},
-        "2026-12-16": {
-          "PNB": 17.33
-        }
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1146,21 +1110,6 @@
           "gross": -138.65,
           "fees": 37.41,
           "net": -176.06
-        },
-        {
-          "day": "2026-12-16",
-          "symbol": "PNB",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 95,
-          "entry": 142.44,
-          "exit": 143.01,
-          "entry_time": "12:30",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 54.15,
-          "fees": 36.82,
-          "net": 17.33
         }
       ]
     },
@@ -1177,14 +1126,14 @@
       "window_days": 7,
       "leverage": 5.0,
       "start_cap": 5000.0,
-      "end_cap": 4736.82,
-      "net_pnl": -263.18,
-      "gross_pnl": -97.18,
-      "total_fees": 166.0,
-      "trade_count": 3,
-      "gross_wins": 2,
-      "net_wins": 1,
-      "win_rate_gross_pct": 66.7,
+      "end_cap": 4703.53,
+      "net_pnl": -296.47,
+      "gross_pnl": -185.53,
+      "total_fees": 110.94,
+      "trade_count": 2,
+      "gross_wins": 1,
+      "net_wins": 0,
+      "win_rate_gross_pct": 50.0,
       "heatmap": {
         "2026-12-08": {
           "CANBK": -8.02
@@ -1196,9 +1145,7 @@
           "BANKBARODA": -288.45
         },
         "2026-12-15": {},
-        "2026-12-16": {
-          "PNB": 33.29
-        }
+        "2026-12-16": {}
       },
       "trades": [
         {
@@ -1230,21 +1177,6 @@
           "gross": -233.05,
           "fees": 55.4,
           "net": -288.45
-        },
-        {
-          "day": "2026-12-16",
-          "symbol": "PNB",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 155,
-          "entry": 142.44,
-          "exit": 143.01,
-          "entry_time": "12:30",
-          "exit_time": "15:15",
-          "reason": "EOD",
-          "gross": 88.35,
-          "fees": 55.06,
-          "net": 33.29
         }
       ]
     },
@@ -1261,14 +1193,14 @@
       "window_days": 7,
       "leverage": 1.0,
       "start_cap": 5000.0,
-      "end_cap": 4787.97,
-      "net_pnl": -212.03,
-      "gross_pnl": -118.37,
-      "total_fees": 93.66,
+      "end_cap": 4930.16,
+      "net_pnl": -69.84,
+      "gross_pnl": 23.77,
+      "total_fees": 93.61,
       "trade_count": 7,
-      "gross_wins": 2,
-      "net_wins": 1,
-      "win_rate_gross_pct": 28.6,
+      "gross_wins": 3,
+      "net_wins": 2,
+      "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-08": {
           "JIOFIN": -59.19
@@ -1289,7 +1221,7 @@
           "NTPC": -35.78
         },
         "2026-12-16": {
-          "NHPC": -58.83
+          "VEDL": 83.36
         }
       },
       "trades": [
@@ -1385,18 +1317,18 @@
         },
         {
           "day": "2026-12-16",
-          "symbol": "NHPC",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 59,
-          "entry": 76.9,
-          "exit": 76.13,
-          "entry_time": "11:00",
-          "exit_time": "13:45",
-          "reason": "SL",
-          "gross": -45.43,
-          "fees": 13.4,
-          "net": -58.83
+          "symbol": "VEDL",
+          "side": "SHORT",
+          "pattern": "BEAR_ENGULFING",
+          "qty": 19,
+          "entry": 231.24,
+          "exit": 226.15,
+          "entry_time": "11:30",
+          "exit_time": "14:45",
+          "reason": "TP",
+          "gross": 96.71,
+          "fees": 13.35,
+          "net": 83.36
         }
       ]
     },
@@ -1413,14 +1345,14 @@
       "window_days": 7,
       "leverage": 3.0,
       "start_cap": 5000.0,
-      "end_cap": 4388.52,
-      "net_pnl": -611.48,
-      "gross_pnl": -359.55,
-      "total_fees": 251.93,
+      "end_cap": 4796.58,
+      "net_pnl": -203.42,
+      "gross_pnl": 48.22,
+      "total_fees": 251.64,
       "trade_count": 7,
-      "gross_wins": 2,
-      "net_wins": 2,
-      "win_rate_gross_pct": 28.6,
+      "gross_wins": 3,
+      "net_wins": 3,
+      "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-08": {
           "JIOFIN": -177.24
@@ -1441,7 +1373,7 @@
           "NTPC": -101.08
         },
         "2026-12-16": {
-          "NHPC": -162.29
+          "VEDL": 245.77
         }
       },
       "trades": [
@@ -1537,18 +1469,18 @@
         },
         {
           "day": "2026-12-16",
-          "symbol": "NHPC",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 166,
-          "entry": 76.9,
-          "exit": 76.13,
-          "entry_time": "11:00",
-          "exit_time": "13:45",
-          "reason": "SL",
-          "gross": -127.82,
-          "fees": 34.47,
-          "net": -162.29
+          "symbol": "VEDL",
+          "side": "SHORT",
+          "pattern": "BEAR_ENGULFING",
+          "qty": 55,
+          "entry": 231.24,
+          "exit": 226.15,
+          "entry_time": "11:30",
+          "exit_time": "14:45",
+          "reason": "TP",
+          "gross": 279.95,
+          "fees": 34.18,
+          "net": 245.77
         }
       ]
     },
@@ -1565,14 +1497,14 @@
       "window_days": 7,
       "leverage": 5.0,
       "start_cap": 5000.0,
-      "end_cap": 4025.51,
-      "net_pnl": -974.49,
-      "gross_pnl": -590.86,
-      "total_fees": 383.63,
+      "end_cap": 4669.5,
+      "net_pnl": -330.5,
+      "gross_pnl": 52.94,
+      "total_fees": 383.44,
       "trade_count": 7,
-      "gross_wins": 2,
-      "net_wins": 2,
-      "win_rate_gross_pct": 28.6,
+      "gross_wins": 3,
+      "net_wins": 3,
+      "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-08": {
           "JIOFIN": -288.68
@@ -1593,7 +1525,7 @@
           "NTPC": -158.54
         },
         "2026-12-16": {
-          "NHPC": -255.08
+          "VEDL": 388.91
         }
       },
       "trades": [
@@ -1689,18 +1621,18 @@
         },
         {
           "day": "2026-12-16",
-          "symbol": "NHPC",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 261,
-          "entry": 76.9,
-          "exit": 76.13,
-          "entry_time": "11:00",
-          "exit_time": "13:45",
-          "reason": "SL",
-          "gross": -200.97,
-          "fees": 54.11,
-          "net": -255.08
+          "symbol": "VEDL",
+          "side": "SHORT",
+          "pattern": "BEAR_ENGULFING",
+          "qty": 87,
+          "entry": 231.24,
+          "exit": 226.15,
+          "entry_time": "11:30",
+          "exit_time": "14:45",
+          "reason": "TP",
+          "gross": 442.83,
+          "fees": 53.92,
+          "net": 388.91
         }
       ]
     }
