@@ -11,13 +11,13 @@
   "realized_net_pnl": 0.0,
   "open_position": null,
   "closed_trades": [],
-  "last_scan_ist": "2026-12-17T16:38:54+05:30",
+  "last_scan_ist": "2026-12-18T09:07:46+05:30",
   "market_status": "CLOSED",
   "nifty_info": {
     "symbol": "NIFTYBEES.NS",
     "ltp": 292.62,
-    "ema10": 294.13,
-    "ema20": 291.99,
+    "ema10": 294.47,
+    "ema20": 291.93,
     "intraday_vwap": 292.07,
     "regime": "UP",
     "as_of_day": "2026-12-17"
@@ -1210,13 +1210,13 @@
       "window_days": 7,
       "leverage": 1.0,
       "start_cap": 5000.0,
-      "end_cap": 4852.9,
-      "net_pnl": -147.1,
-      "gross_pnl": -53.4,
-      "total_fees": 93.7,
+      "end_cap": 4832.44,
+      "net_pnl": -167.56,
+      "gross_pnl": -73.77,
+      "total_fees": 93.79,
       "trade_count": 7,
       "gross_wins": 3,
-      "net_wins": 2,
+      "net_wins": 1,
       "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-09": {
@@ -1238,7 +1238,7 @@
           "NHPC": -58.83
         },
         "2026-12-17": {
-          "COALINDIA": 9.79
+          "ONGC": -10.67
         }
       },
       "trades": [
@@ -1334,18 +1334,18 @@
         },
         {
           "day": "2026-12-17",
-          "symbol": "COALINDIA",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 11,
-          "entry": 385.2,
-          "exit": 387.3,
-          "entry_time": "10:30",
+          "symbol": "ONGC",
+          "side": "SHORT",
+          "pattern": "SHOOTING_STAR",
+          "qty": 21,
+          "entry": 215.09,
+          "exit": 214.96,
+          "entry_time": "11:00",
           "exit_time": "15:15",
           "reason": "EOD",
-          "gross": 23.1,
-          "fees": 13.31,
-          "net": 9.79
+          "gross": 2.73,
+          "fees": 13.4,
+          "net": -10.67
         }
       ]
     },
@@ -1362,13 +1362,13 @@
       "window_days": 7,
       "leverage": 3.0,
       "start_cap": 5000.0,
-      "end_cap": 4582.36,
-      "net_pnl": -417.64,
-      "gross_pnl": -160.55,
-      "total_fees": 257.09,
+      "end_cap": 4520.9,
+      "net_pnl": -479.1,
+      "gross_pnl": -222.18,
+      "total_fees": 256.92,
       "trade_count": 7,
       "gross_wins": 3,
-      "net_wins": 3,
+      "net_wins": 2,
       "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-09": {
@@ -1390,7 +1390,7 @@
           "NHPC": -168.15
         },
         "2026-12-17": {
-          "COALINDIA": 34.69
+          "ONGC": -26.77
         }
       },
       "trades": [
@@ -1486,18 +1486,18 @@
         },
         {
           "day": "2026-12-17",
-          "symbol": "COALINDIA",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 33,
-          "entry": 385.2,
-          "exit": 387.3,
-          "entry_time": "10:30",
+          "symbol": "ONGC",
+          "side": "SHORT",
+          "pattern": "SHOOTING_STAR",
+          "qty": 59,
+          "entry": 215.09,
+          "exit": 214.96,
+          "entry_time": "11:00",
           "exit_time": "15:15",
           "reason": "EOD",
-          "gross": 69.3,
-          "fees": 34.61,
-          "net": 34.69
+          "gross": 7.67,
+          "fees": 34.44,
+          "net": -26.77
         }
       ]
     },
@@ -1514,13 +1514,13 @@
       "window_days": 7,
       "leverage": 5.0,
       "start_cap": 5000.0,
-      "end_cap": 4341.24,
-      "net_pnl": -658.76,
-      "gross_pnl": -273.33,
-      "total_fees": 385.43,
+      "end_cap": 4244.18,
+      "net_pnl": -755.82,
+      "gross_pnl": -370.44,
+      "total_fees": 385.38,
       "trade_count": 7,
       "gross_wins": 3,
-      "net_wins": 3,
+      "net_wins": 2,
       "win_rate_gross_pct": 42.9,
       "heatmap": {
         "2026-12-09": {
@@ -1542,7 +1542,7 @@
           "NHPC": -268.78
         },
         "2026-12-17": {
-          "COALINDIA": 54.86
+          "ONGC": -42.2
         }
       },
       "trades": [
@@ -1638,18 +1638,18 @@
         },
         {
           "day": "2026-12-17",
-          "symbol": "COALINDIA",
-          "side": "LONG",
-          "pattern": "BULL_ENGULFING",
-          "qty": 52,
-          "entry": 385.2,
-          "exit": 387.3,
-          "entry_time": "10:30",
+          "symbol": "ONGC",
+          "side": "SHORT",
+          "pattern": "SHOOTING_STAR",
+          "qty": 93,
+          "entry": 215.09,
+          "exit": 214.96,
+          "entry_time": "11:00",
           "exit_time": "15:15",
           "reason": "EOD",
-          "gross": 109.2,
-          "fees": 54.34,
-          "net": 54.86
+          "gross": 12.09,
+          "fees": 54.29,
+          "net": -42.2
         }
       ]
     }
