@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-20 01:48:24 IST",
+  "generated_at_ist": "2026-12-20 03:06:33 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-20 01:48:21 IST",
+    "checked_at_ist": "2026-12-20 03:06:33 IST",
     "today_ist": "2026-12-20",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "শ্যামলদার 'Sharanya Education Hub' ও 'সহজ গণিত' চ্যানেলের জন্য ২৪/৭ এআই ভিডিও ইঞ্জিনের মাধ্যমে নির্ধারিত ৫টি ভিডিও তৈরি হলেও, অটো-আপলোড লক সুরক্ষিত করতে এখনও ৫টি ভিডিওরই চূড়ান্ত অনুমোদন দেওয়া বাকি আছে। চ্যানেল দুটিতে সময়মতো ভিডিও প্রকাশের ধারা অব্যাহত রাখতে অবিলম্বে বাকি ভিডিওগুলোর অনুমোদন সম্পন্ন করার অ্যাকশন বাকি রয়েছে।"
+    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-20 03:06:33 IST): আজ মোট 5টি ভিডিও ট্র্যাকড, 5টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
   },
   "daily_summary": [
     {
@@ -191,31 +191,28 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "16:30",
-      "duration_sec": 313.37,
+      "duration_sec": "313.37",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-20 01:48:12 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-CONCEPT-01_long/SG-CONCEPT-01_long_thumb.png",
-      "tts_mode": "gemini_2.5_flash_preview_tts_charon+studio_edge"
+      "updated_at_ist": "2026-12-20 01:48:12 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__long",
       "date_ist": "2026-12-20",
-      "updated_at_ist": "2026-12-20 01:41:58 IST",
       "channel": "sharanya",
-      "chapter_code": "SUB-C10-01-C1_P1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 1/2)",
       "video_format": "long",
       "source_pipeline": "Daily 6-Video AI Engine",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1_long/SUB-C10-01-C1_P1_long_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge",
-      "duration_sec": 314.74,
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 1/2)",
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_long.mp4"
+      "publish_time_ist": "",
+      "duration_sec": "314.74",
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-20 01:41:58 IST"
     },
     {
       "id": "sahaj_ganit__SG-ALG-01__short",
@@ -228,14 +225,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 54.27,
+      "duration_sec": "54.27",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ALG-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-20 01:34:08 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ALG-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ALG-01_short/SG-ALG-01_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_tts_charon+studio_edge"
+      "updated_at_ist": "2026-12-20 01:34:08 IST"
     },
     {
       "id": "sahaj_ganit__SG-ARI-01__short",
@@ -248,14 +242,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 58.19,
+      "duration_sec": "58.19",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-20 01:32:36 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon"
+      "updated_at_ist": "2026-12-20 01:32:36 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
@@ -268,14 +259,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 41.88,
+      "duration_sec": "41.88",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-20 01:28:21 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "gemini_3.8_flash_tts_charon"
+      "updated_at_ist": "2026-12-20 01:28:21 IST"
     },
     {
       "id": "sahaj_ganit__SG-MIX-LONG-01__long",
