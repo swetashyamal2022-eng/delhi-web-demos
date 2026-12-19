@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-20 01:28:26 IST",
+  "generated_at_ist": "2026-12-20 01:32:41 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-20 01:28:23 IST",
+    "checked_at_ist": "2026-12-20 01:32:39 IST",
     "today_ist": "2026-12-20",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-20",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 33,
-    "verdict_bn": "আজ শ্যামলের চ্যানেলগুলোর জন্য নির্ধারিত সময়ে ভিডিও তৈরি হলেও এপ্রুভাল বাকি থাকায় অটো-আপলোড লক এখনো সুরক্ষিত হয়নি। তাই চ্যানেলগুলোর ভিডিও লাইভ করতে দ্রুত awaiting approval থাকা ভিডিওটি ম্যানুয়ালি বা এআই-এর মাধ্যমে অনুমোদন করা প্রয়োজন।"
+    "verdict_bn": "আজকের দুটি ভিডিওর উৎপাদন সময়মতো সম্পন্ন হলেও এখনও আপলোড করা হয়নি এবং অটো-আপলোড লক সুরক্ষিত রাখতে আপনার চূড়ান্ত অনুমোদন বাকি আছে। চ্যানেল দুটিতে নির্বিঘ্ন প্রকাশের জন্য অবিলম্বে পেন্ডিং ভিডিও দুটি অনুমোদন করা প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-20",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -107,13 +107,13 @@
     },
     {
       "date_ist": "2026-12-14",
-      "total": 2,
+      "total": 1,
       "sharanya_short": 0,
       "sharanya_long": 0,
-      "sahaj_short": 1,
+      "sahaj_short": 0,
       "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 2,
+      "awaiting_approval": 1,
       "uploaded": 0,
       "sources": [
         "sahaj_ganit_bank"
@@ -181,6 +181,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-20",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 58.19,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-20 01:32:36 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
       "date_ist": "2026-12-20",
@@ -353,23 +373,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-16 15:39:59 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-14",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "sahaj_ganit_bank",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "DELETED",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "52.87",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-15 17:56:47 IST"
     },
     {
       "id": "sahaj_ganit__SG-LG-01__long",
