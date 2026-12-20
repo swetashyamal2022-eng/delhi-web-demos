@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-21 01:34:43 IST",
+  "generated_at_ist": "2026-12-21 01:46:50 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-21 01:34:40 IST",
+    "checked_at_ist": "2026-12-21 01:46:46 IST",
     "today_ist": "2026-12-21",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-21",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 2,
-      "sharanya_long": 0,
+      "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "আজকে তিনটি ভিডিওর কাজ ঠিক সময়ে সম্পন্ন হয়ে এআই ইঞ্জিনে তৈরি থাকলেও, এখনও ইউজারের অ্যাপ্রুভাল বা চূড়ান্ত অনুমোদন বাকি থাকায় অটো-আপলোড লক সুরক্ষিত করা যায়নি। চ্যানেলগুলোর শিডিউল বজায় রাখতে অবিলম্বে ভিডিওগুলো রিভিউ করে আপলোড লক নিশ্চিত করার অ্যাকশন বাকি আছে।"
+    "verdict_bn": "আজকের ৪টি ভিডিও নির্ধারিত সময়ে তৈরি হলেও কোনোটিই এখনো আপলোড হয়নি, কারণ সবগুলোই বর্তমানে অনুমোদনের অপেক্ষায় আটকে আছে। অটো-আপলোড লক সুরক্ষিত রাখতে দ্রুত এই ৪টি ভিডিও রিভিউ করে অনুমোদন প্রদান করা প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-21",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 2,
-      "sharanya_long": 0,
+      "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -62,13 +62,13 @@
     },
     {
       "date_ist": "2026-12-19",
-      "total": 2,
+      "total": 1,
       "sharanya_short": 0,
-      "sharanya_long": 1,
+      "sharanya_long": 0,
       "sahaj_short": 0,
       "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 2,
+      "awaiting_approval": 1,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -194,6 +194,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
+      "date_ist": "2026-12-21",
+      "channel": "sharanya",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SUB-C10-01-C1_P1",
+      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 412.94,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-21 01:46:42 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1__V2_long/SUB-C10-01-C1_P1__V2_long_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
     {
       "id": "sahaj_ganit__SG-ARI-01__short",
       "date_ist": "2026-12-21",
@@ -321,23 +341,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-19 02:07:49 IST"
-    },
-    {
-      "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
-      "date_ist": "2026-12-19",
-      "channel": "sharanya",
-      "video_format": "long",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SUB-C10-01-C1_P1",
-      "title": "অধ্যায় 1: পরিবেশের জন্য ভাবনা (Concerns about our Environment) (Part 2/2)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "420.73",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1__V2_long.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-19 01:56:43 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__V2__long",
