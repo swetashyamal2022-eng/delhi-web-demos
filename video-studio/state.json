@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-22 01:57:58 IST",
+  "generated_at_ist": "2026-12-22 02:06:22 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-22 01:57:54 IST",
+    "checked_at_ist": "2026-12-22 02:06:18 IST",
     "today_ist": "2026-12-22",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-22",
-      "total": 4,
+      "total": 5,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "sahaj_concept": 1,
+      "awaiting_approval": 5,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "শ্যামল ভাইয়ের চ্যানেলগুলোর জন্য আজ নির্ধারিত সময়ে ৪টি ভিডিওই সফলভাবে তৈরি হয়েছে এবং অটো-আপলোড লক পুরোপুরি সুরক্ষিত রয়েছে। তবে, আপনার চূড়ান্ত অনুমোদনের অভাবে ৪টি ভিডিওই এখনো কিউতে আটকে আছে, তাই দ্রুত এপ্রুভাল দেওয়া প্রয়োজন।"
+    "verdict_bn": "আজকের ৫টি নির্ধারিত ভিডিওর উৎপাদন সময়মতো সম্পন্ন হলেও, শ্যামলের চূড়ান্ত অনুমোদন না পাওয়ায় অটো-আপলোড লক এখনো সুরক্ষিত করা যায়নি। চ্যানেলগুলোর নিরবচ্ছিন্ন ২৪/৭ সম্প্রচার চালু রাখতে অবিলম্বে ভিডিওগুলোতে ম্যানুয়াল বা এআই অনুমোদন দেওয়া প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-22",
-      "total": 4,
+      "total": 5,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 4,
+      "sahaj_concept": 1,
+      "awaiting_approval": 5,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -134,14 +134,14 @@
     },
     {
       "date_ist": "2026-12-13",
-      "total": 5,
+      "total": 4,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 1,
+      "sahaj_concept": 0,
       "awaiting_approval": 3,
-      "uploaded": 2,
+      "uploaded": 1,
       "sources": [
         "AI Director (10-Key Studio)",
         "sahaj_ganit_bank",
@@ -194,6 +194,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
+      "date_ist": "2026-12-22",
+      "channel": "sahaj_ganit",
+      "video_format": "concept",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-GKCONCEPT-01",
+      "title": "গণিতের সেরা ১০টি জিকে ও কনসেপ্ট প্রশ্ন — সরকারি চাকরি ও মাধ্যমিক স্পেশাল",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 336.43,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "https://youtu.be/3tqn_DG0ebg",
+      "updated_at_ist": "2026-12-22 02:06:14 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-GKCONCEPT-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-GKCONCEPT-01_long/SG-GKCONCEPT-01_long_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2026-12-22",
@@ -460,23 +480,6 @@
       "drive_url": "",
       "youtube_url": "https://youtu.be/ixdeJoo8Njg",
       "updated_at_ist": "2026-12-15 17:40:20 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
-      "date_ist": "2026-12-13",
-      "channel": "sahaj_ganit",
-      "video_format": "concept",
-      "source_pipeline": "sahaj_ganit_bank",
-      "chapter_code": "SG-GKCONCEPT-01",
-      "title": "গণিতের সেরা ১০টি জিকে ও কনসেপ্ট প্রশ্ন — সরকারি চাকরি ও মাধ্যমিক স্পেশাল",
-      "status": "UPLOADED",
-      "privacy": "public",
-      "publish_time_ist": "",
-      "duration_sec": "354.21",
-      "preview_r2_url": "",
-      "drive_url": "",
-      "youtube_url": "https://youtu.be/3tqn_DG0ebg",
-      "updated_at_ist": "2026-12-14 07:50:40 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C5_P1__short",
