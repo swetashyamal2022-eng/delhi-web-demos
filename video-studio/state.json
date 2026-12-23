@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-24 01:39:06 IST",
+  "generated_at_ist": "2026-12-24 01:44:08 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-24 01:39:02 IST",
+    "checked_at_ist": "2026-12-24 01:44:03 IST",
     "today_ist": "2026-12-24",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-24",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "২৪/৭ এআই ভিডিও ম্যানেজারের রিপোর্ট অনুযায়ী, আজকের নির্ধারিত ভিডিওটি সঠিক সময়ে তৈরি হলেও এখনও আপলোড হয়নি এবং শিডিউল বা অটো-আপলোড লক সুরক্ষিত আছে। চ্যানেল দুটির নিরবচ্ছিন্ন কার্যকারিতা বজায় রাখতে awaiting_approval স্টেটে থাকা ভিডিওটি দ্রুত অনুমোদন করা প্রয়োজন।"
+    "verdict_bn": "২৪/৭ এআই ভিডিও ম্যানেজারের রিপোর্ট: শ্যামলের 'Sharanya Education Hub' এবং 'সহজ গণিত' চ্যানেলের জন্য আজ সময়মতো ২টি ভিডিও তৈরি হলেও, আপনার চূড়ান্ত অনুমোদনের (Approval) অপেক্ষায় থাকায় অটো-আপলোড লক এখনো সুরক্ষিত হয়নি। ভিডিওগুলো লাইভ করতে দ্রুত ড্যাশবোর্ডে গিয়ে এপ্রুভাল সম্পন্ন করার অ্যাকশন বাকি আছে।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-24",
-      "total": 1,
+      "total": 2,
       "sharanya_short": 1,
       "sharanya_long": 0,
-      "sahaj_short": 0,
+      "sahaj_short": 1,
       "sahaj_long": 0,
       "sahaj_concept": 0,
-      "awaiting_approval": 1,
+      "awaiting_approval": 2,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -48,13 +48,13 @@
     },
     {
       "date_ist": "2026-12-23",
-      "total": 5,
+      "total": 4,
       "sharanya_short": 1,
       "sharanya_long": 1,
-      "sahaj_short": 2,
+      "sahaj_short": 1,
       "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 5,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -209,6 +209,26 @@
   ],
   "videos": [
     {
+      "id": "sahaj_ganit__SG-ARI-01__short",
+      "date_ist": "2026-12-24",
+      "channel": "sahaj_ganit",
+      "video_format": "short",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-ARI-01",
+      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "",
+      "duration_sec": 57.87,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-24 01:43:59 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C1__short",
       "date_ist": "2026-12-24",
       "channel": "sharanya",
@@ -278,23 +298,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2026-12-23 01:57:04 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-ARI-01__short",
-      "date_ist": "2026-12-23",
-      "channel": "sahaj_ganit",
-      "video_format": "short",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-ARI-01",
-      "title": "পাটিগণিত সুপার শর্টকাট — সরল সুদ, চক্রবৃদ্ধি সুদ ও শতকরা ২০২৭",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "",
-      "duration_sec": "56.47",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-23 01:55:07 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__short",
