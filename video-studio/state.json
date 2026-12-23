@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-24 02:06:03 IST",
+  "generated_at_ist": "2026-12-24 03:13:29 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-24 02:06:00 IST",
+    "checked_at_ist": "2026-12-24 03:13:29 IST",
     "today_ist": "2026-12-24",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -29,7 +29,7 @@
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "আজকের নির্ধারিত ৪টি ভিডিওর মধ্যে 'সহজ গণিত'-এর ১টি লং ভিডিও এখনো তৈরি হয়নি এবং সবকটি ভিডিওর অটো-আপলোড লক সুরক্ষিত রাখতে আপনার চূড়ান্ত অনুমোদন বাকি আছে। দয়া করে দ্রুত অনুমোদন দিন যাতে নির্দিষ্ট সময়ে ভিডিওগুলো চ্যানেলে আপলোড করা যায়।"
+    "verdict_bn": "২৪/৭ ক্লাউড AI ম্যানেজার (2026-12-24 03:13:29 IST): আজ মোট 4টি ভিডিও ট্র্যাকড, 4টি অ্যাপ্রুভালের অপেক্ষায়। অটো-আপলোডার লক সুরক্ষিত।"
   },
   "daily_summary": [
     {
@@ -205,14 +205,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "16:30",
-      "duration_sec": 364.46,
+      "duration_sec": "364.46",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-24 02:05:49 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-CONCEPT-01_long/SG-CONCEPT-01_long_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+      "updated_at_ist": "2026-12-24 02:05:49 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__long",
@@ -225,14 +222,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 382.94,
+      "duration_sec": "382.94",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_P1_long.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-24 01:57:09 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_P1_long.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_P1_long/SUB-C10-01-C1_P1_long_thumb.png",
-      "tts_mode": "studio_edge_bashkarneural"
+      "updated_at_ist": "2026-12-24 01:57:09 IST"
     },
     {
       "id": "sahaj_ganit__SG-ARI-01__short",
@@ -245,14 +239,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 57.87,
+      "duration_sec": "57.87",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-ARI-01_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-24 01:43:59 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-ARI-01_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-ARI-01_short/SG-ARI-01_short_thumb.png",
-      "tts_mode": "gemini_3.1_flash_tts_preview_charon"
+      "updated_at_ist": "2026-12-24 01:43:59 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__short",
@@ -265,14 +256,11 @@
       "status": "AWAITING_APPROVAL",
       "privacy": "unlisted",
       "publish_time_ist": "",
-      "duration_sec": 43.31,
+      "duration_sec": "43.31",
       "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sharanya_SUB-C10-01-C1_short.mp4",
       "drive_url": "",
       "youtube_url": "",
-      "updated_at_ist": "2026-12-24 01:38:59 IST",
-      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sharanya_SUB-C10-01-C1_short.mp4",
-      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sharanya_SUB-C10-01-C1_short/SUB-C10-01-C1_short_thumb.png",
-      "tts_mode": "gemini_2.5_flash_preview_tts_charon"
+      "updated_at_ist": "2026-12-24 01:38:59 IST"
     },
     {
       "id": "sahaj_ganit__SG-MIX-LONG-01__long",
