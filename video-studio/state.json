@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-24 01:57:19 IST",
+  "generated_at_ist": "2026-12-24 02:05:57 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2026-12-24 01:57:13 IST",
+    "checked_at_ist": "2026-12-24 02:05:55 IST",
     "today_ist": "2026-12-24",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2026-12-24",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 1,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "sahaj_concept": 1,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "আজকের ৩টি ভিডিও সঠিক সময়ে তৈরি হলেও একটি দীর্ঘ ও একটি কনসেপ্ট ভিডিও কম থাকায় শিডিউল কিছুটা পিছিয়ে আছে। ৩টি ভিডিওই অনুমোদনের অপেক্ষায় থাকায় অটো-আপলোড লক সুরক্ষিত রাখতে দ্রুত এপ্রুভ করুন।"
+    "verdict_bn": "স্যার, ২৪/৭ এআই ইঞ্জিনের মাধ্যমে আজকের ৪টি নির্ধারিত ভিডিওর সবকটি সঠিক সময়ে তৈরি হলেও আপনার অনুমোদনের অপেক্ষায় এখনো কোনোটি অটো-আপলোড লক হয়নি। চ্যানেল দুটি থেকে ভিডিওগুলো লাইভ করতে অনুগ্রহ করে অবিলম্বে এআই ড্যাশবোর্ডে গিয়ে চূড়ান্ত অনুমোদন দিন।"
   },
   "daily_summary": [
     {
       "date_ist": "2026-12-24",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 1,
       "sharanya_long": 1,
       "sahaj_short": 1,
       "sahaj_long": 0,
-      "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "sahaj_concept": 1,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -62,20 +62,6 @@
     },
     {
       "date_ist": "2026-12-22",
-      "total": 1,
-      "sharanya_short": 0,
-      "sharanya_long": 0,
-      "sahaj_short": 0,
-      "sahaj_long": 0,
-      "sahaj_concept": 1,
-      "awaiting_approval": 1,
-      "uploaded": 0,
-      "sources": [
-        "Daily 6-Video AI Engine"
-      ]
-    },
-    {
-      "date_ist": "2026-12-20",
       "total": 1,
       "sharanya_short": 0,
       "sharanya_long": 0,
@@ -208,6 +194,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "sahaj_ganit__SG-CONCEPT-01__long",
+      "date_ist": "2026-12-24",
+      "channel": "sahaj_ganit",
+      "video_format": "concept",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-CONCEPT-01",
+      "title": "শতকরা ও লাভ-ক্ষতি সুপার কনসেপ্ট — সরকারি চাকরি পরীক্ষা স্পেশাল",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "16:30",
+      "duration_sec": 364.46,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2026-12-24 02:05:49 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-CONCEPT-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-CONCEPT-01_long/SG-CONCEPT-01_long_thumb.png",
+      "tts_mode": "gemini_3.1_flash_tts_preview_charon+studio_edge"
+    },
     {
       "id": "sharanya__SUB-C10-01-C1_P1__long",
       "date_ist": "2026-12-24",
@@ -352,23 +358,6 @@
       "drive_url": "",
       "youtube_url": "https://youtu.be/3tqn_DG0ebg",
       "updated_at_ist": "2026-12-22 02:06:14 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-CONCEPT-01__long",
-      "date_ist": "2026-12-20",
-      "channel": "sahaj_ganit",
-      "video_format": "concept",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-CONCEPT-01",
-      "title": "শতকরা ও লাভ-ক্ষতি সুপার কনসেপ্ট — সরকারি চাকরি পরীক্ষা স্পেশাল",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "16:30",
-      "duration_sec": "313.37",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-CONCEPT-01_long.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-20 01:48:12 IST"
     },
     {
       "id": "sharanya__SUB-C10-01-C1__V2__long",
