@@ -11,13 +11,13 @@
   "realized_net_pnl": 0.0,
   "open_position": null,
   "closed_trades": [],
-  "last_scan_ist": "2026-12-23T16:54:13+05:30",
+  "last_scan_ist": "2026-12-24T09:11:43+05:30",
   "market_status": "CLOSED",
   "nifty_info": {
     "symbol": "NIFTYBEES.NS",
     "ltp": 290.38,
-    "ema10": 292.9,
-    "ema20": 291.71,
+    "ema10": 293.46,
+    "ema20": 291.85,
     "intraday_vwap": 290.14,
     "regime": "DOWN",
     "as_of_day": "2026-12-23"
@@ -27,8 +27,8 @@
       "symbol": "^NSEI",
       "label": "NIFTY 50 Spot",
       "note": "Index (F&O Lots ~₹75K+)",
-      "ltp": 25526.0,
-      "chg_pct": -0.52
+      "ltp": 25490.45,
+      "chg_pct": -0.66
     },
     {
       "symbol": "NIFTYBEES.NS",
