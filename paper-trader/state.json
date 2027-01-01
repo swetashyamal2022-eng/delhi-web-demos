@@ -11,14 +11,14 @@
   "realized_net_pnl": 0.0,
   "open_position": null,
   "closed_trades": [],
-  "last_scan_ist": "2027-01-01T16:11:53+05:30",
+  "last_scan_ist": "2027-01-02T00:04:05+05:30",
   "market_status": "CLOSED",
   "nifty_info": {
     "symbol": "NIFTYBEES.NS",
     "ltp": 289.26,
-    "ema10": 289.42,
-    "ema20": 290.02,
-    "intraday_vwap": 288.78,
+    "ema10": 289.46,
+    "ema20": 290.1,
+    "intraday_vwap": 288.74,
     "regime": "DOWN",
     "as_of_day": "2027-01-01"
   },
