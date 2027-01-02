@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2027-01-02 06:41:04 IST",
+  "generated_at_ist": "2027-01-02 06:48:56 IST",
   "apk_download_url": "https://swetashyamal2022-eng.github.io/delhi-web-demos/video-studio/SharanyaVideoStudio.apk",
   "sheet_id": "1jTD3czoYZl_jVdsS-mmLHOHlgBe7HPBKjjtQx35pJfY",
   "ai_report": {
-    "checked_at_ist": "2027-01-02 06:41:00 IST",
+    "checked_at_ist": "2027-01-02 06:48:53 IST",
     "today_ist": "2027-01-02",
     "governance_lock": "STRICT_MANUAL_APPROVAL_ONLY",
     "disabled_auto_uploaders": [
@@ -16,31 +16,31 @@
     ],
     "today_stats": {
       "date_ist": "2027-01-02",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 0,
-      "sahaj_long": 0,
+      "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
       ]
     },
     "total_tracked": 34,
-    "verdict_bn": "আজ শরন্যা এডুকেশন হাবের ৩টি ভিডিও সঠিক সময়ে তৈরি হলেও 'সহজ গণিত'-এর কোনো ভিডিও প্রক্রিয়াধীন নেই, এবং ৩টি ভিডিওর অটো-আপলোড লক এখনো সুরক্ষিত থাকলেও শ্যামলের চূড়ান্ত অনুমোদনের জন্য এগুলো অপেক্ষমাণ আছে। চ্যানেল দুটি থেকে নিরবচ্ছিন্ন শিডিউল নিশ্চিত করতে অবিলম্বে এই ভিডিওগুলোর অনুমোদন সম্পন্ন করা প্রয়োজন।"
+    "verdict_bn": "আজ সব নির্ধারিত ভিডিও সঠিক সময়ে তৈরি হলেও, ৪টি ভিডিওর অটো-আপলোড লক এখনো মানুষের অনুমোদনের অপেক্ষায় আটকে আছে। চ্যানেলগুলোর নিরবচ্ছিন্ন প্রচার নিশ্চিত করতে দ্রুত এই ৪টি ভিডিওর অ্যাপ্রুভাল বা অনুমোদন সম্পন্ন করা প্রয়োজন।"
   },
   "daily_summary": [
     {
       "date_ist": "2027-01-02",
-      "total": 3,
+      "total": 4,
       "sharanya_short": 2,
       "sharanya_long": 1,
       "sahaj_short": 0,
-      "sahaj_long": 0,
+      "sahaj_long": 1,
       "sahaj_concept": 0,
-      "awaiting_approval": 3,
+      "awaiting_approval": 4,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -55,20 +55,6 @@
       "sahaj_long": 0,
       "sahaj_concept": 1,
       "awaiting_approval": 2,
-      "uploaded": 0,
-      "sources": [
-        "Daily 6-Video AI Engine"
-      ]
-    },
-    {
-      "date_ist": "2026-12-27",
-      "total": 1,
-      "sharanya_short": 0,
-      "sharanya_long": 0,
-      "sahaj_short": 0,
-      "sahaj_long": 1,
-      "sahaj_concept": 0,
-      "awaiting_approval": 1,
       "uploaded": 0,
       "sources": [
         "Daily 6-Video AI Engine"
@@ -237,6 +223,26 @@
   ],
   "videos": [
     {
+      "id": "sahaj_ganit__SG-MIX-LONG-01__long",
+      "date_ist": "2027-01-02",
+      "channel": "sahaj_ganit",
+      "video_format": "long",
+      "source_pipeline": "Daily 6-Video AI Engine",
+      "chapter_code": "SG-MIX-LONG-01",
+      "title": "মাধ্যমিক ২০২৭ গণিত সম্পূর্ণ সাজেশন — পাটিগণিত, বীজগণিত, জ্যামিতি ও ত্রিকোণমিতি (১৫ MCQ)",
+      "status": "AWAITING_APPROVAL",
+      "privacy": "unlisted",
+      "publish_time_ist": "16:30",
+      "duration_sec": 415.42,
+      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
+      "drive_url": "",
+      "youtube_url": "",
+      "updated_at_ist": "2027-01-02 06:48:49 IST",
+      "video_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/output/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
+      "thumb_path": "/home/runner/work/sharanya-video-studio/sharanya-video-studio/engine/tmp/sahaj_ganit_SG-MIX-LONG-01_long/SG-MIX-LONG-01_long_thumb.png",
+      "tts_mode": "gemini_2.5_flash_preview_tts_charon+studio_edge"
+    },
+    {
       "id": "sharanya__SUB-C10-01-C1_P1__V2__long",
       "date_ist": "2027-01-02",
       "channel": "sharanya",
@@ -329,23 +335,6 @@
       "drive_url": "",
       "youtube_url": "",
       "updated_at_ist": "2027-01-01 06:29:33 IST"
-    },
-    {
-      "id": "sahaj_ganit__SG-MIX-LONG-01__long",
-      "date_ist": "2026-12-27",
-      "channel": "sahaj_ganit",
-      "video_format": "long",
-      "source_pipeline": "Daily 6-Video AI Engine",
-      "chapter_code": "SG-MIX-LONG-01",
-      "title": "মাধ্যমিক ২০২৭ গণিত সম্পূর্ণ সাজেশন — পাটিগণিত, বীজগণিত, জ্যামিতি ও ত্রিকোণমিতি (১৫ MCQ)",
-      "status": "AWAITING_APPROVAL",
-      "privacy": "unlisted",
-      "publish_time_ist": "16:30",
-      "duration_sec": "408.89",
-      "preview_r2_url": "https://github.com/swetashyamal2022-eng/delhi-web-demos/releases/download/studio-media/sahaj_ganit_SG-MIX-LONG-01_long.mp4",
-      "drive_url": "",
-      "youtube_url": "",
-      "updated_at_ist": "2026-12-27 02:00:32 IST"
     },
     {
       "id": "sahaj_ganit__SG-GKCONCEPT-01__long",
